@@ -77,6 +77,10 @@
   <subjects xsi:type="facts:Person" id="p.engel" pseudonym="Klassenlehrerin E"/>
   <subjects xsi:type="facts:Person" id="p.vogt" pseudonym="Verfahrensbeistand E"/>
   <subjects xsi:type="facts:Person" id="p.winter" pseudonym="Ergänzungspflegerin E"/>
+  <subjects xsi:type="facts:Person" id="p.f5.marco" pseudonym="Partner der Mutter E"/>
+  <subjects xsi:type="facts:Person" id="p.f5.petersen" pseudonym="Schulsozialarbeiterin E"/>
+  <subjects xsi:type="facts:Person" id="p.f5.kai" pseudonym="Online-Freund E"/>
+  <subjects xsi:type="facts:Person" id="p.f5.brandt" pseudonym="Nachbar der Pflegefamilie E"/>
   <subjects xsi:type="facts:Person" id="p.k.emil" pseudonym="Mitschüler:in Emil"/>
   <subjects xsi:type="facts:Person" id="p.k.finn" pseudonym="Mitschüler:in Finn"/>
   <subjects xsi:type="facts:Person" id="p.k.mara" pseudonym="Mitschüler:in Mara"/>
@@ -207,6 +211,26 @@
   <subjects xsi:type="facts:Relationship" id="r.noah.mo" source="p.noah" target="p.mo">
     <family href="../gemeinsam/codelisten.xmi#relf.friend"/>
     <episodes id="ep.noah.mo" recordedAt="2024-11-20" statedBy="p.noah"><validTime start="2023-09" endState="ongoing" precision="month"/><type href="../gemeinsam/codelisten.xmi#rel.friend"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.sabine.marco" source="p.sabine" target="p.f5.marco">
+    <family href="../gemeinsam/codelisten.xmi#relf.partner"/>
+    <episodes id="ep.sabine.marco" recordedAt="2026-09-08" statedBy="p.sabine"><validTime start="2026-03" endState="ongoing" precision="month"/><type href="../gemeinsam/codelisten.xmi#rel.partner.dating"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.marco.noah" source="p.f5.marco" target="p.noah" note="Noah hat Marco bei den begleiteten Umgängen kennengelernt; ob er „zur Familie“ gehört, ist für Noah offen">
+    <family href="../gemeinsam/codelisten.xmi#relf.kin"/>
+    <episodes id="ep.marco.noah" recordedAt="2026-09-08" statedBy="p.sabine"><validTime start="2026-08-15" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.kin.parentpartner"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.petersen.noah" source="p.f5.petersen" target="p.noah" directed="true" note="Schulsozialarbeit an der Gesamtschule – Noah geht in der Pause zu ihr; Schule oder Hilfe?">
+    <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
+    <episodes id="ep.petersen.noah" recordedAt="2026-09-21"><validTime start="2026-09-21" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.schoolsocialwork"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.noah.kai" source="p.noah" target="p.f5.kai" note="kennt Kai aus einem Online-Spiel, nie getroffen">
+    <family href="../gemeinsam/codelisten.xmi#relf.friend"/>
+    <episodes id="ep.noah.kai" recordedAt="2026-10-02" statedBy="p.noah"><validTime start="2026-07" endState="ongoing" precision="month"/><type href="../gemeinsam/codelisten.xmi#rel.friend.online"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.brandt.noah" source="p.f5.brandt" target="p.noah" note="Nachbar der Roths; repariert mit Noah samstags Fahrräder (Freizeit oder Nachbarschaft?)">
+    <family href="../gemeinsam/codelisten.xmi#relf.neighbour"/>
+    <episodes id="ep.brandt.noah" recordedAt="2026-10-20" statedBy="p.claudia"><validTime start="2026-06" endState="ongoing" precision="month"/><type href="../gemeinsam/codelisten.xmi#rel.neighbour"/></episodes>
   </subjects>
   <subjects xsi:type="facts:Relationship" id="r.lorenz.noah" source="p.lorenz" target="p.noah" directed="true">
     <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
@@ -469,6 +493,17 @@
   <statements xsi:type="facts:Assertion" id="a.vogt.gi" subject="p.vogt" recordedAt="2023-03-01"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
   <statements xsi:type="facts:Assertion" id="a.winter.vn" subject="p.winter" value="Frau Winter" recordedAt="2023-06-20"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
   <statements xsi:type="facts:Assertion" id="a.winter.gi" subject="p.winter" recordedAt="2023-06-20"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.marco.vn" subject="p.f5.marco" value="Marco" recordedAt="2026-09-08"><validTime start="1987" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.marco.fn" subject="p.f5.marco" value="Reuter" recordedAt="2026-09-08"><validTime start="1987" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.marco.gi" subject="p.f5.marco" recordedAt="2026-09-08"><validTime start="1987" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Event" id="e.geb.f5.marco" title="Geburt Marco" recordedAt="2026-09-08"><validTime start="1987" precision="year" qualifier="approximate"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/><participants actor="p.f5.marco"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.petersen.vn" subject="p.f5.petersen" value="Frau Petersen" recordedAt="2026-09-21"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.petersen.gi" subject="p.f5.petersen" recordedAt="2026-09-21"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.kai.vn" subject="p.f5.kai" value="Kai" recordedAt="2026-10-02"><validTime start="2013" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.kai.gi" subject="p.f5.kai" recordedAt="2026-10-02"><validTime start="2013" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Event" id="e.geb.f5.kai" title="Geburt Kai" recordedAt="2026-10-02"><validTime start="2013" precision="year" qualifier="approximate"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/><participants actor="p.f5.kai"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.brandt.vn" subject="p.f5.brandt" value="Herr Brandt" recordedAt="2026-10-20"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f5.brandt.gi" subject="p.f5.brandt" recordedAt="2026-10-20"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
   <statements xsi:type="facts:Assertion" id="a.k.emil.vn" subject="p.k.emil" value="Emil" recordedAt="2025-10-06"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
   <statements xsi:type="facts:Assertion" id="a.k.emil.gi" subject="p.k.emil" recordedAt="2025-10-06"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
   <statements xsi:type="facts:Assertion" id="a.k.finn.vn" subject="p.k.finn" value="Finn" recordedAt="2025-10-06"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
@@ -1049,9 +1084,9 @@
   <sources id="src.f5.schule" kind="thirdPartyReport" title="Mitteilungen der Schule (Verweis, Klassenkonferenz)" date="2026-01-21" author="p.engel"/>
   <sources id="src.f5.labor" kind="document" title="Laborbefunde (EtG) über die Suchtberatung" date="2026-06-10"/>
   <sources id="src.f5.tagebuch" kind="selfReport" title="Noahs Stimmungstagebuch (App der Therapiepraxis)" date="2026-06-29" author="p.noah"/>
-  <sources id="src.f5.nwk1" kind="instrument" title="Netzwerkkarte mit Noah (1)" date="2023-06-07" author="p.lorenz"/>
-  <sources id="src.f5.nwk2" kind="instrument" title="Netzwerkkarte mit Noah (2)" date="2024-11-20" author="p.albers"/>
-  <sources id="src.f5.nwk3" kind="instrument" title="Netzwerkkarte mit Noah (3)" date="2026-05-12" author="p.albers"/>
+  <sources id="src.f5.nwk1" kind="instrument" title="Netzwerkkarte mit Noah (1)" date="2023-06-07" author="p.lorenz" respondent="p.noah" method="networkMap"/>
+  <sources id="src.f5.nwk2" kind="instrument" title="Netzwerkkarte mit Noah (2)" date="2024-11-20" author="p.albers" respondent="p.noah" method="networkMap"/>
+  <sources id="src.f5.nwk3" kind="instrument" title="Netzwerkkarte mit Noah (3)" date="2026-05-12" author="p.albers" respondent="p.noah" method="networkMap"/>
   <sources id="src.f5.soz1" kind="instrument" title="Soziometrische Befragung Klasse 6b (anonymisiert ausgewertet)" date="2025-10-06" author="p.engel"/>
   <sources id="src.f5.soz2" kind="instrument" title="Soziometrische Befragung Klasse 6b, Wiederholung" date="2026-06-15" author="p.engel"/>
   <sources id="src.f5.hpg5" kind="conversation" title="Hilfeplangespräch 5 (Prioritätenabfrage mit Punkten)" date="2026-05-05" author="p.albers"/>

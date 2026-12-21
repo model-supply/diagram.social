@@ -79,6 +79,7 @@
     <concepts id="rq.activity" notation="activity" prefLabel="Kontaktzustand" prefLabelEn="Activity state" valueKind="concept" valueSystem="cs.val.activity"/>
     <concepts id="rq.importance" notation="importance" prefLabel="Wichtigkeit/Nähe in der Netzwerkkarte (1 innen – 3 außen)" prefLabelEn="Importance ring" valueKind="number"/>
     <concepts id="rq.radius" notation="radius" prefLabel="Lage im Kreis, stufenlos (0 Mitte · 1 und 2 Kreisgrenzen · 3 Außenrand)" prefLabelEn="Radial distance (continuous)" valueKind="number"/>
+    <concepts id="rq.sector" notation="sector" prefLabel="Bereich in der Netzwerkkarte aus Sicht der befragten Person (fehlt er, gilt der Bereich der Beziehungsart)" prefLabelEn="Network map sector" valueKind="concept" valueSystem="cs.val.nwsector"/>
     <concepts id="rq.sociometric" notation="sociometric" prefLabel="Soziometrische Wahl" prefLabelEn="Sociometric choice" valueKind="concept" valueSystem="cs.val.sociometric"/>
     <concepts id="rq.coalition" notation="coalition" prefLabel="Koalition gegen Dritte (valueSubject = gegen wen)" prefLabelEn="Coalition against" valueKind="reference"/>
     <concepts id="rq.alliance" notation="alliance" prefLabel="Bündnis (gemeinsames Interesse, nicht gegen Dritte)" prefLabelEn="Alliance" valueKind="boolean"/>
@@ -114,15 +115,18 @@
     <concepts id="rel.sibling.step" notation="sibling.step" prefLabel="Stiefgeschwister" prefLabelEn="Step-siblings" broader="relf.sibling"/>
     <concepts id="rel.sibling.foster" notation="sibling.foster" prefLabel="Pflegegeschwister" prefLabelEn="Foster siblings" broader="relf.sibling"/>
     <concepts id="rel.kin.grandparent" notation="kin.grandparent" prefLabel="Großelternteil" prefLabelEn="Grandparent" broader="relf.kin"/>
+    <concepts id="rel.kin.parentpartner" notation="kin.parentpartner" prefLabel="Partner:in eines Elternteils (ohne Ehe, nicht im Haushalt)" prefLabelEn="Partner of a parent" broader="relf.kin"/>
     <concepts id="rel.kin.auntUncle" notation="kin.auntUncle" prefLabel="Tante/Onkel" prefLabelEn="Aunt/uncle" broader="relf.kin"/>
     <concepts id="rel.kin.cousin" notation="kin.cousin" prefLabel="Cousin/Cousine" prefLabelEn="Cousin" broader="relf.kin"/>
     <concepts id="rel.friend" notation="friend" prefLabel="Freundschaft" prefLabelEn="Friend" broader="relf.friend"/>
+    <concepts id="rel.friend.online" notation="friend.online" prefLabel="Online-Freundschaft (bisher ohne persönliches Treffen)" prefLabelEn="Online friend" broader="relf.friend"/>
     <concepts id="rel.neighbour" notation="neighbour" prefLabel="Nachbarschaft" prefLabelEn="Neighbour" broader="relf.neighbour"/>
     <concepts id="rel.peer.classmate" notation="peer.classmate" prefLabel="Mitschüler:in" prefLabelEn="Classmate" broader="relf.peer"/>
     <concepts id="rel.professional.caseworker" notation="professional.caseworker" prefLabel="Fallführende Fachkraft" prefLabelEn="Caseworker" broader="relf.professional"/>
     <concepts id="rel.professional.familyHelper" notation="professional.familyHelper" prefLabel="Familienhelfer:in (SPFH)" prefLabelEn="Family support worker" broader="relf.professional"/>
     <concepts id="rel.professional.teacher" notation="professional.teacher" prefLabel="Lehrkraft" prefLabelEn="Teacher" broader="relf.professional"/>
     <concepts id="rel.professional.therapist" notation="professional.therapist" prefLabel="Therapeut:in" prefLabelEn="Therapist" broader="relf.professional"/>
+    <concepts id="rel.professional.schoolsocialwork" notation="professional.schoolsocialwork" prefLabel="Schulsozialarbeit" prefLabelEn="School social worker" broader="relf.professional"/>
     <concepts id="rel.professional.doctor" notation="professional.doctor" prefLabel="Ärztin/Arzt" prefLabelEn="Doctor" broader="relf.professional"/>
     <concepts id="rel.professional.guardian" notation="professional.guardian" prefLabel="Vormund" prefLabelEn="Guardian" broader="relf.professional"/>
     <concepts id="rel.professional.carer" notation="professional.carer" prefLabel="Betreuer:in Wohngruppe" prefLabelEn="Residential carer" broader="relf.professional"/>
@@ -317,6 +321,12 @@
   <codeSystems id="cs.val.cutoff" title="Kontaktabbruch (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.cutoff">
     <concepts id="cutoff.active" notation="active" prefLabel="abgebrochen" prefLabelEn="cut off"/>
     <concepts id="cutoff.repaired" notation="repaired" prefLabel="wieder aufgenommen" prefLabelEn="repaired"/>
+  </codeSystems>
+  <codeSystems id="cs.val.nwsector" title="Bereiche der Netzwerkkarte (nach Pantuček)" version="0.1" uri="http://diagram.social/codes/cs.val.nwsector">
+    <concepts id="nws.family" notation="family" prefLabel="Familie" prefLabelEn="Family"/>
+    <concepts id="nws.friends" notation="friends" prefLabel="Freund:innen/Nachbarschaft" prefLabelEn="Friends/neighbourhood"/>
+    <concepts id="nws.work" notation="work" prefLabel="Schule/Arbeit/Freizeit" prefLabelEn="School/work/leisure"/>
+    <concepts id="nws.professional" notation="professional" prefLabel="Professionelle Helfer:innen" prefLabelEn="Professional helpers"/>
   </codeSystems>
   <codeSystems id="cs.val.support" title="Unterstützungsarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.support">
     <concepts id="support.emotional" notation="emotional" prefLabel="emotional" prefLabelEn="emotional"/>
