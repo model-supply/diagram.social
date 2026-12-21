@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="time" nsURI="http://diagram.social/model/time/0.1" nsPrefix="time">
+  <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+    <details key="documentation" value="Zeit: Zeiträume mit Genauigkeit, Unschärfe, relativer Verankerung und Wiederholung. Grundlage dafür, dass jede Aussage im Modell zeitlich gültig ist (auch Name und Geschlecht)."/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EEnum" name="Precision">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Genauigkeit einer Zeitangabe (getrennt von Qualifier und Bereich)."/>
+    </eAnnotations>
+    <eLiterals name="minute" value="0"/>
+    <eLiterals name="day" value="1"/>
+    <eLiterals name="month" value="2"/>
+    <eLiterals name="year" value="3"/>
+    <eLiterals name="decade" value="4"/>
+    <eLiterals name="century" value="5"/>
+    <eLiterals name="unknown" value="6"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Qualifier">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Qualifier einer Zeitangabe nach EDTF/GEDCOM."/>
+    </eAnnotations>
+    <eLiterals name="exact" value="0"/>
+    <eLiterals name="approximate" value="1"/>
+    <eLiterals name="uncertain" value="2"/>
+    <eLiterals name="approximateUncertain" value="3"/>
+    <eLiterals name="calculated" value="4"/>
+    <eLiterals name="estimated" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="BoundState">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zustand einer Intervallgrenze. Verhindert, dass ein leeres Ende fälschlich als „dauert an“ gelesen wird."/>
+    </eAnnotations>
+    <eLiterals name="known" value="0">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Grenze ist als Datum angegeben."/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="ongoing" value="1">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Dauert an (EDTF ‘..’)."/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="endedUnknown" value="2">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Hat geendet, Zeitpunkt unbekannt."/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="unknown" value="3">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Unbekannt, ob/wann."/>
+      </eAnnotations>
+    </eLiterals>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="AnchorRelation">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Lage relativ zu einem Ankerereignis (angelehnt an Allen-Relationen)."/>
+    </eAnnotations>
+    <eLiterals name="before" value="0"/>
+    <eLiterals name="after" value="1"/>
+    <eLiterals name="during" value="2"/>
+    <eLiterals name="starts" value="3"/>
+    <eLiterals name="ends" value="4"/>
+    <eLiterals name="overlaps" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TimeAnchor" abstract="true" interface="true">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Alles, woran eine relative Zeitangabe verankert werden kann (z. B. ein Ereignis: „2 Jahre nach der Geburt“)."/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TimeSpan">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitpunkt oder Zeitraum. Daten als ISO-8601/EDTF-Zeichenketten, damit unscharfe Angaben verlustfrei bleiben."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="start" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Beginn (ISO 8601 bzw. EDTF, z. B. 2016, 2016-09, 2016-09-14)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="end" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Ende (ISO 8601 bzw. EDTF). Leer heißt nur in Verbindung mit endState=ongoing „dauert an“."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="startState" eType="#//BoundState" defaultValueLiteral="known">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Zustand des Beginns."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="endState" eType="#//BoundState" defaultValueLiteral="known">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Zustand des Endes."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="precision" eType="#//Precision" defaultValueLiteral="day">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Genauigkeit."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="qualifier" eType="#//Qualifier" defaultValueLiteral="exact">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Qualifier (ungefähr, unsicher, geschätzt …)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="earliestStart" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Frühester möglicher Beginn."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="latestStart" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Spätester möglicher Beginn."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="earliestEnd" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Frühestes mögliches Ende."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="latestEnd" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Spätestes mögliches Ende."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="edtf" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Verlustfreie EDTF-Darstellung, z. B. 1987~/2004-06?."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="originalText" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Originalformulierung der Quelle, z. B. „kurz nach der Wende“, „als die Oma krank wurde“."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="sortKey" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Sortierschlüssel zur Platzierung unscharfer Angaben auf Zeitachsen."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="anchor" eType="#//TimeAnchor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Ankerereignis für relative Zeit."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="anchorRelation" eType="#//AnchorRelation">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Lage zum Anker."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="offset" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Abstand zum Anker als ISO-8601-Dauer, z. B. P17Y."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="recurrence" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wiederholung (ISO 8601 R/… oder iCalendar RRULE), z. B. Umgang 14-tägig."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="calendar" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" defaultValueLiteral="gregorian">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Kalender der Originalangabe (gregorian, islamic, hebrew …)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="sequenceIndex" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Nur Reihenfolge bekannt (Lebenslinie ohne Daten)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Temporal" abstract="true">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Mixin für alles, was eine fachliche Gültigkeitszeit hat."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="validTime" eType="#//TimeSpan" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wann gilt es in der Welt (Gültigkeitszeit)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+</ecore:EPackage>

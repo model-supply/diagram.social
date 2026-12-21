@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Instrumentenkatalog. Die Instrumente sind EIGENE, vereinfachte Beispiele, die das Prinzip bekannter Verfahren
+  abbilden (Lebensrad/Outcome-Skalen, Ampel-Gefährdungseinschätzung, Skalierungsfrage, Checkliste).
+  Sie enthalten bewusst KEINE geschützten Itemtexte (z. B. Outcomes Star, SDQ, Kinderschutzbögen).
+  Versionierung: Lebensbereiche v1 → v2 (Dimension „Digitales“ ergänzt) zeigt Vergleichbarkeit über Versionsgrenzen.
+-->
+<instrument:InstrumentCatalog xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:instrument="http://diagram.social/model/instrument/0.1"
+    id="instrumente" title="Instrumentenkatalog (Beispiele)">
+
+  <instruments id="inst.lebensbereiche.v1" title="Lebensbereiche-Skala Jugendhilfe" canonicalId="inst.lebensbereiche" version="1"
+      kind="ratingScale" license="Beispielinstrument des Projekts"
+      scheduleProfile="Aufnahme, alle 6 Monate (Hilfeplanfortschreibung), Abschluss">
+    <validTime start="2019-01-01" end="2024-12-31"/>
+    <dimensions id="lb1.wohnen" code="wohnen" label="Wohnen und Alltag" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb1.familie" code="familie" label="Familie und Beziehungen" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb1.schule" code="schule" label="Schule/Ausbildung" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb1.gesundheit" code="gesundheit" label="Gesundheit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb1.gefuehle" code="gefuehle" label="Gefühle und Wohlbefinden" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb1.freunde" code="freunde" label="Freundschaften und Freizeit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb1.sicherheit" code="sicherheit" label="Sicherheit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb1.selbst" code="selbst" label="Selbstständigkeit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+  </instruments>
+
+  <instruments id="inst.lebensbereiche.v2" title="Lebensbereiche-Skala Jugendhilfe" canonicalId="inst.lebensbereiche" version="2"
+      kind="ratingScale" license="Beispielinstrument des Projekts" derivedFrom="inst.lebensbereiche.v1"
+      scheduleProfile="Aufnahme, alle 6 Monate (Hilfeplanfortschreibung), Abschluss">
+    <validTime start="2025-01-01" endState="ongoing"/>
+    <dimensions id="lb2.wohnen" code="wohnen" label="Wohnen und Alltag" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.familie" code="familie" label="Familie und Beziehungen" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.schule" code="schule" label="Schule/Ausbildung" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.gesundheit" code="gesundheit" label="Gesundheit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.gefuehle" code="gefuehle" label="Gefühle und Wohlbefinden" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.freunde" code="freunde" label="Freundschaften und Freizeit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.sicherheit" code="sicherheit" label="Sicherheit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.selbst" code="selbst" label="Selbstständigkeit" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+    <dimensions id="lb2.digital" code="digital" label="Digitales Leben und Medien" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
+  </instruments>
+
+  <instruments id="inst.gefaehrdung.v3" title="Gefährdungseinschätzung (Ampel), Beispielbogen" canonicalId="inst.gefaehrdung" version="3"
+      kind="riskAssessment" license="Beispielinstrument des Projekts (Prinzip angelehnt an kommunale Kinderschutzbögen)"
+      scheduleProfile="nach Meldung (Ersteinschätzung), bei neuer Information, vor Abschluss"
+      resultRule="Höchste Einzelbewertung ≥ 3 → rot; sonst ≥ 2 in zwei Bereichen → gelb; sonst grün. Fachliche Übersteuerung mit Begründung zulässig (Regelergebnis bleibt erhalten).">
+    <validTime start="2023-01-01" endState="ongoing"/>
+    <dimensions id="gef.versorgung" code="versorgung" label="Grundversorgung (Ernährung, Kleidung, Hygiene)" scaleMin="0" scaleMax="3" polarity="lowerIsBetter">
+      <scaleLabels>gewährleistet</scaleLabels><scaleLabels>leichte Mängel</scaleLabels><scaleLabels>erhebliche Mängel</scaleLabels><scaleLabels>nicht gewährleistet</scaleLabels>
+    </dimensions>
+    <dimensions id="gef.aufsicht" code="aufsicht" label="Aufsicht und Schutz" scaleMin="0" scaleMax="3" polarity="lowerIsBetter"/>
+    <dimensions id="gef.gesundheit" code="gesundheit" label="Gesundheitsfürsorge" scaleMin="0" scaleMax="3" polarity="lowerIsBetter"/>
+    <dimensions id="gef.zuwendung" code="zuwendung" label="Emotionale Zuwendung" scaleMin="0" scaleMax="3" polarity="lowerIsBetter"/>
+    <dimensions id="gef.gewalt" code="gewalt" label="Schutz vor Gewalt (auch miterlebte häusliche Gewalt)" scaleMin="0" scaleMax="3" polarity="lowerIsBetter"/>
+    <dimensions id="gef.kooperation" code="kooperation" label="Problemeinsicht und Kooperation der Eltern" scaleMin="0" scaleMax="3" polarity="lowerIsBetter"/>
+  </instruments>
+
+  <instruments id="inst.sicherheitsskala" title="Sicherheitsskala 0–10 (Skalierungsfrage, Signs-of-Safety-Prinzip)"
+      canonicalId="inst.sicherheitsskala" version="1" kind="scalingQuestion"
+      license="Skalierungsfrage als allgemeine Methode; Signs of Safety ist eine eingetragene Marke"
+      scheduleProfile="bei jedem Mapping, mindestens monatlich im Schutzprozess">
+    <validTime start="2020-01-01" endState="ongoing"/>
+    <dimensions id="sos.sicherheit" code="sicherheit" label="Wie sicher ist das Kind? (0 = Unterbringung nötig, 10 = Fall kann geschlossen werden)" scaleMin="0" scaleMax="10" polarity="higherIsBetter"/>
+  </instruments>
+
+  <instruments id="inst.hpg.checkliste" title="Checkliste Vorbereitung Hilfeplangespräch" canonicalId="inst.hpg.checkliste" version="2"
+      kind="checklist" license="Beispielinstrument des Projekts" scheduleProfile="vor jedem Hilfeplangespräch">
+    <validTime start="2022-01-01" endState="ongoing"/>
+    <dimensions id="chk.hpg" code="hpg" label="Vorbereitung" scaleMin="0" scaleMax="1">
+      <items id="chk.hpg.1" text="Kind/Jugendliche:r altersgerecht vorbereitet und beteiligt (§ 8 Abs. 1, § 36 Abs. 1 SGB VIII)" answerKind="yesNo"/>
+      <items id="chk.hpg.2" text="Personensorgeberechtigte eingeladen; Elternteil ohne Sorgerecht beteiligt, soweit es dem Kind nicht schadet (§ 36 Abs. 5)" answerKind="yesNo"/>
+      <items id="chk.hpg.3" text="Ziele der letzten Fortschreibung bewertet" answerKind="yesNo"/>
+      <items id="chk.hpg.4" text="Aktuelles Ökogramm/Netzwerkkarte vorhanden" answerKind="yesNo"/>
+      <items id="chk.hpg.5" text="Geschwisterbeziehungen berücksichtigt (§ 36 Abs. 2)" answerKind="yesNo"/>
+      <items id="chk.hpg.6" text="Bei Volljährigkeit absehbar: Zuständigkeitsübergang geprüft (§ 36b)" answerKind="yesNo"/>
+    </dimensions>
+  </instruments>
+
+  <instruments id="inst.netzwerkkarte" title="Netzwerkkarte (Erhebungsmethode)" canonicalId="inst.netzwerkkarte" version="1"
+      kind="diagramMethod" license="Methode nach Pantuček; Beispielumsetzung"
+      scheduleProfile="Aufnahme, bei Hilfeplanung, Abschluss (Vergleich)">
+    <validTime start="2015-01-01" endState="ongoing"/>
+  </instruments>
+
+  <!-- Ergänzung v0.2 -->
+  <instruments id="inst.fragebogen.kind" title="„Wie geht es dir?“ – Kinderfragebogen zur Hilfeplanung (Projektbeispiel)" canonicalId="inst.fragebogen.kind" version="1"
+      kind="questionnaire" license="Beispielinstrument des Projekts" scheduleProfile="vor jedem Hilfeplangespräch">
+    <validTime start="2025-01-01" endState="ongoing"/>
+    <dimensions id="fb.wohl" code="wohl" label="Wohlbefinden" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>gar nicht</scaleLabels><scaleLabels>wenig</scaleLabels><scaleLabels>teils, teils</scaleLabels><scaleLabels>ziemlich</scaleLabels><scaleLabels>sehr</scaleLabels>
+      <items id="fb.1" text="Ich fühle mich in meinem Zuhause wohl." answerKind="scale"/>
+      <items id="fb.2" text="In der Schule komme ich gut zurecht." answerKind="scale"/>
+      <items id="fb.3" text="Ich habe jemanden, mit dem ich über Sorgen reden kann." answerKind="yesNo"/>
+    </dimensions>
+    <dimensions id="fb.stimme" code="stimme" label="Meine Stimme im Hilfeplan">
+      <items id="fb.4" text="Was läuft gerade gut?" answerKind="text"/>
+      <items id="fb.5" text="Was soll sich ändern?" answerKind="text"/>
+      <items id="fb.6" text="Was sollen die Erwachsenen im Hilfeplangespräch unbedingt wissen?" answerKind="text"/>
+    </dimensions>
+  </instruments>
+
+  <instruments id="inst.gas.f5" title="Zielerreichungsskala (GAS) – Bogen zum Hilfeplan Noah B. (fiktiv)" canonicalId="inst.gas.f5" version="1"
+      kind="ratingScale" license="Methode GAS (Kiresuk &amp; Sherman); fallbezogene Stufenbeschreibungen" scheduleProfile="bei jeder Hilfeplanfortschreibung">
+    <validTime start="2025-06-01" endState="ongoing"/>
+    <dimensions id="gas.f5.schule" code="schule" label="Schule: in der Klasse bleiben" scaleMin="-2" scaleMax="2" polarity="higherIsBetter">
+      <scaleLabels>Schulausschluss</scaleLabels><scaleLabels>weitere Ordnungsmaßnahme</scaleLabels><scaleLabels>keine weitere Maßnahme</scaleLabels><scaleLabels>Versetzung ohne Auflagen</scaleLabels><scaleLabels>Versetzung, Klassenrat-Sprecher</scaleLabels>
+    </dimensions>
+    <dimensions id="gas.f5.wut" code="wut" label="Wut stoppen, bevor etwas kaputtgeht" scaleMin="-2" scaleMax="2" polarity="higherIsBetter">
+      <scaleLabels>mehrmals pro Woche Ausbrüche</scaleLabels><scaleLabels>etwa wöchentlich</scaleLabels><scaleLabels>höchstens zweimal im Monat</scaleLabels><scaleLabels>nutzt die Pause-Karte meist selbst</scaleLabels><scaleLabels>keine Ausbrüche mehr</scaleLabels>
+    </dimensions>
+    <dimensions id="gas.f5.umgang" code="umgang" label="Besuche bei Mama finden verlässlich statt" scaleMin="-2" scaleMax="2" polarity="higherIsBetter">
+      <scaleLabels>mehr als die Hälfte fällt aus</scaleLabels><scaleLabels>jeder dritte fällt aus</scaleLabels><scaleLabels>höchstens einer pro Quartal fällt aus</scaleLabels><scaleLabels>alle finden statt</scaleLabels><scaleLabels>alle finden statt, zusätzlich Telefonate</scaleLabels>
+    </dimensions>
+    <dimensions id="gas.f5.freunde" code="freunde" label="Freundschaften in der Klasse" scaleMin="-2" scaleMax="2" polarity="higherIsBetter">
+      <scaleLabels>wird abgelehnt, keine Wahl</scaleLabels><scaleLabels>eine einseitige Wahl</scaleLabels><scaleLabels>ein gegenseitiger Freund</scaleLabels><scaleLabels>zwei gegenseitige Freunde</scaleLabels><scaleLabels>fest in einer Gruppe</scaleLabels>
+    </dimensions>
+  </instruments>
+</instrument:InstrumentCatalog>

@@ -1,0 +1,67 @@
+{
+  "titel": "Soziale Diagramme – Modell und Beispielfälle",
+  "hinweis": "Alle Fälle, Personen und Organisationen sind fiktiv. Reihenfolge der Ecore-Dateien = Abhängigkeitsreihenfolge.",
+  "ecore": [
+    "ecore/time.ecore",
+    "ecore/codes.ecore",
+    "ecore/facts.ecore",
+    "ecore/instrument.ecore",
+    "ecore/symbol.ecore",
+    "ecore/view.ecore",
+    "ecore/casefile.ecore"
+  ],
+  "gemeinsam": [
+    {
+      "datei": "daten/gemeinsam/codelisten.xmi",
+      "titel": "Codelisten (Merkmale, Beziehungsarten, Ereignisarten, Rollen, Wertelisten)"
+    },
+    {
+      "datei": "daten/gemeinsam/register.xmi",
+      "titel": "Register: Organisationen, Orte, gesellschaftliche Ereignisse"
+    },
+    {
+      "datei": "daten/gemeinsam/instrumente.xmi",
+      "titel": "Instrumente (Skalen, Ampelbogen, Checkliste)"
+    },
+    {
+      "datei": "daten/gemeinsam/vorgaben.xmi",
+      "titel": "Vorgaben (Qualitätshandbuch, versioniert)"
+    },
+    {
+      "datei": "symbole/katalog.xmi",
+      "titel": "Symbolkatalog (Glyphen, Slots, Aspekte, Profile)"
+    }
+  ],
+  "faelle": [
+    {
+      "id": "fall-01",
+      "datei": "daten/faelle/fall-01-lena.xmi",
+      "titel": "Fall 01 · Lena M. (9) · SPFH § 31",
+      "fokus": "Migration, Trennung in der Pandemie, Ressourcen im Umfeld"
+    },
+    {
+      "id": "fall-02",
+      "datei": "daten/faelle/fall-02-yusuf.xmi",
+      "titel": "Fall 02 · Yusuf M. (14) · § 35a",
+      "fokus": "Geschwisterakte: verweist auf Personen aus Fall 01, Zweckbindung"
+    },
+    {
+      "id": "fall-03",
+      "datei": "daten/faelle/fall-03-kim.xmi",
+      "titel": "Fall 03 · Kim S. (17) · § 34/§ 41",
+      "fokus": "Name und Geschlecht im Zeitverlauf (SBGG), Übergangsplanung"
+    },
+    {
+      "id": "fall-04",
+      "datei": "daten/faelle/fall-04-mia.xmi",
+      "titel": "Fall 04 · Mia K. (2) · § 8a",
+      "fokus": "Gefährdungseinschätzung, Ampel, Signs of Safety, Wissensstand"
+    },
+    {
+      "id": "fall-05",
+      "datei": "daten/faelle/fall-05-noah.xmi",
+      "titel": "Fall 05 · Noah B. (12) · § 33/§ 37c · Vorzeige-Fall",
+      "fokus": "Alle Diagrammarten, Mess- und Antwortarten und Zeitfunktionen in einer Akte"
+    }
+  ]
+}

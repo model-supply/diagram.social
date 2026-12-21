@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Stammdaten-Register (ohne Fallbezug): Organisationen, Orte und gesellschaftliche/externe Ereignisse.
+  Alle Organisationen sind FIKTIV (Musterstadt). Die externen Ereignisse sind reale, öffentlich dokumentierte
+  Ereignisse; Daten mit qualifier="approximate" sind gerundet.
+  Diese Objekte werden von allen Fallakten per href referenziert – sie werden nie pro Fall neu angelegt (Regel R1).
+-->
+<facts:Register xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:facts="http://diagram.social/model/facts/0.1"
+    id="register" title="Stammdaten Musterstadt (fiktiv) und gesellschaftliche Ereignisse">
+
+  <!-- ============================================================ Orte -->
+  <subjects xsi:type="facts:Place" id="ort.musterstadt">
+    <kind href="codelisten.xmi#place.city"/>
+  </subjects>
+  <subjects xsi:type="facts:Place" id="ort.musterstadt.nord" geo="schema:28,24">
+    <kind href="codelisten.xmi#place.district"/>
+  </subjects>
+  <subjects xsi:type="facts:Place" id="ort.aleppo">
+    <kind href="codelisten.xmi#place.city"/>
+  </subjects>
+  <subjects xsi:type="facts:Place" id="ort.damaskus">
+    <kind href="codelisten.xmi#place.city"/>
+  </subjects>
+  <subjects xsi:type="facts:Place" id="ort.syrien">
+    <kind href="codelisten.xmi#place.country"/>
+  </subjects>
+  <subjects xsi:type="facts:Place" id="ort.deutschland">
+    <kind href="codelisten.xmi#place.country"/>
+  </subjects>
+
+  <!-- ============================================================ Organisationen (fiktiv) -->
+  <subjects xsi:type="facts:Organisation" id="o.jugendamt">
+    <kind href="codelisten.xmi#org.youthOffice"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.grundschule">
+    <kind href="codelisten.xmi#org.school"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.gesamtschule">
+    <kind href="codelisten.xmi#org.school"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.kita">
+    <kind href="codelisten.xmi#org.kita"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.kinderarzt">
+    <kind href="codelisten.xmi#org.health"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.kjp">
+    <kind href="codelisten.xmi#org.health"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.traeger">
+    <kind href="codelisten.xmi#org.provider"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.wohngruppe">
+    <kind href="codelisten.xmi#org.residential"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.familiengericht">
+    <kind href="codelisten.xmi#org.court"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.sportverein">
+    <kind href="codelisten.xmi#org.club"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.beratungsstelle">
+    <kind href="codelisten.xmi#org.counselling"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.jobcenter">
+    <kind href="codelisten.xmi#org.jobcenter"/>
+  </subjects>
+  <subjects xsi:type="facts:Organisation" id="o.polizei">
+    <kind href="codelisten.xmi#org.police"/>
+  </subjects>
+
+  <!-- Namen von Organisationen sind ebenfalls zeitlich gültige Aussagen (Leitprinzip 2, auch für Organisationen und Orte) -->
+  <!-- Ergänzung v0.2: Orte für die Sozialraumkarte. geo = schematische Lage auf einer Stadtteilskizze (schema:x,y, 0–100 × 0–60), keine echten Koordinaten. -->
+  <subjects xsi:type="facts:Place" id="ort.musterstadt.sued" geo="schema:72,40"><kind href="codelisten.xmi#place.district"/></subjects>
+  <subjects xsi:type="facts:Place" id="ort.schule.nord" geo="schema:20,12"><kind href="codelisten.xmi#place.school"/></subjects>
+  <subjects xsi:type="facts:Place" id="ort.jz" geo="schema:45,22"><kind href="codelisten.xmi#place.leisure"/></subjects>
+  <subjects xsi:type="facts:Place" id="ort.sportplatz" geo="schema:10,36"><kind href="codelisten.xmi#place.leisure"/></subjects>
+  <subjects xsi:type="facts:Place" id="ort.park.bahnhof" geo="schema:60,24"><kind href="codelisten.xmi#place.public"/></subjects>
+  <subjects xsi:type="facts:Place" id="ort.praxis" geo="schema:50,44"><kind href="codelisten.xmi#place.service"/></subjects>
+  <subjects xsi:type="facts:Place" id="ort.rathaus" geo="schema:42,54"><kind href="codelisten.xmi#place.service"/></subjects>
+  <subjects xsi:type="facts:Place" id="ort.familienzentrum" geo="schema:64,34"><kind href="codelisten.xmi#place.service"/></subjects>
+  <subjects xsi:type="facts:Organisation" id="o.jugendzentrum"><kind href="codelisten.xmi#org.provider"/></subjects>
+  <subjects xsi:type="facts:Organisation" id="o.pkd"><kind href="codelisten.xmi#org.provider"/></subjects>
+  <subjects xsi:type="facts:Organisation" id="o.praxis.kaya"><kind href="codelisten.xmi#org.health"/></subjects>
+
+  <statements xsi:type="facts:Assertion" id="a.o.jugendamt.name" subject="o.jugendamt" value="Jugendamt Musterstadt">
+    <validTime start="1991" precision="year" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.grundschule.name" subject="o.grundschule" value="Grundschule am Park">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.gesamtschule.name" subject="o.gesamtschule" value="Gesamtschule Nord">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.kita.name" subject="o.kita" value="Kita Sonnenblume">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.kinderarzt.name" subject="o.kinderarzt" value="Kinderarztpraxis Dr. Muster">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.kjp.name" subject="o.kjp" value="Kinder- und Jugendpsychiatrie (Ambulanz)">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <!-- Trägerwechsel/Umbenennung als Beispiel: derselbe Träger, neuer Name ab 2024 -->
+  <statements xsi:type="facts:Assertion" id="a.o.traeger.name1" subject="o.traeger" value="Familienhilfe Musterstadt e. V.">
+    <validTime start="2005" end="2023-12-31" precision="year"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.traeger.name2" subject="o.traeger" value="Lebenswege gGmbH">
+    <validTime start="2024-01-01" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.wohngruppe.name" subject="o.wohngruppe" value="Wohngruppe Lindenhof">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.familiengericht.name" subject="o.familiengericht" value="Amtsgericht Musterstadt – Familiengericht">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.sportverein.name" subject="o.sportverein" value="TSV Musterstadt">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.beratungsstelle.name" subject="o.beratungsstelle" value="Erziehungsberatungsstelle">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.jobcenter.name" subject="o.jobcenter" value="Jobcenter Musterstadt">
+    <validTime start="2005" precision="year" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.o.polizei.name" subject="o.polizei" value="Polizeiinspektion Musterstadt">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.musterstadt.name" subject="ort.musterstadt" value="Musterstadt">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.nord.name" subject="ort.musterstadt.nord" value="Musterstadt-Nord">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.aleppo.name" subject="ort.aleppo" value="Aleppo">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.damaskus.name" subject="ort.damaskus" value="Damaskus">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.syrien.name" subject="ort.syrien" value="Syrien">
+    <validTime startState="unknown" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.de.name" subject="ort.deutschland" value="Deutschland">
+    <validTime start="1990-10-03" endState="ongoing"/>
+    <property href="codelisten.xmi#prop.name.used"/>
+  </statements>
+
+  <!-- ============================================================ Gesellschaftliche und externe Ereignisse
+       Einmal angelegt, in allen Fällen referenziert (über Influence-Aussagen mit Fallbezug). -->
+  <statements xsi:type="facts:Event" id="ext.krieg.syrien" title="Bürgerkrieg in Syrien" scope="globalHistorical" place="ort.syrien"
+      externalRef="https://www.wikidata.org/wiki/Q193571">
+    <validTime start="2011-03" precision="month" endState="ongoing"/>
+    <type href="codelisten.xmi#evt.war"/>
+  </statements>
+  <statements xsi:type="facts:Event" id="ext.pstg.divers" title="Geschlechtseintrag „divers“ wird möglich (PStG)" scope="legalNormative"
+      jurisdiction="DE" place="ort.deutschland">
+    <validTime start="2018-12-22"/>
+    <type href="codelisten.xmi#evt.law"/>
+  </statements>
+  <statements xsi:type="facts:Event" id="ext.corona.lockdown1" title="Corona: erste Kontaktbeschränkungen und Schul-/Kitaschließungen"
+      scope="societal" jurisdiction="DE" place="ort.deutschland">
+    <validTime start="2020-03-16" end="2020-05-04" qualifier="approximate"/>
+    <type href="codelisten.xmi#evt.pandemic"/>
+  </statements>
+  <statements xsi:type="facts:Event" id="ext.corona.lockdown2" title="Corona: zweiter Lockdown, Schulschließungen"
+      scope="societal" jurisdiction="DE" place="ort.deutschland">
+    <validTime start="2020-12-16" end="2021-03" precision="month" qualifier="approximate"/>
+    <type href="codelisten.xmi#evt.pandemic"/>
+  </statements>
+  <statements xsi:type="facts:Event" id="ext.kjsg" title="Kinder- und Jugendstärkungsgesetz (KJSG) tritt in Kraft"
+      scope="legalNormative" jurisdiction="DE" place="ort.deutschland">
+    <validTime start="2021-06-10"/>
+    <type href="codelisten.xmi#evt.law"/>
+  </statements>
+  <statements xsi:type="facts:Event" id="ext.energiekrise" title="Energie- und Preiskrise"
+      scope="societal" place="ort.deutschland">
+    <validTime start="2022" end="2023" precision="year" qualifier="approximate"/>
+    <type href="codelisten.xmi#evt.economic"/>
+  </statements>
+  <statements xsi:type="facts:Event" id="ext.sbgg" title="Selbstbestimmungsgesetz (SBGG) tritt in Kraft, inkl. Offenbarungsverbot § 13"
+      scope="legalNormative" jurisdiction="DE" place="ort.deutschland">
+    <validTime start="2024-11-01"/>
+    <type href="codelisten.xmi#evt.law"/>
+  </statements>
+
+  <sources id="src.register" kind="document" title="Öffentliche Quellen (Gesetzblätter, Pressemitteilungen); Organisationen fiktiv"/>
+  <!-- Ergänzung v0.2: Namen und Standorte -->
+  <statements xsi:type="facts:Assertion" id="a.ort.sued.name" subject="ort.musterstadt.sued" value="Musterstadt-Süd"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.schule.name" subject="ort.schule.nord" value="Schulgelände Gesamtschule Nord"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.jz.name" subject="ort.jz" value="Jugendzentrum „Kiste“"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.sportplatz.name" subject="ort.sportplatz" value="Sportplatz TSV"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.park.name" subject="ort.park.bahnhof" value="Park am Bahnhof"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.praxis.name" subject="ort.praxis" value="Praxishaus Lindenstraße"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.rathaus.name" subject="ort.rathaus" value="Rathaus (Jugendamt)"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.jz.name" subject="o.jugendzentrum" value="Jugendzentrum „Kiste“"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.pkd.name" subject="o.pkd" value="Pflegekinderdienst Musterstadt"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.kaya.name" subject="o.praxis.kaya" value="Praxis für Kinder- und Jugendlichenpsychotherapie"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.gesamtschule.ort" subject="o.gesamtschule" valueSubject="ort.schule.nord" note="Standort"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.jz.ort" subject="o.jugendzentrum" valueSubject="ort.jz" note="Standort"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.sportverein.ort" subject="o.sportverein" valueSubject="ort.sportplatz" note="Standort"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.kaya.ort" subject="o.praxis.kaya" valueSubject="ort.praxis" note="Standort"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.jugendamt.ort" subject="o.jugendamt" valueSubject="ort.rathaus" note="Standort"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.ort.fz.name" subject="ort.familienzentrum" value="Familienzentrum am Markt"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.beratung.ort" subject="o.beratungsstelle" valueSubject="ort.familienzentrum" note="Standort"><validTime startState="unknown" endState="ongoing"/><property href="codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Event" id="ext.ehefueralle" title="„Ehe für alle“: Eheschließung gleichgeschlechtlicher Paare, Umwandlung von Lebenspartnerschaften möglich"
+      scope="legalNormative" jurisdiction="DE" place="ort.deutschland">
+    <validTime start="2017-10-01"/>
+    <type href="codelisten.xmi#evt.law"/>
+  </statements>
+  <statements xsi:type="facts:Event" id="ext.corona.welle2" title="Corona: zweite Infektionswelle mit hoher Sterblichkeit älterer Menschen"
+      scope="globalHistorical" place="ort.deutschland">
+    <validTime start="2020-10" end="2021-02" precision="month" qualifier="approximate"/>
+    <type href="codelisten.xmi#evt.pandemic"/>
+  </statements>
+  <!-- Kontaktdaten (fiktiv: Domains *.example, Vorwahl 000) – zeitlich gültig wie alle Angaben -->
+  <statements xsi:type="facts:Assertion" id="a.o.jugendamt.tel" subject="o.jugendamt" value="+49 000 4711-0" recordedAt="2020"><validTime start="2020" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.jugendamt.mail" subject="o.jugendamt" value="jugendamt@musterstadt.example" recordedAt="2020"><validTime start="2020" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.jugendamt.adr" subject="o.jugendamt" value="Rathausplatz 1, 00000 Musterstadt" recordedAt="1991"><validTime start="1991" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.address"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.jugendamt.erreichbar" subject="o.jugendamt" value="Mo–Fr 8–12 Uhr, Do 14–18 Uhr; Kinderschutz-Bereitschaft rund um die Uhr" recordedAt="2020"><validTime start="2020" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.availability"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.gesamtschule.tel" subject="o.gesamtschule" value="+49 000 3690-0" recordedAt="2015"><validTime start="2015" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.gesamtschule.mail" subject="o.gesamtschule" value="sekretariat@gesamtschule-nord.example" recordedAt="2015"><validTime start="2015" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.gesamtschule.adr" subject="o.gesamtschule" value="Schulstraße 20, 00000 Musterstadt" recordedAt="2015"><validTime start="2015" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.address"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.kinderarzt.tel" subject="o.kinderarzt" value="+49 000 1234 56" recordedAt="2010"><validTime start="2010" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.traeger.adr1" subject="o.traeger" value="Marktgasse 3, 00000 Musterstadt" recordedAt="2005"><validTime start="2005" precision="year" end="2024-12-31"/><property href="codelisten.xmi#prop.contact.address"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.traeger.adr2" subject="o.traeger" value="Lebenswege-Haus, Parkallee 9, 00000 Musterstadt" recordedAt="2025-01-01"><validTime start="2025-01-01" endState="ongoing"/><property href="codelisten.xmi#prop.contact.address"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.traeger.tel" subject="o.traeger" value="+49 000 9876-0" recordedAt="2005"><validTime start="2005" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.traeger.mail" subject="o.traeger" value="kontakt@lebenswege.example" recordedAt="2025-01-01"><validTime start="2025-01-01" endState="ongoing"/><property href="codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.pkd.tel" subject="o.pkd" value="+49 000 4711-260" recordedAt="2020"><validTime start="2020" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.praxis.kaya.tel" subject="o.praxis.kaya" value="+49 000 2468 10" recordedAt="2019"><validTime start="2019" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.praxis.kaya.mail" subject="o.praxis.kaya" value="praxis@kjp-kaya.example" recordedAt="2019"><validTime start="2019" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.o.familiengericht.tel" subject="o.familiengericht" value="+49 000 5550-0" recordedAt="2000"><validTime start="2000" precision="year" endState="ongoing"/><property href="codelisten.xmi#prop.contact.phone"/></statements>
+</facts:Register>

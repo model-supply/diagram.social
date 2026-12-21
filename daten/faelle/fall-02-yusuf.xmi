@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FALL 02 · Yusuf M. (14) · Eingliederungshilfe bei (drohender) seelischer Behinderung (§ 35a SGB VIII)
+  VOLLSTÄNDIG FIKTIV.
+
+  Was dieser Fall zeigt:
+  - Geschwisterakte (W4): eigene Fallakte, eigene Hauptperson. Die Hauptperson ist die Person p.yusuf aus Fall 01 –
+    sie wird NICHT neu angelegt (W5), sondern per href referenziert. Ebenso Eltern, Schwester, Fachkraft, Teamleitung.
+  - Zweckbindung: Aussagen dieser Akte (z. B. die § 35a-Feststellung) gehören zu Fall 02 und erscheinen in Fall 01 nicht.
+    Umgekehrt darf Fall 02 aus Fall 01 nur nutzen, was der CaseLink freigibt (§ 63 Abs. 2 SGB VIII: unmittelbarer
+    Sachzusammenhang). Gesundheitsdaten der Mutter sind NICHT freigegeben (anvertraute Daten, § 65).
+  - Dieselbe Beziehung, neue Episode: Fußballverein 2020–2025, Wiedereintritt 2026.
+  - Das Genogramm für Yusuf ist nur eine andere Ansicht (Fokus Yusuf) auf dieselben Fakten aus Fall 01.
+  - Verspätet erledigte Pflichtvorgabe (Stellungnahme § 35a) und begründet entfallene Netzwerkkarte.
+-->
+<casefile:Case xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:casefile="http://diagram.social/model/casefile/0.1" xmlns:facts="http://diagram.social/model/facts/0.1"
+    xmlns:instrument="http://diagram.social/model/instrument/0.1" xmlns:view="http://diagram.social/model/view/0.1"
+    id="fall02" fileNumber="JA-MS-2025-1102" title="Yusuf M. – Eingliederungshilfe § 35a"
+    mainPerson="fall-01-lena.xmi#p.yusuf" responsibleOrganisation="../gemeinsam/register.xmi#o.jugendamt"
+    purpose="Prüfung und Leistung der Eingliederungshilfe für Yusuf (Teilhabe am Schulleben)."
+    protocol="../gemeinsam/vorgaben.xmi#qh.hze.v3">
+  <validTime start="2025-11-03" endState="ongoing"/>
+  <kind href="../gemeinsam/codelisten.xmi#case.kind.integration"/>
+  <legalBasis href="../gemeinsam/codelisten.xmi#law.sgb8.35a"/>
+
+  <phases><validTime start="2025-11-03" end="2025-12-14"/><phase href="../gemeinsam/codelisten.xmi#phase.intake"/></phases>
+  <phases><validTime start="2025-12-15" end="2026-01-19"/><phase href="../gemeinsam/codelisten.xmi#phase.assessment"/></phases>
+  <phases><validTime start="2026-01-20" end="2026-02-01"/><phase href="../gemeinsam/codelisten.xmi#phase.planning"/></phases>
+  <phases><validTime start="2026-02-02" endState="ongoing"/><phase href="../gemeinsam/codelisten.xmi#phase.delivery"/></phases>
+
+  <participants id="cp.f2.yusuf" actor="fall-01-lena.xmi#p.yusuf" recordedAt="2025-11-03">
+    <validTime start="2025-11-03" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.main"/></participants>
+  <participants id="cp.f2.amal" actor="fall-01-lena.xmi#p.amal" recordedAt="2025-11-03">
+    <validTime start="2025-11-03" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.custodian"/></participants>
+  <participants id="cp.f2.karim" actor="fall-01-lena.xmi#p.karim" recordedAt="2025-11-03">
+    <validTime start="2025-11-03" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.custodian"/></participants>
+  <participants id="cp.f2.becker" actor="fall-01-lena.xmi#p.becker" onBehalfOf="../gemeinsam/register.xmi#o.jugendamt" recordedAt="2025-11-03">
+    <validTime start="2025-11-03" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.caseManager"/></participants>
+  <participants id="cp.f2.neumann" actor="p.neumann" onBehalfOf="../gemeinsam/register.xmi#o.kjp" recordedAt="2025-12-15">
+    <validTime start="2025-12-15" end="2026-01-15"/><role href="../gemeinsam/codelisten.xmi#role.expert35a"/></participants>
+  <participants id="cp.f2.demir" actor="p.demir" onBehalfOf="../gemeinsam/register.xmi#o.traeger" recordedAt="2026-02-02">
+    <validTime start="2026-02-02" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.provider"/></participants>
+  <participants id="cp.f2.hoffmann" actor="fall-01-lena.xmi#p.hoffmann" recordedAt="2025-11-03">
+    <validTime start="2025-11-03" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.teamLead"/></participants>
+
+  <!-- Neue Personen und Beziehungen (nur, was es in Fall 01 noch nicht gab) -->
+  <subjects xsi:type="facts:Person" id="p.neumann" pseudonym="Facharzt KJP"/>
+  <subjects xsi:type="facts:Person" id="p.demir" pseudonym="Lerncoach"/>
+  <subjects xsi:type="facts:Person" id="p.can" pseudonym="Freund"/>
+  <subjects xsi:type="facts:Person" id="p.wagner" pseudonym="Klassenlehrer"/>
+
+  <subjects xsi:type="facts:Relationship" id="r.yusuf.gesamtschule" source="fall-01-lena.xmi#p.yusuf" target="../gemeinsam/register.xmi#o.gesamtschule">
+    <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
+    <episodes id="ep.yusuf.gesamtschule" recordedAt="2025-11-03"><validTime start="2023-08-01" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.attends"/></episodes>
+  </subjects>
+  <!-- EINE Beziehung zum Verein, ZWEI Episoden (Austritt in der Angstphase, Wiedereintritt) -->
+  <subjects xsi:type="facts:Relationship" id="r.yusuf.tsv" source="fall-01-lena.xmi#p.yusuf" target="../gemeinsam/register.xmi#o.sportverein">
+    <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
+    <episodes id="ep.yusuf.tsv.1" recordedAt="2025-11-03"><validTime start="2020-09" end="2025-06" precision="month"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.member"/></episodes>
+    <episodes id="ep.yusuf.tsv.2" recordedAt="2026-09-14"><validTime start="2026-09-01" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.member"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.yusuf.can" source="fall-01-lena.xmi#p.yusuf" target="p.can">
+    <family href="../gemeinsam/codelisten.xmi#relf.friend"/>
+    <episodes id="ep.yusuf.can" recordedAt="2025-11-03"><validTime start="2023-09" precision="month" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.friend"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.wagner.yusuf" source="p.wagner" target="fall-01-lena.xmi#p.yusuf" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
+    <episodes id="ep.wagner.yusuf" recordedAt="2025-11-03"><validTime start="2023-08-01" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.teacher"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.neumann.yusuf" source="p.neumann" target="fall-01-lena.xmi#p.yusuf" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
+    <episodes id="ep.neumann.yusuf" recordedAt="2025-12-15"><validTime start="2025-12-15" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.doctor"/></episodes>
+  </subjects>
+  <subjects xsi:type="facts:Relationship" id="r.demir.yusuf" source="p.demir" target="fall-01-lena.xmi#p.yusuf" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
+    <episodes id="ep.demir.yusuf" recordedAt="2026-02-02"><validTime start="2026-02-02" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.carer"/></episodes>
+  </subjects>
+
+  <sources id="src.f2.schule" kind="thirdPartyReport" title="Mitteilung der Schule zu Fehlzeiten" date="2025-10-28" author="p.wagner"/>
+  <sources id="src.f2.stellungnahme" kind="document" title="Stellungnahme nach § 35a Abs. 1a SGB VIII" date="2026-01-15" author="p.neumann"/>
+  <sources id="src.f2.gespraech" kind="conversation" title="Gespräch mit Yusuf" date="2025-11-12" author="fall-01-lena.xmi#p.becker"/>
+
+  <!-- ================================================================ Ereignisse -->
+  <statements xsi:type="facts:Event" id="e.f2.fehlzeiten" title="Zunehmende Schulvermeidung" recordedAt="2025-10-28" source="src.f2.schule">
+    <validTime start="2025-09-08" end="2025-11-30"/><type href="../gemeinsam/codelisten.xmi#evt.school.absence"/>
+    <participants actor="fall-01-lena.xmi#p.yusuf"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f2.fallbeginn" title="Antrag auf Eingliederungshilfe" scope="institutional" recordedAt="2025-11-03">
+    <validTime start="2025-11-03"/><type href="../gemeinsam/codelisten.xmi#evt.case.opened"/>
+    <participants actor="fall-01-lena.xmi#p.yusuf"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f2.diagnose" title="Fachärztliche Feststellung" sensitivity="specialCategory" recordedAt="2026-01-15" source="src.f2.stellungnahme">
+    <validTime start="2026-01-15"/><type href="../gemeinsam/codelisten.xmi#evt.diagnosis"/>
+    <participants actor="fall-01-lena.xmi#p.yusuf"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f2.hpg1" title="Hilfeplangespräch (Aufstellung)" scope="institutional" recordedAt="2026-02-02"><validTime start="2026-02-02"/><type href="../gemeinsam/codelisten.xmi#evt.hpg"/></statements>
+  <statements xsi:type="facts:Event" id="e.f2.hpg2" title="Hilfeplangespräch (Fortschreibung)" scope="institutional" recordedAt="2026-08-03"><validTime start="2026-08-03"/><type href="../gemeinsam/codelisten.xmi#evt.hpg"/></statements>
+  <statements xsi:type="facts:Event" id="e.f2.hpg3" title="Hilfeplangespräch (geplant)" scope="institutional" modality="planned" recordedAt="2026-08-03"><validTime start="2027-02-01"/><type href="../gemeinsam/codelisten.xmi#evt.hpg"/></statements>
+  <statements xsi:type="facts:Event" id="e.f2.geburt.can" title="Geburt Can" recordedAt="2025-11-12"><validTime start="2012" precision="year"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/>
+    <participants actor="p.can"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+
+  <!-- Einfluss über die Aktengrenze: Ursache ist die Trennung aus Fall 01 (Ereignisart durch den CaseLink freigegeben) -->
+  <statements xsi:type="facts:Influence" id="inf.f2.trennung" cause="fall-01-lena.xmi#e.trennung" effect="a.yusuf.angst" direction="risk" certainty="hypothesis" lag="P4Y" statedBy="p.neumann" recordedAt="2026-01-15" source="src.f2.stellungnahme">
+    <effectKind href="../gemeinsam/codelisten.xmi#effect.worsens"/></statements>
+  <statements xsi:type="facts:Influence" id="inf.f2.flucht" cause="fall-01-lena.xmi#e.flucht" effect="a.yusuf.angst" direction="risk" certainty="hypothesis" statedBy="p.neumann" recordedAt="2026-01-15" source="src.f2.stellungnahme"
+      note="Frühe Fluchterfahrung im Alter von 3 Jahren als möglicher Belastungsfaktor.">
+    <effectKind href="../gemeinsam/codelisten.xmi#effect.worsens"/><mechanism href="../gemeinsam/codelisten.xmi#mech.trauma"/></statements>
+
+  <!-- ================================================================ Aussagen über Yusuf (in DIESER Akte erhoben) -->
+  <statements xsi:type="facts:Assertion" id="a.yusuf.angst" subject="fall-01-lena.xmi#p.yusuf" value="Angststörung mit Schulvermeidung (fachärztlich festgestellt)"
+      certainty="confirmed" sensitivity="specialCategory" recordedAt="2026-01-15" source="src.f2.stellungnahme">
+    <validTime start="2025-06" precision="month" qualifier="approximate" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.health.mental"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.teilhabe" subject="fall-01-lena.xmi#p.yusuf" value="Teilhabebeeinträchtigung im Bereich Schule und Freizeit (§ 35a Abs. 1 Satz 1 Nr. 2)"
+      sensitivity="specialCategory" statedBy="fall-01-lena.xmi#p.becker" recordedAt="2026-01-20">
+    <validTime start="2025-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.disability"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.besserung" subject="fall-01-lena.xmi#p.yusuf" value="deutliche Besserung, Schulbesuch an 4 von 5 Tagen"
+      sensitivity="specialCategory" statedBy="p.demir" recordedAt="2026-08-03">
+    <validTime start="2026-06" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.health.status"/><valueConcept href="../gemeinsam/codelisten.xmi#health.recovery"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.emo.angst" subject="fall-01-lena.xmi#p.yusuf" value="„Morgens bekomme ich Bauchweh, wenn ich an die Schule denke.“" statedBy="fall-01-lena.xmi#p.yusuf" perspective="fall-01-lena.xmi#p.yusuf" recordedAt="2025-11-12" source="src.f2.gespraech">
+    <validTime start="2025-06" end="2026-08" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.fear"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.emo.ruhe" subject="fall-01-lena.xmi#p.yusuf" value="ruhiger, „es geht wieder“" statedBy="fall-01-lena.xmi#p.yusuf" perspective="fall-01-lena.xmi#p.yusuf" recordedAt="2026-09-14">
+    <validTime start="2026-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.calm"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.st.technik" subject="fall-01-lena.xmi#p.yusuf" value="technisch begabt, repariert Fahrräder" statedBy="p.wagner" recordedAt="2025-11-03" source="src.f2.schule"><validTime start="2023" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.st.bruder" subject="fall-01-lena.xmi#p.yusuf" value="verlässlicher großer Bruder" statedBy="fall-01-lena.xmi#p.amal" recordedAt="2025-11-12"><validTime start="2017" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.int.fussball" subject="fall-01-lena.xmi#p.yusuf" value="Fußball" recordedAt="2025-11-12" source="src.f2.gespraech"><validTime start="2020" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.interest"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.int.gaming" subject="fall-01-lena.xmi#p.yusuf" value="Computerspiele (online mit Can)" recordedAt="2025-11-12" source="src.f2.gespraech"><validTime start="2022" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.interest"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.wunsch" subject="fall-01-lena.xmi#p.yusuf" value="wieder Fußball im Verein spielen" statedBy="fall-01-lena.xmi#p.yusuf" perspective="fall-01-lena.xmi#p.yusuf" recordedAt="2025-11-12"><validTime start="2025-11" end="2026-09" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.wish"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.belastung" subject="fall-01-lena.xmi#p.yusuf" value="Leistungsdruck, Mobbing-Erfahrung in Klasse 7" statedBy="fall-01-lena.xmi#p.yusuf" recordedAt="2025-11-12"><validTime start="2024-09" end="2025-07" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.burden"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yusuf.schutz" subject="fall-01-lena.xmi#p.yusuf" value="enger Freund Can" recordedAt="2025-11-12"><validTime start="2023-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.protective.factor"/></statements>
+
+  <!-- Weitere Personen -->
+  <statements xsi:type="facts:Assertion" id="a.neumann.n" subject="p.neumann" value="Dr. Jan Neumann" recordedAt="2025-12-15"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.neumann.gi" subject="p.neumann" recordedAt="2025-12-15"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.demir.n" subject="p.demir" value="Ali Demir" recordedAt="2026-02-02"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.demir.gi" subject="p.demir" recordedAt="2026-02-02"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.can.n" subject="p.can" value="Can" recordedAt="2025-11-12"><validTime start="2012" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.can.gi" subject="p.can" recordedAt="2025-11-12"><validTime start="2012" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.wagner.n" subject="p.wagner" value="Herr Wagner" recordedAt="2025-11-03"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.wagner.gi" subject="p.wagner" recordedAt="2025-11-03"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+
+  <!-- Beziehungsqualität -->
+  <statements xsi:type="facts:Assertion" id="q.yusuf.schule.stress1" subject="r.yusuf.gesamtschule" valueNumber="3" statedBy="fall-01-lena.xmi#p.yusuf" recordedAt="2025-11-12"><validTime start="2024-09" end="2026-03" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.stress"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yusuf.schule.stress2" subject="r.yusuf.gesamtschule" valueNumber="1" statedBy="fall-01-lena.xmi#p.yusuf" recordedAt="2026-08-03"><validTime start="2026-04" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.stress"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yusuf.schule.st" subject="r.yusuf.gesamtschule" valueNumber="1" recordedAt="2025-11-03"><validTime start="2023-08-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yusuf.tsv.st" subject="r.yusuf.tsv" valueNumber="3" recordedAt="2025-11-12"><validTime start="2020-09" end="2025-06" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yusuf.tsv.st2" subject="r.yusuf.tsv" valueNumber="2" recordedAt="2026-09-14"><validTime start="2026-09-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yusuf.can.st" subject="r.yusuf.can" valueNumber="3" recordedAt="2025-11-12"><validTime start="2023-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yusuf.can.halt" subject="r.yusuf.can" recordedAt="2025-11-12"><validTime start="2023-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.social"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.demir.yusuf.halt" subject="r.demir.yusuf" recordedAt="2026-02-02"><validTime start="2026-02-02" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.practical"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.demir.yusuf.st" subject="r.demir.yusuf" valueNumber="2" recordedAt="2026-08-03"><validTime start="2026-02-02" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.wagner.yusuf.halt" subject="r.wagner.yusuf" recordedAt="2026-08-03"><validTime start="2026-02" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.informational"/></statements>
+  <!-- Aussage in DIESER Akte über die Geschwisterbeziehung aus Fall 01 (Beziehung wird referenziert, nicht neu angelegt) -->
+  <statements xsi:type="facts:Assertion" id="q.f2.yusuf.lena.fuersorge" subject="fall-01-lena.xmi#r.lena.yusuf" valueSubject="fall-01-lena.xmi#p.yusuf" value="Yusuf passt nachmittags auf Lena auf" statedBy="fall-01-lena.xmi#p.amal" recordedAt="2025-11-12">
+    <validTime start="2021" end="2025-06" precision="year"/><property href="../gemeinsam/codelisten.xmi#rq.caretaking"/></statements>
+  <!-- Kontaktdaten (fiktiv: Domains *.example, Vorwahl 000 – nicht erreichbar); zeitlich gültig wie alle Angaben -->
+  <statements xsi:type="facts:Assertion" id="a.neumann.mail" subject="p.neumann" value="praxis@kjp-neumann.example" recordedAt="2025-01-15"><validTime start="2025-01-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.neumann.tel" subject="p.neumann" value="+49 000 2222 40" recordedAt="2025-01-15"><validTime start="2025-01-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.neumann.erreichbar" subject="p.neumann" value="Termine nur nach Vereinbarung" recordedAt="2025-01-15"><validTime start="2025-01-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.availability"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.demir.mail" subject="p.demir" value="a.demir@lerncoaching.example" recordedAt="2025-02-01"><validTime start="2025-02-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.demir.mobil" subject="p.demir" value="+49 000 1555 0512" recordedAt="2025-02-01"><validTime start="2025-02-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.mobile"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.wagner.mail" subject="p.wagner" value="wagner@gesamtschule-nord.example" recordedAt="2024-09-02"><validTime start="2024-09-02" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.wagner.tel" subject="p.wagner" value="+49 000 3690-0" recordedAt="2024-09-02"><validTime start="2024-09-02" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.wagner.erreichbar" subject="p.wagner" value="über das Sekretariat" recordedAt="2024-09-02"><validTime start="2024-09-02" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.availability"/></statements>
+
+  <!-- ================================================================ Bewertungen -->
+  <assessments id="rs.f2.1" instrument="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v2" subject="fall-01-lena.xmi#p.yusuf" rater="fall-01-lena.xmi#p.yusuf" recordedBy="fall-01-lena.xmi#p.becker" recordedAt="2025-12-01">
+    <validTime start="2025-12-01"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.wohnen" value="7"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.familie" value="6"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.schule" value="2"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.gesundheit" value="4"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.gefuehle" value="3"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.freunde" value="4"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.sicherheit" value="7"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.selbst" value="5"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.digital" value="6" comment="viel Zeit online, aber sozial eingebunden"/>
+  </assessments>
+  <assessments id="rs.f2.2" instrument="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v2" subject="fall-01-lena.xmi#p.yusuf" rater="fall-01-lena.xmi#p.yusuf" recordedBy="p.demir" recordedAt="2026-06-10">
+    <validTime start="2026-06-10"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.wohnen" value="7"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.familie" value="7"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.schule" value="5"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.gesundheit" value="6"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.gefuehle" value="6"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.freunde" value="6"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.sicherheit" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.selbst" value="6"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.digital" value="6"/>
+  </assessments>
+
+  <!-- ================================================================ Ziele, Maßnahmen, Pläne -->
+  <goals id="goal.f2.schule" title="Yusuf besucht die Schule regelmäßig (mindestens 90 % der Tage)" subject="fall-01-lena.xmi#p.yusuf" measuredBy="../gemeinsam/instrumente.xmi#lb2.schule" targetValue="7" recordedAt="2026-02-02">
+    <validTime start="2026-02-02" endState="ongoing"/><level href="../gemeinsam/codelisten.xmi#goalLevel.rahmen"/><due start="2027-02-01"/>
+    <statusHistory><validTime start="2026-02-02" end="2026-08-02"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory>
+    <statusHistory note="Schulbesuch an 4 von 5 Tagen"><validTime start="2026-08-03" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.partly"/></statusHistory></goals>
+  <goals id="goal.f2.verein" title="Yusuf spielt wieder im Verein" subject="fall-01-lena.xmi#p.yusuf" recordedAt="2026-02-02">
+    <validTime start="2026-02-02" end="2026-09-14"/><level href="../gemeinsam/codelisten.xmi#goalLevel.handlung"/>
+    <statusHistory><validTime start="2026-02-02" end="2026-09-13"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory>
+    <statusHistory><validTime start="2026-09-14" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.achieved"/></statusHistory></goals>
+  <actions id="act.f2.coaching" title="Ambulante Eingliederungshilfe: Lerncoaching und schrittweise Schulrückkehr" performer="p.demir" goals="goal.f2.schule goal.f2.verein" recordedAt="2026-02-02">
+    <validTime start="2026-02-02" endState="ongoing"/><kind href="../gemeinsam/codelisten.xmi#action.schoolSupport"/></actions>
+  <actions id="act.f2.kjp" title="Kinder- und jugendpsychiatrische Behandlung (nicht Leistung des Jugendamts)" performer="../gemeinsam/register.xmi#o.kjp" goals="goal.f2.schule" recordedAt="2026-01-15">
+    <validTime start="2025-12-15" endState="ongoing"/><kind href="../gemeinsam/codelisten.xmi#action.therapy"/></actions>
+  <plans id="plan.f2.hp1" title="Hilfeplan § 35a (Aufstellung)" goals="goal.f2.schule goal.f2.verein" actions="act.f2.coaching act.f2.kjp" recordedAt="2026-02-02">
+    <validTime start="2026-02-02" end="2026-08-02"/><kind href="../gemeinsam/codelisten.xmi#plan.hilfeplan"/></plans>
+  <plans id="plan.f2.hp2" title="Hilfeplan § 35a (1. Fortschreibung)" supersedes="plan.f2.hp1" goals="goal.f2.schule goal.f2.verein" actions="act.f2.coaching" recordedAt="2026-08-03">
+    <validTime start="2026-08-03" endState="ongoing"/><kind href="../gemeinsam/codelisten.xmi#plan.hilfeplan"/></plans>
+
+  <!-- ================================================================ Ansichten -->
+  <views id="v.f2.geno" title="Genogramm (Fokus Yusuf)" type="genogram" focus="fall-01-lena.xmi#p.yusuf" notationProfile="../../symbole/katalog.xmi#P-CORE" profileVersion="0.1" layout="generations" radius="3">
+    <filter includeExternalEvents="false">
+      <relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.parent"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.partner"/>
+      <relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.sibling"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.kin"/>
+    </filter></views>
+  <views id="v.f2.oeko" title="Ökogramm" type="ecomap" focus="fall-01-lena.xmi#p.yusuf" notationProfile="../../symbole/katalog.xmi#P-CORE" profileVersion="0.1" layout="radial" radius="1"/>
+  <views id="v.f2.zeit" title="Lebenslinie und Fallverlauf" type="lifeLine" focus="fall-01-lena.xmi#p.yusuf" timeMode="history" layout="lanes">
+    <interval start="2010" end="2027-12" precision="year"/></views>
+  <views id="v.f2.radar" title="Lebensbereiche im Vergleich" type="profileRadar" focus="fall-01-lena.xmi#p.yusuf" timeMode="compare">
+    <compareAt>2025-12-01</compareAt><compareAt>2026-06-10</compareAt></views>
+
+  <!-- ================================================================ Fälligkeiten und Ergebnisse -->
+  <scheduled id="sa.f2.geno" item="../gemeinsam/vorgaben.xmi#qh3.genogramm" protocolVersion="3" status="completed" owner="fall-01-lena.xmi#p.becker" triggeredBy="e.f2.fallbeginn" result="ai.f2.geno1">
+    <due start="2025-11-03" end="2025-12-15"/>
+    <statusHistory status="planned" at="2025-11-03"/><statusHistory status="completed" at="2025-12-10" by="fall-01-lena.xmi#p.becker"/></scheduled>
+  <scheduled id="sa.f2.oeko1" item="../gemeinsam/vorgaben.xmi#qh3.oekogramm" protocolVersion="3" status="completed" owner="fall-01-lena.xmi#p.becker" triggeredBy="e.f2.fallbeginn" result="ai.f2.oeko1">
+    <due start="2025-11-03" end="2025-12-15"/>
+    <statusHistory status="planned" at="2025-11-03"/><statusHistory status="completed" at="2025-12-08" by="fall-01-lena.xmi#p.becker"/></scheduled>
+  <scheduled id="sa.f2.lb1" item="../gemeinsam/vorgaben.xmi#qh3.lebensbereiche" protocolVersion="3" status="completed" owner="fall-01-lena.xmi#p.becker" triggeredBy="e.f2.fallbeginn" result="ai.f2.lb1">
+    <due start="2025-11-03" end="2025-12-01"/>
+    <statusHistory status="planned" at="2025-11-03"/><statusHistory status="completed" at="2025-12-01" by="fall-01-lena.xmi#p.becker"/></scheduled>
+  <!-- VERSPÄTET ERLEDIGT: fällig 29.12.2025, erledigt 15.01.2026 -->
+  <scheduled id="sa.f2.stellungnahme" item="../gemeinsam/vorgaben.xmi#qh3.stellungnahme35a" protocolVersion="3" status="completed" owner="p.neumann" triggeredBy="e.f2.fallbeginn" result="ai.f2.stellungnahme">
+    <due start="2025-11-03" end="2025-12-29"/>
+    <statusHistory status="planned" at="2025-11-03"/><statusHistory status="due" at="2025-12-15"/>
+    <statusHistory status="overdue" at="2025-12-30" reason="Termin in der KJP-Ambulanz erst im Januar"/>
+    <statusHistory status="completed" at="2026-01-15" by="p.neumann"/></scheduled>
+  <!-- BEGRÜNDET ENTFALLEN (Pflicht, außer begründet) -->
+  <scheduled id="sa.f2.nwk" item="../gemeinsam/vorgaben.xmi#qh3.netzwerkkarte" protocolVersion="3" status="waived" owner="fall-01-lena.xmi#p.becker"
+      waiverReason="Yusuf lehnte die Netzwerkkarte ab. Stattdessen offenes Gespräch über Freundschaften; Beteiligung nach § 8 SGB VIII dokumentiert.">
+    <due start="2026-01-20" end="2026-02-17"/>
+    <statusHistory status="planned" at="2026-01-20"/><statusHistory status="waived" at="2026-01-28" by="fall-01-lena.xmi#p.becker"/></scheduled>
+  <scheduled id="sa.f2.hp1" item="../gemeinsam/vorgaben.xmi#qh3.hilfeplan" protocolVersion="3" status="completed" owner="fall-01-lena.xmi#p.becker" triggeredBy="e.f2.hpg1" result="ai.f2.hp1">
+    <due start="2026-01-20" end="2026-03-17"/>
+    <statusHistory status="planned" at="2026-01-20"/><statusHistory status="completed" at="2026-02-02" by="fall-01-lena.xmi#p.becker"/></scheduled>
+  <scheduled id="sa.f2.oeko2" item="../gemeinsam/vorgaben.xmi#qh3.oekogramm" protocolVersion="3" status="completed" owner="p.demir" result="ai.f2.oeko2">
+    <due start="2026-05-01" end="2026-06-30"/>
+    <statusHistory status="planned" at="2025-12-08"/><statusHistory status="completed" at="2026-06-10" by="p.demir"/></scheduled>
+  <scheduled id="sa.f2.lb2" item="../gemeinsam/vorgaben.xmi#qh3.lebensbereiche" protocolVersion="3" status="completed" owner="p.demir" result="ai.f2.lb2">
+    <due start="2026-05-01" end="2026-06-30"/>
+    <statusHistory status="planned" at="2025-12-01"/><statusHistory status="completed" at="2026-06-10" by="p.demir"/></scheduled>
+  <scheduled id="sa.f2.hp2" item="../gemeinsam/vorgaben.xmi#qh3.hilfeplan" protocolVersion="3" status="completed" owner="fall-01-lena.xmi#p.becker" triggeredBy="e.f2.hpg2" result="ai.f2.hp2">
+    <due start="2026-08-03" end="2026-09-28"/>
+    <statusHistory status="planned" at="2026-02-02"/><statusHistory status="completed" at="2026-08-03" by="fall-01-lena.xmi#p.becker"/></scheduled>
+  <scheduled id="sa.f2.oeko3" item="../gemeinsam/vorgaben.xmi#qh3.oekogramm" protocolVersion="3" status="due" owner="p.demir">
+    <due start="2026-11-01" end="2026-12-31"/>
+    <statusHistory status="planned" at="2026-06-10"/><statusHistory status="due" at="2026-11-01"/></scheduled>
+  <scheduled id="sa.f2.lb3" item="../gemeinsam/vorgaben.xmi#qh3.lebensbereiche" protocolVersion="3" status="due" owner="p.demir">
+    <due start="2026-11-01" end="2026-12-31"/>
+    <statusHistory status="planned" at="2026-06-10"/><statusHistory status="due" at="2026-11-01"/></scheduled>
+
+  <instances id="ai.f2.geno1" kind="diagram" title="Genogramm (Fokus Yusuf) – gleiche Fakten wie Fall 01, andere Ansicht" scheduled="sa.f2.geno" view="v.f2.geno" asOf="2025-12-10" knownAsOf="2025-12-10" createdAt="2025-12-10" createdBy="fall-01-lena.xmi#p.becker" status="final" profileRef="P-CORE@0.1"/>
+  <instances id="ai.f2.oeko1" kind="diagram" title="Ökogramm bei Aufnahme" scheduled="sa.f2.oeko1" view="v.f2.oeko" asOf="2025-12-08" knownAsOf="2025-12-08" createdAt="2025-12-08" createdBy="fall-01-lena.xmi#p.becker" status="final" profileRef="P-CORE@0.1"/>
+  <instances id="ai.f2.lb1" kind="rating" title="Lebensbereiche (1)" scheduled="sa.f2.lb1" assessment="rs.f2.1" view="v.f2.radar" asOf="2025-12-01" knownAsOf="2025-12-01" createdAt="2025-12-01" createdBy="fall-01-lena.xmi#p.becker" status="final"/>
+  <instances id="ai.f2.stellungnahme" kind="record" title="Stellungnahme § 35a Abs. 1a" scheduled="sa.f2.stellungnahme" asOf="2026-01-15" knownAsOf="2026-01-15" createdAt="2026-01-15" createdBy="p.neumann" status="signed">
+    <attestations party="p.neumann" mode="professional" at="2026-01-15"/></instances>
+  <instances id="ai.f2.hp1" kind="plan" title="Hilfeplan § 35a (Aufstellung)" scheduled="sa.f2.hp1" plan="plan.f2.hp1" asOf="2026-02-02" knownAsOf="2026-02-02" createdAt="2026-02-03" createdBy="fall-01-lena.xmi#p.becker" status="signed">
+    <attestations party="fall-01-lena.xmi#p.yusuf" mode="personal" at="2026-02-02"/><attestations party="fall-01-lena.xmi#p.amal" mode="personal" at="2026-02-02"/><attestations party="fall-01-lena.xmi#p.becker" mode="professional" at="2026-02-03"/></instances>
+  <instances id="ai.f2.oeko2" kind="diagram" title="Ökogramm (Fortschreibung)" scheduled="sa.f2.oeko2" view="v.f2.oeko" asOf="2026-06-10" knownAsOf="2026-06-10" createdAt="2026-06-10" createdBy="p.demir" status="final" previous="ai.f2.oeko1" profileRef="P-CORE@0.1"/>
+  <instances id="ai.f2.lb2" kind="rating" title="Lebensbereiche (2)" scheduled="sa.f2.lb2" assessment="rs.f2.2" view="v.f2.radar" asOf="2026-06-10" knownAsOf="2026-06-10" createdAt="2026-06-10" createdBy="p.demir" status="final" previous="ai.f2.lb1"/>
+  <instances id="ai.f2.hp2" kind="plan" title="Hilfeplan § 35a (1. Fortschreibung)" scheduled="sa.f2.hp2" plan="plan.f2.hp2" asOf="2026-08-03" knownAsOf="2026-08-03" createdAt="2026-08-04" createdBy="fall-01-lena.xmi#p.becker" status="signed" previous="ai.f2.hp1">
+    <attestations party="fall-01-lena.xmi#p.yusuf" mode="personal" at="2026-08-03"/><attestations party="fall-01-lena.xmi#p.becker" mode="professional" at="2026-08-04"/></instances>
+
+  <relatedCases target="fall-01-lena.xmi#fall01" kind="siblingCase"><validTime start="2025-11-03" endState="ongoing"/></relatedCases>
+  <!-- ZWECKBINDUNG: Fall 02 darf aus Fall 01 nur diese Merkmale/Beziehungs-/Ereignisarten nutzen.
+       Nicht freigegeben: Gesundheitsdaten, Religion, Aufenthaltsstatus, Netzwerkkarte von Lena, Bewertungen. -->
+  <links target="fall-01-lena.xmi#fall01" legalBasis="../gemeinsam/codelisten.xmi#law.sgb8.63" decidedBy="fall-01-lena.xmi#p.hoffmann" decidedAt="2025-11-05">
+    <validTime start="2025-11-05" endState="ongoing"/>
+    <scope href="../gemeinsam/codelisten.xmi#relf.parent"/><scope href="../gemeinsam/codelisten.xmi#relf.partner"/>
+    <scope href="../gemeinsam/codelisten.xmi#relf.sibling"/><scope href="../gemeinsam/codelisten.xmi#relf.kin"/>
+    <scope href="../gemeinsam/codelisten.xmi#evt.birth"/><scope href="../gemeinsam/codelisten.xmi#evt.death"/>
+    <scope href="../gemeinsam/codelisten.xmi#evt.marriage"/><scope href="../gemeinsam/codelisten.xmi#evt.separation"/>
+    <scope href="../gemeinsam/codelisten.xmi#evt.divorce"/><scope href="../gemeinsam/codelisten.xmi#evt.flight"/>
+    <scope href="../gemeinsam/codelisten.xmi#prop.name.given"/><scope href="../gemeinsam/codelisten.xmi#prop.name.family"/>
+    <scope href="../gemeinsam/codelisten.xmi#prop.name.used"/><scope href="../gemeinsam/codelisten.xmi#prop.gender.identity"/>
+    <scope href="../gemeinsam/codelisten.xmi#prop.migration"/><scope href="../gemeinsam/codelisten.xmi#rq.closeness"/>
+  </links>
+</casefile:Case>

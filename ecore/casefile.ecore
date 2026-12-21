@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="casefile" nsURI="http://diagram.social/model/casefile/0.1" nsPrefix="casefile">
+  <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+    <details key="documentation" value="Fallakte: oberstes Element mit genau einer Hauptperson; Beteiligte, Phasen, Planung und vorgegebene, terminierte Artefakte (Vorgabe → Fälligkeit → Ergebnis)."/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EEnum" name="ArtefactKind">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Art eines vorgegebenen Artefakts."/>
+    </eAnnotations>
+    <eLiterals name="diagram" value="0"/>
+    <eLiterals name="rating" value="1"/>
+    <eLiterals name="checklist" value="2"/>
+    <eLiterals name="riskAssessment" value="3"/>
+    <eLiterals name="plan" value="4"/>
+    <eLiterals name="record" value="5"/>
+    <eLiterals name="meeting" value="6"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Obligation">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Verbindlichkeit."/>
+    </eAnnotations>
+    <eLiterals name="mandatory" value="0"/>
+    <eLiterals name="optional" value="1"/>
+    <eLiterals name="mandatoryUnlessDocumented" value="2">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Pflicht, außer begründet entfallen"/>
+      </eAnnotations>
+    </eLiterals>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="TriggerKind">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Auslöser einer Vorgabe."/>
+    </eAnnotations>
+    <eLiterals name="caseOpened" value="0"/>
+    <eLiterals name="phaseEntered" value="1"/>
+    <eLiterals name="event" value="2"/>
+    <eLiterals name="afterEvent" value="3"/>
+    <eLiterals name="beforeEvent" value="4"/>
+    <eLiterals name="interval" value="5"/>
+    <eLiterals name="manual" value="6"/>
+    <eLiterals name="caseClosing" value="7"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ScheduleStatus">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Status einer Fälligkeit. „overdue“ wird berechnet und nur zur Revision gespeichert."/>
+    </eAnnotations>
+    <eLiterals name="planned" value="0"/>
+    <eLiterals name="due" value="1"/>
+    <eLiterals name="inProgress" value="2"/>
+    <eLiterals name="completed" value="3"/>
+    <eLiterals name="overdue" value="4"/>
+    <eLiterals name="waived" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="InstanceStatus">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Status eines Ergebnisses."/>
+    </eAnnotations>
+    <eLiterals name="draft" value="0"/>
+    <eLiterals name="released" value="1"/>
+    <eLiterals name="signed" value="2"/>
+    <eLiterals name="final" value="3"/>
+    <eLiterals name="amended" value="4"/>
+    <eLiterals name="superseded" value="5"/>
+    <eLiterals name="enteredInError" value="6"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="CaseRelationKind">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Beziehung zwischen Fallakten."/>
+    </eAnnotations>
+    <eLiterals name="siblingCase" value="0"/>
+    <eLiterals name="successor" value="1"/>
+    <eLiterals name="predecessor" value="2"/>
+    <eLiterals name="mergedFrom" value="3"/>
+    <eLiterals name="parentCase" value="4"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="AttestationMode">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Art der Bestätigung."/>
+    </eAnnotations>
+    <eLiterals name="personal" value="0"/>
+    <eLiterals name="professional" value="1"/>
+    <eLiterals name="legal" value="2"/>
+    <eLiterals name="official" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ProtocolStatus">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Status einer Vorgabe."/>
+    </eAnnotations>
+    <eLiterals name="draft" value="0"/>
+    <eLiterals name="active" value="1"/>
+    <eLiterals name="retired" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Case" eSuperTypes="facts.ecore#//Context time.ecore#//Temporal">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Fallakte: oberstes Element. Hat genau eine Hauptperson (unveränderlich; Wechsel = neue Akte mit Verknüpfung)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="fileNumber" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Aktenzeichen."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Fallart (case.kind.*)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mainPerson" lowerBound="1" eType="ecore:EClass facts.ecore#//Person">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Hauptperson der Fallakte (genau eine)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="addressedGroup" eType="ecore:EClass facts.ecore#//Group">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Adressierte Gruppe (z. B. Familie bei § 31)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="responsibleOrganisation" eType="ecore:EClass facts.ecore#//Organisation"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="purpose" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Zweck (Zweckbindung)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="legalBasis" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="protocol" eType="#//ProtocolDefinition">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Geltende Vorgabe (mit Version)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="phases" upperBound="-1" eType="#//CasePhase" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="participants" upperBound="-1" eType="#//CaseParticipation" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subjects" upperBound="-1" eType="ecore:EClass facts.ecore#//Subject" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="In dieser Akte angelegte Identitätsanker (Personen, Beziehungen, Gruppen, Orte)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="statements" upperBound="-1" eType="ecore:EClass facts.ecore#//Statement" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="In dieser Akte erhobene Aussagen, Ereignisse, Mitgliedschaften, Einflüsse."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sources" upperBound="-1" eType="ecore:EClass facts.ecore#//Source" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="identityLinks" upperBound="-1" eType="ecore:EClass facts.ecore#//SameAs" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="assessments" upperBound="-1" eType="ecore:EClass instrument.ecore#//RatingSession" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="goals" upperBound="-1" eType="#//Goal" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="actions" upperBound="-1" eType="#//Action" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="plans" upperBound="-1" eType="#//Plan" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="scheduled" upperBound="-1" eType="#//ScheduledArtefact" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Fälligkeiten aus der Vorgabe."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="instances" upperBound="-1" eType="#//ArtefactInstance" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Erstellte Ergebnisse (eingefrorene Schnappschüsse)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="views" upperBound="-1" eType="ecore:EClass view.ecore#//DiagramView" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="relatedCases" upperBound="-1" eType="#//CaseRelation" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="links" upperBound="-1" eType="#//CaseLink" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Freigaben, Aussagen anderer Akten zu lesen (§ 63 Abs. 2 SGB VIII)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="CasePhase" eSuperTypes="time.ecore#//Temporal">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Phase der Fallakte."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="phase" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="note" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="CaseParticipation" eSuperTypes="facts.ecore#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Fallrolle eines Akteurs (getrennt von der sozialen Beziehung)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="actor" lowerBound="1" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="role" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="onBehalfOf" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="consent" eType="ecore:EClass facts.ecore#//Source">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Einwilligung."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="CaseRelation" eSuperTypes="time.ecore#//Temporal">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Bezug zu einer anderen Fallakte."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" lowerBound="1" eType="#//Case"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" eType="#//CaseRelationKind" defaultValueLiteral="siblingCase"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="legalBasis" eType="ecore:EClass codes.ecore#//Concept"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="CaseLink" eSuperTypes="time.ecore#//Temporal">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Freigabe: Diese Akte darf Aussagen der Zielakte im angegebenen Umfang lesen."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" lowerBound="1" eType="#//Case"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="scope" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Freigegebene Merkmale/Aussagearten."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="legalBasis" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="decidedBy" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="decidedAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="StatusEntry" eSuperTypes="time.ecore#//Temporal">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitlich gültiger Status (z. B. eines Ziels)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="status" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="note" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Goal" eSuperTypes="facts.ecore#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Ziel (Hilfeplan, Sicherheitsziel). Status als Zeitreihe."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subject" eType="ecore:EClass facts.ecore#//Subject"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="level" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Leitziel, Rahmenziel, Handlungsziel, Sicherheitsziel."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="parent" eType="#//Goal"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="due" eType="ecore:EClass time.ecore#//TimeSpan" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="measuredBy" eType="ecore:EClass instrument.ecore#//Dimension">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Messung über eine Instrumentdimension."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="targetValue" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="statusHistory" upperBound="-1" eType="#//StatusEntry" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Action" eSuperTypes="facts.ecore#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Maßnahme/Hilfe."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="performer" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="goals" upperBound="-1" eType="#//Goal"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Plan" eSuperTypes="facts.ecore#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Plan (Hilfeplan, Sicherheitsplan, Krisenplan). Fortschreibung über supersedes."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="goals" upperBound="-1" eType="#//Goal"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="actions" upperBound="-1" eType="#//Action"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ProtocolLibrary">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Wurzel einer Vorgaben-Datei (Qualitätshandbuch)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" iD="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="definitions" upperBound="-1" eType="#//ProtocolDefinition" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ProtocolDefinition">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Versionierte Vorgabe: welche Artefakte wann verlangt werden."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" iD="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="version" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" eType="#//ProtocolStatus" defaultValueLiteral="active"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="issuer" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="effectivePeriod" eType="ecore:EClass time.ecore#//TimeSpan" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="legalBasis" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="caseKinds" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="previousVersion" eType="#//ProtocolDefinition"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="items" upperBound="-1" eType="#//ProtocolItem" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ProtocolItem">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Ein vorgegebenes Artefakt mit Auslöser, Frist und Verbindlichkeit."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" iD="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="artefactKind" lowerBound="1" eType="#//ArtefactKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="viewType" eType="ecore:EEnum view.ecore#//DiagramType">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Bei Diagrammen: Diagrammtyp."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="instrument" eType="ecore:EClass instrument.ecore#//Instrument">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Bei Bewertungen/Checklisten: Instrument (mit Version)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="triggers" upperBound="-1" eType="#//Trigger" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="deadline" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Frist relativ zum Auslöser (ISO-8601-Dauer)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="obligation" eType="#//Obligation" defaultValueLiteral="mandatory"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="requiredRoles" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Zu beteiligende Fallrollen."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="approvalRequired" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Freigabe (Vier-Augen) nötig."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="escalateAfter" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="escalateTo" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="evidence" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Beleg der Frist/Vorgabe (Quelle) oder Hinweis „Platzhalter“."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="placeholder" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Frist ist ein Platzhalter ohne Beleg."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Trigger">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Auslöser einer Vorgabe."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1" eType="#//TriggerKind"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="phase" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="eventType" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="offset" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Versatz (ISO-Dauer; negativ = vorher, z. B. -P7D)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="recurrence" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wiederholung, z. B. R/P6M."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="untilPhase" eType="ecore:EClass codes.ecore#//Concept"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="StatusChange">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Statuswechsel einer Fälligkeit."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" lowerBound="1" eType="#//ScheduleStatus"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="at" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="by" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="reason" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Attestation">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Bestätigung/Unterschrift."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="party" lowerBound="1" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="mode" eType="#//AttestationMode" defaultValueLiteral="professional"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="at" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ScheduledArtefact" eSuperTypes="facts.ecore#//Identifiable">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Fälligkeit in einer Fallakte, erzeugt aus einer Vorgabe."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="item" lowerBound="1" eType="#//ProtocolItem"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="protocolVersion" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Version der Vorgabe, unter der die Fälligkeit entstand."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="due" eType="ecore:EClass time.ecore#//TimeSpan" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" eType="#//ScheduleStatus" defaultValueLiteral="planned"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="statusHistory" upperBound="-1" eType="#//StatusChange" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="owner" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="triggeredBy" eType="ecore:EClass facts.ecore#//Event"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="result" eType="#//ArtefactInstance"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="waiverReason" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ArtefactInstance" eSuperTypes="facts.ecore#//Identifiable">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Ergebnis: eingefrorener Schnappschuss (ViewSpec + Stichtag + Wissensstand) oder Bewertung/Plan."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1" eType="#//ArtefactKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="scheduled" eType="#//ScheduledArtefact"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="view" eType="ecore:EClass view.ecore#//DiagramView"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="assessment" eType="ecore:EClass instrument.ecore#//RatingSession"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="plan" eType="#//Plan"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="asOf" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="knownAsOf" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="createdAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="createdBy" eType="ecore:EClass facts.ecore#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" eType="#//InstanceStatus" defaultValueLiteral="draft"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="previous" eType="#//ArtefactInstance">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Vorherige Instanz (Vergleich, Wiederholungsmessung)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="supersedes" eType="#//ArtefactInstance">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Korrigierte Instanz."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="profileRef" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Notationsprofil mit Version (z. B. P-CORE@0.1)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="renderedHash" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="hashAlgorithm" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attestations" upperBound="-1" eType="#//Attestation" containment="true"/>
+  </eClassifiers>
+</ecore:EPackage>

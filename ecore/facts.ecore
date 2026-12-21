@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="facts" nsURI="http://diagram.social/model/facts/0.1" nsPrefix="facts">
+  <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+    <details key="documentation" value="Faktenbestand: Identitätsanker (Person, Organisation, Gruppe, Ort, Beziehung) und zeitlich gültige Aussagen. Ein Faktenbestand, viele Ansichten: Diagramme filtern und projizieren nur."/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EEnum" name="StatementStatus">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Status einer Aussage. Korrektur (supersedes, gleiche validTime) ist etwas anderes als Weltänderung (neue validTime)."/>
+    </eAnnotations>
+    <eLiterals name="active" value="0"/>
+    <eLiterals name="superseded" value="1"/>
+    <eLiterals name="retracted" value="2"/>
+    <eLiterals name="enteredInError" value="3"/>
+    <eLiterals name="disputed" value="4">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Bestritten; muss in jeder Ansicht mit Hinweis erscheinen (SGB X § 84 Abs. 2)."/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="disproven" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Certainty">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Gewissheit einer Aussage."/>
+    </eAnnotations>
+    <eLiterals name="confirmed" value="0"/>
+    <eLiterals name="probable" value="1"/>
+    <eLiterals name="hypothesis" value="2"/>
+    <eLiterals name="unknown" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Modality">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Modalität: Tatsache oder Zukunfts-/Möglichkeitsaussage."/>
+    </eAnnotations>
+    <eLiterals name="actual" value="0"/>
+    <eLiterals name="planned" value="1"/>
+    <eLiterals name="expected" value="2"/>
+    <eLiterals name="hoped" value="3"/>
+    <eLiterals name="feared" value="4"/>
+    <eLiterals name="counterfactual" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Sensitivity">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Schutzbedarf."/>
+    </eAnnotations>
+    <eLiterals name="normal" value="0"/>
+    <eLiterals name="sensitive" value="1"/>
+    <eLiterals name="specialCategory" value="2">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Art. 9 DSGVO"/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="restricted" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="DisclosurePolicy">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Offenbarungsregel zusätzlich zur Sensibilität."/>
+    </eAnnotations>
+    <eLiterals name="default" value="0"/>
+    <eLiterals name="sbgg13" value="1">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Offenbarungsverbot § 13 SBGG für frühere Vornamen und Geschlechtseinträge."/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="adoption" value="2"/>
+    <eLiterals name="protectionOrder" value="3">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Gewaltschutz, Auskunftssperre"/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="entrusted" value="4">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Anvertraute Daten § 65 SGB VIII"/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="consentRequired" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="Rank">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Rang gleichzeitig gültiger Werte (Wikidata-Prinzip)."/>
+    </eAnnotations>
+    <eLiterals name="preferred" value="0"/>
+    <eLiterals name="normal" value="1"/>
+    <eLiterals name="deprecated" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="EventScope">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Wirkungsebene eines Ereignisses (Bronfenbrenner-Chronosystem, erweitert)."/>
+    </eAnnotations>
+    <eLiterals name="individual" value="0"/>
+    <eLiterals name="dyadic" value="1"/>
+    <eLiterals name="family" value="2"/>
+    <eLiterals name="institutional" value="3"/>
+    <eLiterals name="community" value="4"/>
+    <eLiterals name="regional" value="5"/>
+    <eLiterals name="legalNormative" value="6"/>
+    <eLiterals name="societal" value="7"/>
+    <eLiterals name="globalHistorical" value="8"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="SameAsKind">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Art einer Identitätsverknüpfung."/>
+    </eAnnotations>
+    <eLiterals name="same" value="0"/>
+    <eLiterals name="possiblySame" value="1"/>
+    <eLiterals name="notSame" value="2"/>
+    <eLiterals name="replacedBy" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="SourceKind">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Art einer Quelle."/>
+    </eAnnotations>
+    <eLiterals name="conversation" value="0"/>
+    <eLiterals name="observation" value="1"/>
+    <eLiterals name="document" value="2"/>
+    <eLiterals name="instrument" value="3"/>
+    <eLiterals name="fileRecord" value="4"/>
+    <eLiterals name="import" value="5"/>
+    <eLiterals name="selfReport" value="6"/>
+    <eLiterals name="thirdPartyReport" value="7"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="InfluenceDirection">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Richtung einer Wirkung."/>
+    </eAnnotations>
+    <eLiterals name="risk" value="0"/>
+    <eLiterals name="protective" value="1"/>
+    <eLiterals name="ambivalent" value="2"/>
+    <eLiterals name="unknown" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="MembershipMode">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Wie die Mitglieder einer Gruppe bestimmt werden."/>
+    </eAnnotations>
+    <eLiterals name="enumerated" value="0"/>
+    <eLiterals name="definitional" value="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Identifiable" abstract="true">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Alles mit stabiler ID."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" iD="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Stabile ID (innerhalb der Datei eindeutig, dateiübergreifend über URI#id adressierbar)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="note" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Arbeitsnotiz (keine fachliche Aussage)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Context" abstract="true" eSuperTypes="#//Identifiable">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Erhebungskontext, in dem Aussagen entstehen: eine Fallakte oder ein Register (Stammdaten). Grundlage der Zweckbindung."/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Subject" abstract="true" eSuperTypes="#//Identifiable">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Etwas, worüber Aussagen gemacht werden können."/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Actor" abstract="true" eSuperTypes="#//Subject">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Handelnde Einheit. Trägt keine Fachdaten außer der Identität."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="pseudonym" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Technische, nicht-fachliche Kennung für Werkzeuge und pseudonymisierte Exporte (z. B. „Kind 1“). Kein Name!"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Person" eSuperTypes="#//Actor">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Identitätsanker einer Person. Name, Geschlecht, Pronomen, Geburt usw. sind zeitlich gültige Aussagen bzw. Ereignisse."/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Organisation" eSuperTypes="#//Actor">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Organisation, Institution, Dienst."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Art der Organisation."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Group" eSuperTypes="#//Actor">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Gruppe, Haushalt, Familie, Subsystem. Besitzt ihre Mitglieder nicht; Mitgliedschaft ist eine zeitliche Aussage (Membership)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="membershipMode" eType="#//MembershipMode" defaultValueLiteral="enumerated"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="definition" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Bei definitional: Regel, z. B. „alle mit residence = Ort X zum as_of“."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="OtherActor" eSuperTypes="#//Actor">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Weiterer Akteur: Haustier, innere oder verstorbene Bezugsperson, nicht-menschlich."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" eType="ecore:EClass codes.ecore#//Concept"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Place" eSuperTypes="#//Subject">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Ort. Ortsnamen und Grenzen ändern sich und sind daher ebenfalls Aussagen."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="geo" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Optionale Geometrie (WKT) oder Koordinate."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Relationship" eSuperTypes="#//Subject">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Identität einer Beziehung zwischen zwei Akteuren. Bestehen = Episoden; Qualität (Nähe, Konflikt) = Assertions mit subject=Beziehung. Wiederheirat ist eine neue Episode derselben Beziehung."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="family" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Stabile Beziehungsfamilie (parent, partner, sibling, friend, professional …)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="source" lowerBound="1" eType="#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Erster Akteur (bei gerichteten Beziehungen: von)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" lowerBound="1" eType="#//Subject">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Zweiter Endpunkt (bei gerichteten Beziehungen: zu): ein Akteur oder – bei Ortsbezügen (relf.place) – ein Ort."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="directed" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="episodes" upperBound="-1" eType="#//Episode" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Zeiträume des Bestehens, je mit konkreter Art (z. B. Pflege → Adoption)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="derived" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Aus anderen Beziehungen abgeleitet (z. B. Geschwister über gemeinsame Eltern)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="derivationRule" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Statement" abstract="true" eSuperTypes="#//Identifiable time.ecore#//Temporal">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitlich gültige, bitemporale Aussage mit Herkunft, Perspektive, Gewissheit und Schutzbedarf. Basis aller Fakten."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="context" eType="#//Context">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="In welcher Fallakte/welchem Register erhoben (Zweckbindung, §§ 63–65 SGB VIII). Leer = der enthaltende Kontext."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="recordedAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Erfassungszeit (Systemzeit) – für Wissensstand-Abfragen (known_as_of)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="recordedBy" eType="#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wer hat die Aussage eingetragen (mit recordedAt: wann und von wem erfasst)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="statedAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wann gesagt bzw. eingeschätzt (Gespräch, Erhebung)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" eType="#//StatementStatus" defaultValueLiteral="active"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="supersedes" eType="#//Statement">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Ersetzte Aussage (Korrektur)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="statusReason" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="certainty" eType="#//Certainty" defaultValueLiteral="confirmed"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="modality" eType="#//Modality" defaultValueLiteral="actual"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="perspective" eType="#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wessen Sicht wird wiedergegeben."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="statedBy" eType="#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wer hat es gesagt (Urheber der Aussage); eingetragen hat recordedBy."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="source" eType="#//Source">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Quelle."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="sensitivity" eType="#//Sensitivity" defaultValueLiteral="normal"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="disclosure" eType="#//DisclosurePolicy" defaultValueLiteral="default"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="knownBy" upperBound="-1" eType="#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wer weiß davon (Geheimnisse, Coming-out, Abstammung)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="derived" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="derivedFrom" upperBound="-1" eType="#//Statement"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="referencePeriod" eType="ecore:EClass time.ecore#//TimeSpan" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Bezugszeitraum einer Einschätzung (z. B. letzte 12 Monate), getrennt von validTime."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Assertion" eSuperTypes="#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Merkmalsaussage: subject hat property = value, gültig in validTime, aus Sicht perspective."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subject" lowerBound="1" eType="#//Identifiable">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Worüber die Aussage spricht: meist ein Subject (Person, Beziehung, Gruppe, Ort); auch eine Aussage über ein Ziel, eine Maßnahme oder ein Ereignis (z. B. Priorität eines Ziels aus Sicht einer Person)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="property" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Merkmal (Codeliste prop.*)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Textwert."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="valueConcept" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Codierter Wert."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="valueSubject" eType="#//Subject">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Verweis als Wert (z. B. Wohnort = Ort)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="valueNumber" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Zahlenwert (Skalen, Nähe 1–3, Ampelstufe …)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="unit" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rank" eType="#//Rank" defaultValueLiteral="normal"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="contextOfUse" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Verwendungskontext (amtlich, Schule, Familie …)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="jurisdiction" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="language" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="negated" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Negativaussage („keine …“)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Episode" eSuperTypes="#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitraum des Bestehens einer Beziehung mit konkreter Art."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="type" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Konkrete Beziehungsart (rel.*), z. B. rel.partner.marriage."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="startEvent" eType="#//Event"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="endEvent" eType="#//Event"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Membership" eSuperTypes="#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitlich gültige Mitgliedschaft in Gruppe/Organisation (auch Haushalt)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="member" lowerBound="1" eType="#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="group" lowerBound="1" eType="#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="role" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="onBehalfOf" eType="#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Für wen (Fachkraft für Träger)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Participation">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Rolle eines Akteurs an einem Ereignis."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="actor" lowerBound="1" eType="#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="role" eType="ecore:EClass codes.ecore#//Concept"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Event" eSuperTypes="#//Statement #//Subject time.ecore#//TimeAnchor">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Ereignis mit Wirkungsebene (scope). Externe Ereignisse (Pandemie, Gesetz, Krieg) werden einmal im Register angelegt und von Fällen referenziert."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="type" lowerBound="1" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Ereignisart (evt.*)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="scope" eType="#//EventScope" defaultValueLiteral="individual"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="participants" upperBound="-1" eType="#//Participation" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="place" eType="#//Place"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="partOf" eType="#//Event">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Übergeordnetes Ereignis/Phase."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="normative" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Normatives (erwartbares) Lebensereignis."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="controllability" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="externalRef" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Externe Kennung (Wikidata, Gesetzesfundstelle)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="jurisdiction" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Influence" eSuperTypes="#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Vermutete oder belegte Wirkung (Ereignis → Aussage/Beziehung/Person). Standardmäßig Hypothese."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="cause" lowerBound="1" eType="#//Identifiable"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="effect" lowerBound="1" eType="#//Identifiable"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="effectKind" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mechanism" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="via" eType="#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Vermittelt über (verbundene Leben)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="lag" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Verzögerung als ISO-Dauer."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="direction" eType="#//InfluenceDirection" defaultValueLiteral="unknown"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Note" eSuperTypes="#//Statement">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitbezogene Notiz (Vermerk): Beobachtung, Gesprächs-/Telefonnotiz, Absprache, Hypothese … über Personen, Beziehungen, Ereignisse oder die ganze Akte. Gilt für einen Zeitpunkt (auch mit Uhrzeit) oder Zeitraum (validTime); wann und von wem eingetragen: recordedAt/recordedBy; wessen Sicht: perspective; Schutz: sensitivity/disclosure – wie jede Aussage."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="text" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Inhalt der Notiz."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="kind" eType="ecore:EClass codes.ecore#//Concept">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Art der Notiz (Codeliste cs.notekind)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="about" upperBound="-1" eType="#//Identifiable">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Worauf sich die Notiz bezieht (Person, Beziehung, Gruppe, Ereignis …); leer = die ganze Akte."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Source" eSuperTypes="#//Identifiable">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Quelle einer Aussage."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" eType="#//SourceKind" defaultValueLiteral="conversation"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="date" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="author" eType="#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="system" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="format" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="externalId" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="recallMethod" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Erhebungsart bei Rückblicken (Kalender, Erzählung, Akte …)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="reconstructed" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="SameAs" eSuperTypes="#//Identifiable">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Identitätsverknüpfung ohne physisches Verschmelzen (z. B. „Oma“ in der Netzwerkkarte = Großmutter im Genogramm)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="refs" lowerBound="2" upperBound="-1" eType="#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" eType="#//SameAsKind" defaultValueLiteral="same"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="certainty" eType="#//Certainty" defaultValueLiteral="confirmed"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="decidedBy" eType="#//Actor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="decidedAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Register" eSuperTypes="#//Context">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Stammdaten-Datei (Organisationen, Orte, gesellschaftliche Ereignisse) ohne Fallbezug."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subjects" upperBound="-1" eType="#//Subject" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="statements" upperBound="-1" eType="#//Statement" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sources" upperBound="-1" eType="#//Source" containment="true"/>
+  </eClassifiers>
+</ecore:EPackage>

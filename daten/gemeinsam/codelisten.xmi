@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Erzeugt von werkzeuge/gen_codelisten.py. Änderungen bitte dort vornehmen. -->
+<codes:CodeLibrary xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:codes="http://diagram.social/model/codes/0.1"
+    id="codelisten" title="Codelisten Soziale Diagramme" version="0.1">
+  <codeSystems id="cs.property" title="Merkmale (property)" version="0.1" uri="http://diagram.social/codes/cs.property">
+    <concepts id="prop.name.given" notation="name.given" prefLabel="Vorname(n)" prefLabelEn="Given name(s)" definition="Amtlicher Vorname; frühere Vornamen nach § 13 SBGG geschützt."/>
+    <concepts id="prop.name.family" notation="name.family" prefLabel="Familienname" prefLabelEn="Family name"/>
+    <concepts id="prop.name.used" notation="name.used" prefLabel="Verwendeter Name/Rufname" prefLabelEn="Name in use" definition="Name, mit dem die Person angesprochen werden möchte (Standardanzeige, Regel D1)."/>
+    <concepts id="prop.gender.identity" notation="gender.identity" prefLabel="Geschlechtsidentität" prefLabelEn="Gender identity" valueKind="concept" valueSystem="cs.val.gender" sensitive="true" definition="Selbstauskunft. Bestimmt die Basisform des Personensymbols (Regel D4)."/>
+    <concepts id="prop.sex.legal" notation="sex.legal" prefLabel="Geschlechtseintrag (Personenstand)" prefLabelEn="Legal sex" valueKind="concept" valueSystem="cs.val.sexLegal" sensitive="true"/>
+    <concepts id="prop.sex.assigned" notation="sex.assigned" prefLabel="Bei Geburt zugewiesenes Geschlecht" prefLabelEn="Sex assigned at birth" valueKind="concept" valueSystem="cs.val.sexAssigned" sensitive="true"/>
+    <concepts id="prop.pronouns" notation="pronouns" prefLabel="Pronomen" prefLabelEn="Pronouns"/>
+    <concepts id="prop.sexual.orientation" notation="sexual.orientation" prefLabel="Sexuelle Orientierung" prefLabelEn="Sexual orientation" sensitive="true"/>
+    <concepts id="prop.nationality" notation="nationality" prefLabel="Staatsangehörigkeit" prefLabelEn="Nationality"/>
+    <concepts id="prop.residence.status" notation="residence.status" prefLabel="Aufenthaltsstatus" prefLabelEn="Residence status" valueKind="concept" valueSystem="cs.val.residence" sensitive="true"/>
+    <concepts id="prop.residence" notation="residence" prefLabel="Wohnort" prefLabelEn="Place of residence" valueKind="reference"/>
+    <concepts id="prop.language" notation="language" prefLabel="Sprache(n)" prefLabelEn="Language(s)"/>
+    <concepts id="prop.contact.email" notation="contact.email" prefLabel="E-Mail" prefLabelEn="E-mail" definition="E-Mail-Adresse (dienstlich oder privat); zeitlich gültig, wechselt z. B. mit der Stelle."/>
+    <concepts id="prop.contact.phone" notation="contact.phone" prefLabel="Telefon" prefLabelEn="Phone"/>
+    <concepts id="prop.contact.mobile" notation="contact.mobile" prefLabel="Mobiltelefon" prefLabelEn="Mobile phone" broader="prop.contact.phone"/>
+    <concepts id="prop.contact.address" notation="contact.address" prefLabel="Anschrift" prefLabelEn="Postal address" sensitive="true" definition="Postanschrift; bei Auskunftssperre (§ 51 BMG) oder Schutzanordnung geschützt."/>
+    <concepts id="prop.contact.availability" notation="contact.availability" prefLabel="Erreichbarkeit" prefLabelEn="Availability" definition="Sprechzeiten, bevorzugter Kontaktweg, Vertretung."/>
+    <concepts id="prop.religion" notation="religion" prefLabel="Religion/Weltanschauung" prefLabelEn="Religion" sensitive="true"/>
+    <concepts id="prop.culture" notation="culture" prefLabel="Kultur/Herkunft (Selbstzuschreibung)" prefLabelEn="Culture (self-ascribed)"/>
+    <concepts id="prop.migration" notation="migration" prefLabel="Migrationserfahrung" prefLabelEn="Migration experience"/>
+    <concepts id="prop.education" notation="education" prefLabel="Bildung/Schule" prefLabelEn="Education"/>
+    <concepts id="prop.occupation" notation="occupation" prefLabel="Beruf/Erwerbsstatus" prefLabelEn="Occupation"/>
+    <concepts id="prop.income" notation="income" prefLabel="Einkommen/Lebensunterhalt" prefLabelEn="Income"/>
+    <concepts id="prop.health.condition" notation="health.condition" prefLabel="Erkrankung" prefLabelEn="Health condition" sensitive="true"/>
+    <concepts id="prop.health.mental" notation="health.mental" prefLabel="Psychische Erkrankung" prefLabelEn="Mental health condition" sensitive="true" broader="prop.health.condition"/>
+    <concepts id="prop.health.status" notation="health.status" prefLabel="Gesundheitsstatus" prefLabelEn="Health status" valueKind="concept" valueSystem="cs.val.healthStatus" sensitive="true"/>
+    <concepts id="prop.substance.use" notation="substance.use" prefLabel="Sucht/Substanzkonsum" prefLabelEn="Substance use" sensitive="true"/>
+    <concepts id="prop.disability" notation="disability" prefLabel="Behinderung/Beeinträchtigung" prefLabelEn="Disability" sensitive="true"/>
+    <concepts id="prop.emotion" notation="emotion" prefLabel="Gefühl/Stimmung" prefLabelEn="Emotion" valueKind="concept" valueSystem="cs.val.emotion"/>
+    <concepts id="prop.strength" notation="strength" prefLabel="Stärke/Fähigkeit" prefLabelEn="Strength"/>
+    <concepts id="prop.resource" notation="resource" prefLabel="Ressource" prefLabelEn="Resource"/>
+    <concepts id="prop.interest" notation="interest" prefLabel="Interesse/Hobby" prefLabelEn="Interest"/>
+    <concepts id="prop.like" notation="like" prefLabel="Mag ich" prefLabelEn="Likes"/>
+    <concepts id="prop.dislike" notation="dislike" prefLabel="Mag ich nicht" prefLabelEn="Dislikes"/>
+    <concepts id="prop.wish" notation="wish" prefLabel="Wunsch" prefLabelEn="Wish"/>
+    <concepts id="prop.need" notation="need" prefLabel="Bedürfnis/Bedarf" prefLabelEn="Need"/>
+    <concepts id="prop.burden" notation="burden" prefLabel="Belastung" prefLabelEn="Burden/stressor"/>
+    <concepts id="prop.risk.factor" notation="risk.factor" prefLabel="Risikofaktor" prefLabelEn="Risk factor"/>
+    <concepts id="prop.protective.factor" notation="protective.factor" prefLabel="Schutzfaktor" prefLabelEn="Protective factor"/>
+    <concepts id="prop.risk.level" notation="risk.level" prefLabel="Gefährdungseinschätzung (Ampel)" prefLabelEn="Risk level" valueKind="concept" valueSystem="cs.val.riskLevel"/>
+    <concepts id="prop.cp.danger" notation="cp.danger" prefLabel="Gefahr (Danger Statement)" prefLabelEn="Danger statement"/>
+    <concepts id="prop.cp.worry" notation="cp.worry" prefLabel="Sorge" prefLabelEn="Worry"/>
+    <concepts id="prop.cp.working" notation="cp.working" prefLabel="Was gut läuft" prefLabelEn="What is working well"/>
+    <concepts id="prop.secret" notation="secret" prefLabel="Geheimnis" prefLabelEn="Secret" sensitive="true"/>
+    <concepts id="prop.custody" notation="custody" prefLabel="Sorgerecht" prefLabelEn="Custody" valueKind="concept" valueSystem="cs.val.custody"/>
+    <concepts id="prop.value" notation="value" prefLabel="Wert/Überzeugung" prefLabelEn="Value/belief"/>
+    <concepts id="prop.trait" notation="trait" prefLabel="Persönlichkeitseigenschaft" prefLabelEn="Personality trait"/>
+    <concepts id="prop.innerPart" notation="innerPart" prefLabel="Innerer Anteil (Inneres Team)" prefLabelEn="Inner part" definition="Selbstbeschreibung eines inneren Anteils (z. B. Inneres Team nach Schulz von Thun)."/>
+    <concepts id="prop.mood" notation="mood" prefLabel="Stimmung (0 sehr schlecht – 10 sehr gut)" prefLabelEn="Mood rating" valueKind="number" definition="Wiederholte Einschätzung, z. B. Stimmungstagebuch. Selbst- oder Fremdeinschätzung über statedBy/perspective."/>
+    <concepts id="prop.participation" notation="participation" prefLabel="Teilhabe/Funktionsfähigkeit (ICF)" prefLabelEn="Participation (ICF)" valueKind="concept" valueSystem="cs.val.icf" definition="ICF-Domäne als valueConcept, Beurteilungsmerkmal 0 (kein Problem) – 4 (voll ausgeprägtes Problem) als valueNumber."/>
+    <concepts id="prop.activity" notation="activity" prefLabel="Aktivität im Alltag (Termin)" prefLabelEn="Daily activity" definition="Wiederkehrende Aktivität; Rhythmus in validTime.recurrence."/>
+    <concepts id="prop.situation" notation="situation" prefLabel="Auslösende Situation (SORKC: S)" prefLabelEn="Triggering situation"/>
+    <concepts id="prop.thought" notation="thought" prefLabel="Gedanke/Bewertung (SORKC: R kognitiv)" prefLabelEn="Thought/appraisal"/>
+    <concepts id="prop.bodily" notation="bodily" prefLabel="Körperreaktion (SORKC: R physiologisch)" prefLabelEn="Bodily reaction"/>
+    <concepts id="prop.behaviour" notation="behaviour" prefLabel="Verhalten (SORKC: R motorisch)" prefLabelEn="Behaviour"/>
+    <concepts id="prop.consequence" notation="consequence" prefLabel="Konsequenz (SORKC: C)" prefLabelEn="Consequence"/>
+    <concepts id="prop.hierarchy" notation="hierarchy" prefLabel="Position in der Familienhierarchie (1 = oben)" prefLabelEn="Hierarchy level" valueKind="number" definition="Strukturkarte nach Minuchin; bei Parentifizierung steht ein Kind über einem Elternteil."/>
+    <concepts id="prop.boundary" notation="boundary" prefLabel="Grenze eines Subsystems (Minuchin)" prefLabelEn="Subsystem boundary" valueKind="concept" valueSystem="cs.val.boundary"/>
+    <concepts id="prop.priority.importance" notation="priority.importance" prefLabel="Wichtigkeit (1 gering – 3 hoch)" prefLabelEn="Importance" valueKind="number" definition="Meist über ein Ziel oder eine Maßnahme (subject = Goal/Action), aus Sicht einer Person (perspective)."/>
+    <concepts id="prop.priority.urgency" notation="priority.urgency" prefLabel="Dringlichkeit (1 gering – 3 hoch)" prefLabelEn="Urgency" valueKind="number"/>
+  </codeSystems>
+  <codeSystems id="cs.relquality" title="Beziehungsqualitäten (subject = Beziehung)" version="0.1" uri="http://diagram.social/codes/cs.relquality">
+    <concepts id="rq.closeness" notation="closeness" prefLabel="Nähe (1 verbunden, 2 nah, 3 verschmolzen)" prefLabelEn="Closeness" valueKind="number"/>
+    <concepts id="rq.distance" notation="distance" prefLabel="Distanz" prefLabelEn="Distance" valueKind="boolean"/>
+    <concepts id="rq.hostility" notation="hostility" prefLabel="Feindseligkeit/Konflikt" prefLabelEn="Hostility" valueKind="number"/>
+    <concepts id="rq.abuse" notation="abuse" prefLabel="Gewalt/Missbrauch" prefLabelEn="Abuse" valueKind="concept" valueSystem="cs.val.abuse" sensitive="true"/>
+    <concepts id="rq.cutoff" notation="cutoff" prefLabel="Kontaktabbruch" prefLabelEn="Cutoff" valueKind="concept" valueSystem="cs.val.cutoff"/>
+    <concepts id="rq.caretaking" notation="caretaking" prefLabel="Fürsorge/Versorgung" prefLabelEn="Caretaking" valueKind="boolean"/>
+    <concepts id="rq.focus" notation="focus" prefLabel="Fokussierung" prefLabelEn="Focused on" valueKind="boolean"/>
+    <concepts id="rq.strength" notation="strength" prefLabel="Stärke der Verbindung (Ökogramm 1–3)" prefLabelEn="Tie strength" valueKind="number"/>
+    <concepts id="rq.stress" notation="stress" prefLabel="Belastende Verbindung" prefLabelEn="Stressful tie" valueKind="boolean"/>
+    <concepts id="rq.flow" notation="flow" prefLabel="Ressourcenfluss (Richtung)" prefLabelEn="Resource flow"/>
+    <concepts id="rq.support" notation="support" prefLabel="Unterstützungsart" prefLabelEn="Support type" valueKind="concept" valueSystem="cs.val.support"/>
+    <concepts id="rq.activity" notation="activity" prefLabel="Kontaktzustand" prefLabelEn="Activity state" valueKind="concept" valueSystem="cs.val.activity"/>
+    <concepts id="rq.importance" notation="importance" prefLabel="Wichtigkeit/Nähe in der Netzwerkkarte (1 innen – 3 außen)" prefLabelEn="Importance ring" valueKind="number"/>
+    <concepts id="rq.radius" notation="radius" prefLabel="Lage im Kreis, stufenlos (0 Mitte · 1 und 2 Kreisgrenzen · 3 Außenrand)" prefLabelEn="Radial distance (continuous)" valueKind="number"/>
+    <concepts id="rq.sociometric" notation="sociometric" prefLabel="Soziometrische Wahl" prefLabelEn="Sociometric choice" valueKind="concept" valueSystem="cs.val.sociometric"/>
+    <concepts id="rq.coalition" notation="coalition" prefLabel="Koalition gegen Dritte (valueSubject = gegen wen)" prefLabelEn="Coalition against" valueKind="reference"/>
+    <concepts id="rq.alliance" notation="alliance" prefLabel="Bündnis (gemeinsames Interesse, nicht gegen Dritte)" prefLabelEn="Alliance" valueKind="boolean"/>
+  </codeSystems>
+  <codeSystems id="cs.relfamily" title="Beziehungsfamilien" version="0.1" uri="http://diagram.social/codes/cs.relfamily">
+    <concepts id="relf.parent" notation="parent" prefLabel="Elternschaft" prefLabelEn="Parenthood"/>
+    <concepts id="relf.partner" notation="partner" prefLabel="Partnerschaft" prefLabelEn="Partnership"/>
+    <concepts id="relf.sibling" notation="sibling" prefLabel="Geschwister" prefLabelEn="Siblings"/>
+    <concepts id="relf.kin" notation="kin" prefLabel="Weitere Verwandtschaft" prefLabelEn="Other kin"/>
+    <concepts id="relf.friend" notation="friend" prefLabel="Freundschaft" prefLabelEn="Friendship"/>
+    <concepts id="relf.neighbour" notation="neighbour" prefLabel="Nachbarschaft" prefLabelEn="Neighbourhood"/>
+    <concepts id="relf.peer" notation="peer" prefLabel="Gleichaltrige/Klasse" prefLabelEn="Peers"/>
+    <concepts id="relf.professional" notation="professional" prefLabel="Professionelle Beziehung" prefLabelEn="Professional"/>
+    <concepts id="relf.institutional" notation="institutional" prefLabel="Institutionelle Verbindung" prefLabelEn="Institutional"/>
+    <concepts id="relf.pet" notation="pet" prefLabel="Haustier" prefLabelEn="Pet"/>
+    <concepts id="relf.place" notation="place" prefLabel="Ortsbezug" prefLabelEn="Relation to a place"/>
+  </codeSystems>
+  <codeSystems id="cs.reltype" title="Beziehungsarten (Episodentyp)" version="0.1" uri="http://diagram.social/codes/cs.reltype">
+    <concepts id="rel.parent.biological" notation="parent.biological" prefLabel="leibliche Elternschaft" prefLabelEn="Biological parent" broader="relf.parent"/>
+    <concepts id="rel.parent.legal" notation="parent.legal" prefLabel="rechtliche Elternschaft" prefLabelEn="Legal parent" broader="relf.parent"/>
+    <concepts id="rel.parent.adoptive" notation="parent.adoptive" prefLabel="Adoption" prefLabelEn="Adoptive parent" broader="relf.parent"/>
+    <concepts id="rel.parent.foster" notation="parent.foster" prefLabel="Pflegeelternschaft" prefLabelEn="Foster parent" broader="relf.parent"/>
+    <concepts id="rel.parent.social" notation="parent.social" prefLabel="soziale Elternschaft" prefLabelEn="Social parent" broader="relf.parent"/>
+    <concepts id="rel.parent.step" notation="parent.step" prefLabel="Stiefelternschaft" prefLabelEn="Step-parent" broader="relf.parent"/>
+    <concepts id="rel.partner.marriage" notation="partner.marriage" prefLabel="Ehe" prefLabelEn="Marriage" broader="relf.partner"/>
+    <concepts id="rel.partner.civilUnion" notation="partner.civilUnion" prefLabel="Eingetragene Lebenspartnerschaft" prefLabelEn="Civil union" broader="relf.partner" definition="Neubegründung nur 1.8.2001–30.9.2017 (LPartG); danach Umwandlung in Ehe möglich.">
+      <validTime start="2001-08-01" end="2017-09-30"/>
+    </concepts>
+    <concepts id="rel.partner.cohabitation" notation="partner.cohabitation" prefLabel="Nichteheliche Lebensgemeinschaft" prefLabelEn="Cohabitation" broader="relf.partner"/>
+    <concepts id="rel.partner.dating" notation="partner.dating" prefLabel="Liebesbeziehung ohne Zusammenleben" prefLabelEn="Dating" broader="relf.partner"/>
+    <concepts id="rel.sibling.full" notation="sibling.full" prefLabel="Vollgeschwister" prefLabelEn="Full siblings" broader="relf.sibling"/>
+    <concepts id="rel.sibling.half" notation="sibling.half" prefLabel="Halbgeschwister" prefLabelEn="Half siblings" broader="relf.sibling"/>
+    <concepts id="rel.sibling.step" notation="sibling.step" prefLabel="Stiefgeschwister" prefLabelEn="Step-siblings" broader="relf.sibling"/>
+    <concepts id="rel.sibling.foster" notation="sibling.foster" prefLabel="Pflegegeschwister" prefLabelEn="Foster siblings" broader="relf.sibling"/>
+    <concepts id="rel.kin.grandparent" notation="kin.grandparent" prefLabel="Großelternteil" prefLabelEn="Grandparent" broader="relf.kin"/>
+    <concepts id="rel.kin.auntUncle" notation="kin.auntUncle" prefLabel="Tante/Onkel" prefLabelEn="Aunt/uncle" broader="relf.kin"/>
+    <concepts id="rel.kin.cousin" notation="kin.cousin" prefLabel="Cousin/Cousine" prefLabelEn="Cousin" broader="relf.kin"/>
+    <concepts id="rel.friend" notation="friend" prefLabel="Freundschaft" prefLabelEn="Friend" broader="relf.friend"/>
+    <concepts id="rel.neighbour" notation="neighbour" prefLabel="Nachbarschaft" prefLabelEn="Neighbour" broader="relf.neighbour"/>
+    <concepts id="rel.peer.classmate" notation="peer.classmate" prefLabel="Mitschüler:in" prefLabelEn="Classmate" broader="relf.peer"/>
+    <concepts id="rel.professional.caseworker" notation="professional.caseworker" prefLabel="Fallführende Fachkraft" prefLabelEn="Caseworker" broader="relf.professional"/>
+    <concepts id="rel.professional.familyHelper" notation="professional.familyHelper" prefLabel="Familienhelfer:in (SPFH)" prefLabelEn="Family support worker" broader="relf.professional"/>
+    <concepts id="rel.professional.teacher" notation="professional.teacher" prefLabel="Lehrkraft" prefLabelEn="Teacher" broader="relf.professional"/>
+    <concepts id="rel.professional.therapist" notation="professional.therapist" prefLabel="Therapeut:in" prefLabelEn="Therapist" broader="relf.professional"/>
+    <concepts id="rel.professional.doctor" notation="professional.doctor" prefLabel="Ärztin/Arzt" prefLabelEn="Doctor" broader="relf.professional"/>
+    <concepts id="rel.professional.guardian" notation="professional.guardian" prefLabel="Vormund" prefLabelEn="Guardian" broader="relf.professional"/>
+    <concepts id="rel.professional.carer" notation="professional.carer" prefLabel="Betreuer:in Wohngruppe" prefLabelEn="Residential carer" broader="relf.professional"/>
+    <concepts id="rel.institutional.attends" notation="institutional.attends" prefLabel="besucht (Schule/Kita)" prefLabelEn="Attends" broader="relf.institutional"/>
+    <concepts id="rel.institutional.member" notation="institutional.member" prefLabel="Mitglied (Verein/Gemeinde)" prefLabelEn="Member" broader="relf.institutional"/>
+    <concepts id="rel.institutional.client" notation="institutional.client" prefLabel="nimmt Hilfe in Anspruch" prefLabelEn="Client of" broader="relf.institutional"/>
+    <concepts id="rel.pet.owner" notation="pet.owner" prefLabel="Haustier" prefLabelEn="Pet" broader="relf.pet"/>
+    <concepts id="rel.place.lives" notation="place.lives" prefLabel="wohnt" prefLabelEn="lives at" broader="relf.place"/>
+    <concepts id="rel.place.frequents" notation="place.frequents" prefLabel="hält sich regelmäßig auf" prefLabelEn="frequents" broader="relf.place"/>
+    <concepts id="rel.place.avoids" notation="place.avoids" prefLabel="meidet (Angstort)" prefLabelEn="avoids" broader="relf.place"/>
+  </codeSystems>
+  <codeSystems id="cs.event" title="Ereignisarten" version="0.1" uri="http://diagram.social/codes/cs.event">
+    <concepts id="evt.birth" notation="birth" prefLabel="Geburt" prefLabelEn="Birth"/>
+    <concepts id="evt.death" notation="death" prefLabel="Tod" prefLabelEn="Death"/>
+    <concepts id="evt.marriage" notation="marriage" prefLabel="Heirat" prefLabelEn="Marriage"/>
+    <concepts id="evt.cohabitation" notation="cohabitation" prefLabel="Zusammenzug" prefLabelEn="Moving in together"/>
+    <concepts id="evt.separation" notation="separation" prefLabel="Trennung" prefLabelEn="Separation"/>
+    <concepts id="evt.divorce" notation="divorce" prefLabel="Scheidung" prefLabelEn="Divorce"/>
+    <concepts id="evt.migration" notation="migration" prefLabel="Migration/Einreise" prefLabelEn="Migration"/>
+    <concepts id="evt.flight" notation="flight" prefLabel="Flucht" prefLabelEn="Flight"/>
+    <concepts id="evt.move" notation="move" prefLabel="Umzug" prefLabelEn="Move"/>
+    <concepts id="evt.school.start" notation="school.start" prefLabel="Einschulung/Schulbeginn" prefLabelEn="School start"/>
+    <concepts id="evt.school.change" notation="school.change" prefLabel="Schulwechsel" prefLabelEn="School change"/>
+    <concepts id="evt.school.absence" notation="school.absence" prefLabel="Schulabsentismus" prefLabelEn="School absence"/>
+    <concepts id="evt.illness.onset" notation="illness.onset" prefLabel="Erkrankungsbeginn" prefLabelEn="Illness onset"/>
+    <concepts id="evt.diagnosis" notation="diagnosis" prefLabel="Diagnose" prefLabelEn="Diagnosis"/>
+    <concepts id="evt.hospital" notation="hospital" prefLabel="Klinikaufenthalt" prefLabelEn="Hospital stay"/>
+    <concepts id="evt.name.change" notation="name.change" prefLabel="Namensänderung" prefLabelEn="Name change"/>
+    <concepts id="evt.transition.social" notation="transition.social" prefLabel="Soziale Transition" prefLabelEn="Social transition" sensitive="true"/>
+    <concepts id="evt.transition.legal" notation="transition.legal" prefLabel="Änderung Geschlechtseintrag/Vornamen (SBGG)" prefLabelEn="Legal gender recognition" sensitive="true"/>
+    <concepts id="evt.comingout" notation="comingout" prefLabel="Coming-out" prefLabelEn="Coming out" sensitive="true"/>
+    <concepts id="evt.custody.decision" notation="custody.decision" prefLabel="Sorgerechtsentscheidung" prefLabelEn="Custody decision"/>
+    <concepts id="evt.placement.start" notation="placement.start" prefLabel="Beginn Unterbringung" prefLabelEn="Placement start"/>
+    <concepts id="evt.placement.end" notation="placement.end" prefLabel="Ende Unterbringung" prefLabelEn="Placement end"/>
+    <concepts id="evt.inobhutnahme" notation="inobhutnahme" prefLabel="Inobhutnahme (§ 42 SGB VIII)" prefLabelEn="Emergency protection"/>
+    <concepts id="evt.report8a" notation="report8a" prefLabel="Gefährdungsmeldung" prefLabelEn="Child protection referral"/>
+    <concepts id="evt.assessment8a" notation="assessment8a" prefLabel="Gefährdungseinschätzung" prefLabelEn="Risk assessment"/>
+    <concepts id="evt.hpg" notation="hpg" prefLabel="Hilfeplangespräch" prefLabelEn="Care planning meeting"/>
+    <concepts id="evt.case.opened" notation="case.opened" prefLabel="Fallaufnahme" prefLabelEn="Case opened"/>
+    <concepts id="evt.case.closed" notation="case.closed" prefLabel="Fallabschluss" prefLabelEn="Case closed"/>
+    <concepts id="evt.majority" notation="majority" prefLabel="Volljährigkeit (18. Geburtstag)" prefLabelEn="Coming of age" definition="Erwartbares Ereignis, relativ zur Geburt verankert; Zuständigkeitswechsel nach § 41 SGB VIII möglich."/>
+    <concepts id="evt.violence" notation="violence" prefLabel="Gewaltvorfall" prefLabelEn="Violent incident" sensitive="true"/>
+    <concepts id="evt.police" notation="police" prefLabel="Polizeieinsatz" prefLabelEn="Police call-out"/>
+    <concepts id="evt.job.loss" notation="job.loss" prefLabel="Arbeitsplatzverlust" prefLabelEn="Job loss"/>
+    <concepts id="evt.contact.cutoff" notation="contact.cutoff" prefLabel="Kontaktabbruch" prefLabelEn="Contact cut-off"/>
+    <concepts id="evt.contact.repair" notation="contact.repair" prefLabel="Kontakt wieder aufgenommen" prefLabelEn="Contact repaired"/>
+    <concepts id="evt.law" notation="law" prefLabel="Inkrafttreten Gesetz/Gesetzesänderung" prefLabelEn="Law in force"/>
+    <concepts id="evt.pandemic" notation="pandemic" prefLabel="Pandemie-Maßnahmen" prefLabelEn="Pandemic measures"/>
+    <concepts id="evt.school.closure" notation="school.closure" prefLabel="Schul-/Kitaschließung" prefLabelEn="School/daycare closure"/>
+    <concepts id="evt.war" notation="war" prefLabel="Krieg/bewaffneter Konflikt" prefLabelEn="War"/>
+    <concepts id="evt.disaster" notation="disaster" prefLabel="Naturkatastrophe" prefLabelEn="Natural disaster"/>
+    <concepts id="evt.economic" notation="economic" prefLabel="Wirtschaftskrise/Preissteigerung" prefLabelEn="Economic crisis"/>
+    <concepts id="evt.codelist.change" notation="codelist.change" prefLabel="Änderung einer Codeliste/Kategorie" prefLabelEn="Code list change"/>
+    <concepts id="evt.contact.visit" notation="contact.visit" prefLabel="Umgangskontakt" prefLabelEn="Contact visit"/>
+    <concepts id="evt.school.measure" notation="school.measure" prefLabel="Schulische Ordnungsmaßnahme/Klassenkonferenz" prefLabelEn="School disciplinary measure"/>
+    <concepts id="evt.disclosure" notation="disclosure" prefLabel="Mitteilung eines früheren Erlebnisses" prefLabelEn="Disclosure"/>
+    <concepts id="evt.therapy.start" notation="therapy.start" prefLabel="Therapiebeginn" prefLabelEn="Start of therapy"/>
+  </codeSystems>
+  <codeSystems id="cs.caseKind" title="Fallarten" version="0.1" uri="http://diagram.social/codes/cs.caseKind" jurisdiction="DE">
+    <concepts id="case.kind.hze" notation="kind.hze" prefLabel="Hilfe zur Erziehung (§§ 27 ff. SGB VIII)" prefLabelEn="Child and youth welfare support"/>
+    <concepts id="case.kind.spfh" notation="kind.spfh" prefLabel="Sozialpädagogische Familienhilfe (§ 31)" prefLabelEn="Family support (§ 31)" broader="case.kind.hze"/>
+    <concepts id="case.kind.residential" notation="kind.residential" prefLabel="Heimerziehung/betreutes Wohnen (§ 34)" prefLabelEn="Residential care (§ 34)" broader="case.kind.hze"/>
+    <concepts id="case.kind.foster" notation="kind.foster" prefLabel="Vollzeitpflege (§ 33)" prefLabelEn="Foster care (§ 33)" broader="case.kind.hze"/>
+    <concepts id="case.kind.integration" notation="kind.integration" prefLabel="Eingliederungshilfe (§ 35a)" prefLabelEn="Integration assistance (§ 35a)"/>
+    <concepts id="case.kind.protection" notation="kind.protection" prefLabel="Schutzauftrag (§ 8a)" prefLabelEn="Child protection (§ 8a)"/>
+    <concepts id="case.kind.careleaver" notation="kind.careleaver" prefLabel="Hilfe für junge Volljährige (§ 41)" prefLabelEn="Young adults / care leavers (§ 41)"/>
+  </codeSystems>
+  <codeSystems id="cs.caseRole" title="Fallrollen" version="0.1" uri="http://diagram.social/codes/cs.caseRole" jurisdiction="DE">
+    <concepts id="role.main" notation="main" prefLabel="Hauptperson" prefLabelEn="Main person" definition="Genau eine je Fallakte (Case.mainPerson)."/>
+    <concepts id="role.custodian" notation="custodian" prefLabel="Personensorgeberechtigte:r" prefLabelEn="Custodian"/>
+    <concepts id="role.parentNoCustody" notation="parentNoCustody" prefLabel="Elternteil ohne Sorgerecht (§ 36 Abs. 5)" prefLabelEn="Parent without custody"/>
+    <concepts id="role.fosterParent" notation="fosterParent" prefLabel="Pflegeperson" prefLabelEn="Foster parent"/>
+    <concepts id="role.guardian" notation="guardian" prefLabel="Vormund" prefLabelEn="Guardian"/>
+    <concepts id="role.advocate" notation="advocate" prefLabel="Verfahrensbeistand" prefLabelEn="Procedural advocate"/>
+    <concepts id="role.caseManager" notation="caseManager" prefLabel="Fallführende Fachkraft" prefLabelEn="Case manager"/>
+    <concepts id="role.isef" notation="isef" prefLabel="Insoweit erfahrene Fachkraft (§ 8a Abs. 4)" prefLabelEn="Child protection specialist"/>
+    <concepts id="role.provider" notation="provider" prefLabel="Leistungserbringer (§ 36 Abs. 3)" prefLabelEn="Service provider"/>
+    <concepts id="role.reporter" notation="reporter" prefLabel="Hinweisgeber:in" prefLabelEn="Reporter"/>
+    <concepts id="role.expert35a" notation="expert35a" prefLabel="Stellungnahme § 35a Abs. 1a" prefLabelEn="Medical/psychological expert"/>
+    <concepts id="role.teamLead" notation="teamLead" prefLabel="Leitung/Freigabe" prefLabelEn="Team lead"/>
+  </codeSystems>
+  <codeSystems id="cs.casePhase" title="Fallphasen" version="0.1" uri="http://diagram.social/codes/cs.casePhase">
+    <concepts id="phase.intake" notation="intake" prefLabel="Eingang/Anfrage" prefLabelEn="Intake"/>
+    <concepts id="phase.assessment" notation="assessment" prefLabel="Klärung/Assessment" prefLabelEn="Assessment"/>
+    <concepts id="phase.planning" notation="planning" prefLabel="Hilfeplanung" prefLabelEn="Planning"/>
+    <concepts id="phase.delivery" notation="delivery" prefLabel="Durchführung" prefLabelEn="Delivery"/>
+    <concepts id="phase.review" notation="review" prefLabel="Überprüfung/Fortschreibung" prefLabelEn="Review"/>
+    <concepts id="phase.transition" notation="transition" prefLabel="Übergangsplanung" prefLabelEn="Transition planning"/>
+    <concepts id="phase.closing" notation="closing" prefLabel="Beendigung" prefLabelEn="Closing"/>
+    <concepts id="phase.report" notation="report" prefLabel="Meldungseingang (§ 8a)" prefLabelEn="Referral received"/>
+    <concepts id="phase.firstCheck" notation="firstCheck" prefLabel="Ersteinschätzung (§ 8a)" prefLabelEn="Initial check"/>
+    <concepts id="phase.riskAssessment" notation="riskAssessment" prefLabel="Gefährdungseinschätzung (§ 8a)" prefLabelEn="Risk assessment"/>
+    <concepts id="phase.safetyPlanning" notation="safetyPlanning" prefLabel="Schutzplanung" prefLabelEn="Safety planning"/>
+    <concepts id="phase.monitoring" notation="monitoring" prefLabel="Verlaufskontrolle" prefLabelEn="Monitoring"/>
+  </codeSystems>
+  <codeSystems id="cs.law" title="Rechtsgrundlagen" version="0.1" uri="http://diagram.social/codes/cs.law" jurisdiction="DE">
+    <concepts id="law.sgb8.8a" notation="sgb8.8a" prefLabel="§ 8a SGB VIII Schutzauftrag" prefLabelEn="§ 8a SGB VIII"/>
+    <concepts id="law.sgb8.27" notation="sgb8.27" prefLabel="§ 27 SGB VIII Hilfe zur Erziehung" prefLabelEn="§ 27 SGB VIII"/>
+    <concepts id="law.sgb8.31" notation="sgb8.31" prefLabel="§ 31 SGB VIII SPFH" prefLabelEn="§ 31 SGB VIII"/>
+    <concepts id="law.sgb8.33" notation="sgb8.33" prefLabel="§ 33 SGB VIII Vollzeitpflege" prefLabelEn="§ 33 SGB VIII"/>
+    <concepts id="law.sgb8.34" notation="sgb8.34" prefLabel="§ 34 SGB VIII Heimerziehung" prefLabelEn="§ 34 SGB VIII"/>
+    <concepts id="law.sgb8.35a" notation="sgb8.35a" prefLabel="§ 35a SGB VIII Eingliederungshilfe" prefLabelEn="§ 35a SGB VIII"/>
+    <concepts id="law.sgb8.36" notation="sgb8.36" prefLabel="§ 36 SGB VIII Mitwirkung, Hilfeplan" prefLabelEn="§ 36 SGB VIII"/>
+    <concepts id="law.sgb8.36b" notation="sgb8.36b" prefLabel="§ 36b SGB VIII Zusammenarbeit beim Zuständigkeitsübergang" prefLabelEn="§ 36b SGB VIII">
+      <validTime start="2021-06-10" endState="ongoing"/>
+    </concepts>
+    <concepts id="law.sgb8.37c" notation="sgb8.37c" prefLabel="§ 37c SGB VIII Perspektivklärung" prefLabelEn="§ 37c SGB VIII">
+      <validTime start="2021-06-10" endState="ongoing"/>
+    </concepts>
+    <concepts id="law.sgb8.41" notation="sgb8.41" prefLabel="§ 41 SGB VIII Hilfe für junge Volljährige" prefLabelEn="§ 41 SGB VIII"/>
+    <concepts id="law.sgb8.41a" notation="sgb8.41a" prefLabel="§ 41a SGB VIII Nachbetreuung" prefLabelEn="§ 41a SGB VIII">
+      <validTime start="2021-06-10" endState="ongoing"/>
+    </concepts>
+    <concepts id="law.sgb8.42" notation="sgb8.42" prefLabel="§ 42 SGB VIII Inobhutnahme" prefLabelEn="§ 42 SGB VIII"/>
+    <concepts id="law.sgb8.63" notation="sgb8.63" prefLabel="§ 63 SGB VIII Datenspeicherung" prefLabelEn="§ 63 SGB VIII"/>
+    <concepts id="law.sgb8.65" notation="sgb8.65" prefLabel="§ 65 SGB VIII Anvertraute Daten" prefLabelEn="§ 65 SGB VIII"/>
+    <concepts id="law.sgb10.84" notation="sgb10.84" prefLabel="§ 84 SGB X Berichtigung, bestrittene Daten" prefLabelEn="§ 84 SGB X"/>
+    <concepts id="law.bgb.1666" notation="bgb.1666" prefLabel="§ 1666 BGB Gefährdung des Kindeswohls" prefLabelEn="§ 1666 BGB"/>
+    <concepts id="law.sbgg.2" notation="sbgg.2" prefLabel="§ 2 SBGG Erklärung zum Geschlechtseintrag" prefLabelEn="§ 2 SBGG">
+      <validTime start="2024-11-01" endState="ongoing"/>
+    </concepts>
+    <concepts id="law.sbgg.13" notation="sbgg.13" prefLabel="§ 13 SBGG Offenbarungsverbot" prefLabelEn="§ 13 SBGG">
+      <validTime start="2024-11-01" endState="ongoing"/>
+    </concepts>
+    <concepts id="law.consent" notation="consent" prefLabel="Einwilligung" prefLabelEn="Consent"/>
+  </codeSystems>
+  <codeSystems id="cs.val.gender" title="Geschlechtsidentität (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.gender">
+    <concepts id="gender.female" notation="female" prefLabel="weiblich" prefLabelEn="female"/>
+    <concepts id="gender.male" notation="male" prefLabel="männlich" prefLabelEn="male"/>
+    <concepts id="gender.nonbinary" notation="nonbinary" prefLabel="nicht-binär" prefLabelEn="non-binary"/>
+    <concepts id="gender.agender" notation="agender" prefLabel="agender" prefLabelEn="agender"/>
+    <concepts id="gender.other" notation="other" prefLabel="andere Selbstbezeichnung" prefLabelEn="other"/>
+    <concepts id="gender.unknown" notation="unknown" prefLabel="unbekannt" prefLabelEn="unknown"/>
+    <concepts id="gender.undisclosed" notation="undisclosed" prefLabel="nicht angegeben" prefLabelEn="not disclosed"/>
+  </codeSystems>
+  <codeSystems id="cs.val.sexLegal" title="Geschlechtseintrag DE (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.sexLegal" jurisdiction="DE">
+    <concepts id="sexLegal.f" notation="f" prefLabel="weiblich" prefLabelEn="female"/>
+    <concepts id="sexLegal.m" notation="m" prefLabel="männlich" prefLabelEn="male"/>
+    <concepts id="sexLegal.d" notation="d" prefLabel="divers" prefLabelEn="diverse" definition="Eintragbar seit Inkrafttreten der PStG-Änderung am 22.12.2018.">
+      <validTime start="2018-12-22" endState="ongoing"/>
+    </concepts>
+    <concepts id="sexLegal.none" notation="none" prefLabel="ohne Angabe" prefLabelEn="no entry">
+      <validTime start="2013-11-01" endState="ongoing"/>
+    </concepts>
+  </codeSystems>
+  <codeSystems id="cs.val.sexAssigned" title="Bei Geburt zugewiesen (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.sexAssigned">
+    <concepts id="assigned.f" notation="f" prefLabel="AFAB" prefLabelEn="assigned female at birth"/>
+    <concepts id="assigned.m" notation="m" prefLabel="AMAB" prefLabelEn="assigned male at birth"/>
+    <concepts id="assigned.u" notation="u" prefLabel="UAAB" prefLabelEn="unassigned at birth"/>
+  </codeSystems>
+  <codeSystems id="cs.val.residence" title="Aufenthaltsstatus (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.residence" jurisdiction="DE">
+    <concepts id="res.citizen" notation="citizen" prefLabel="deutsche Staatsangehörigkeit" prefLabelEn="citizen"/>
+    <concepts id="res.eu" notation="eu" prefLabel="Freizügigkeit EU" prefLabelEn="EU free movement"/>
+    <concepts id="res.permit" notation="permit" prefLabel="Aufenthaltserlaubnis" prefLabelEn="residence permit"/>
+    <concepts id="res.protection" notation="protection" prefLabel="Schutzstatus (anerkannt)" prefLabelEn="protection status"/>
+    <concepts id="res.pending" notation="pending" prefLabel="Aufenthaltsgestattung (Asylverfahren)" prefLabelEn="asylum pending"/>
+    <concepts id="res.tolerated" notation="tolerated" prefLabel="Duldung" prefLabelEn="tolerated stay"/>
+  </codeSystems>
+  <codeSystems id="cs.val.healthStatus" title="Gesundheitsstatus (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.healthStatus">
+    <concepts id="health.active" notation="active" prefLabel="aktiv" prefLabelEn="active"/>
+    <concepts id="health.remission" notation="remission" prefLabel="in Remission" prefLabelEn="in remission"/>
+    <concepts id="health.recovery" notation="recovery" prefLabel="Recovery/genesen" prefLabelEn="recovered"/>
+    <concepts id="health.suspected" notation="suspected" prefLabel="Verdacht" prefLabelEn="suspected"/>
+  </codeSystems>
+  <codeSystems id="cs.val.emotion" title="Gefühle (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.emotion">
+    <concepts id="emo.joy" notation="joy" prefLabel="Freude" prefLabelEn="joy"/>
+    <concepts id="emo.sadness" notation="sadness" prefLabel="Traurigkeit" prefLabelEn="sadness"/>
+    <concepts id="emo.anger" notation="anger" prefLabel="Wut" prefLabelEn="anger"/>
+    <concepts id="emo.fear" notation="fear" prefLabel="Angst" prefLabelEn="fear"/>
+    <concepts id="emo.shame" notation="shame" prefLabel="Scham" prefLabelEn="shame"/>
+    <concepts id="emo.calm" notation="calm" prefLabel="Ruhe" prefLabelEn="calm"/>
+    <concepts id="emo.mixed" notation="mixed" prefLabel="gemischt" prefLabelEn="mixed"/>
+  </codeSystems>
+  <codeSystems id="cs.val.riskLevel" title="Gefährdungsstufe (Ampel, Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.riskLevel">
+    <concepts id="risk.green" notation="green" prefLabel="keine Gefährdung erkennbar" prefLabelEn="no risk identified"/>
+    <concepts id="risk.amber" notation="amber" prefLabel="Gefährdung nicht auszuschließen / Hilfebedarf" prefLabelEn="risk cannot be excluded"/>
+    <concepts id="risk.red" notation="red" prefLabel="akute Gefährdung" prefLabelEn="acute risk"/>
+  </codeSystems>
+  <codeSystems id="cs.val.custody" title="Sorgerecht (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.custody">
+    <concepts id="custody.sole" notation="sole" prefLabel="allein" prefLabelEn="sole"/>
+    <concepts id="custody.joint" notation="joint" prefLabel="gemeinsam" prefLabelEn="joint"/>
+    <concepts id="custody.partial" notation="partial" prefLabel="teilweise entzogen" prefLabelEn="partially withdrawn"/>
+    <concepts id="custody.withdrawn" notation="withdrawn" prefLabel="entzogen" prefLabelEn="withdrawn"/>
+  </codeSystems>
+  <codeSystems id="cs.val.abuse" title="Gewaltformen (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.abuse">
+    <concepts id="abuse.emotional" notation="emotional" prefLabel="emotional" prefLabelEn="emotional"/>
+    <concepts id="abuse.physical" notation="physical" prefLabel="körperlich" prefLabelEn="physical"/>
+    <concepts id="abuse.sexual" notation="sexual" prefLabel="sexuell" prefLabelEn="sexual"/>
+    <concepts id="abuse.neglect" notation="neglect" prefLabel="Vernachlässigung" prefLabelEn="neglect"/>
+    <concepts id="abuse.domestic" notation="domestic" prefLabel="häusliche Gewalt miterlebt" prefLabelEn="witnessed domestic violence"/>
+  </codeSystems>
+  <codeSystems id="cs.val.cutoff" title="Kontaktabbruch (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.cutoff">
+    <concepts id="cutoff.active" notation="active" prefLabel="abgebrochen" prefLabelEn="cut off"/>
+    <concepts id="cutoff.repaired" notation="repaired" prefLabel="wieder aufgenommen" prefLabelEn="repaired"/>
+  </codeSystems>
+  <codeSystems id="cs.val.support" title="Unterstützungsarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.support">
+    <concepts id="support.emotional" notation="emotional" prefLabel="emotional" prefLabelEn="emotional"/>
+    <concepts id="support.practical" notation="practical" prefLabel="praktisch" prefLabelEn="practical"/>
+    <concepts id="support.informational" notation="informational" prefLabel="informativ/Rat" prefLabelEn="informational"/>
+    <concepts id="support.social" notation="social" prefLabel="Gesellschaft/Zugehörigkeit" prefLabelEn="companionship"/>
+    <concepts id="support.material" notation="material" prefLabel="materiell" prefLabelEn="material"/>
+  </codeSystems>
+  <codeSystems id="cs.val.activity" title="Kontaktzustand (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.activity">
+    <concepts id="act.active" notation="active" prefLabel="aktiv" prefLabelEn="active"/>
+    <concepts id="act.dormant" notation="dormant" prefLabel="ruhend" prefLabelEn="dormant"/>
+    <concepts id="act.lost" notation="lost" prefLabel="Kontakt verloren" prefLabelEn="lost contact"/>
+    <concepts id="act.cutoff" notation="cutoff" prefLabel="abgebrochen" prefLabelEn="cut off"/>
+    <concepts id="act.bereaved" notation="bereaved" prefLabel="verstorben (Trauer)" prefLabelEn="bereaved"/>
+    <concepts id="act.planned" notation="planned" prefLabel="geplant" prefLabelEn="planned"/>
+    <concepts id="act.wished" notation="wished" prefLabel="gewünscht" prefLabelEn="wished"/>
+  </codeSystems>
+  <codeSystems id="cs.notekind" title="Art einer Notiz (Vermerk)" version="0.1" uri="http://diagram.social/codes/cs.notekind">
+    <concepts id="note.observation" notation="observation" prefLabel="Beobachtung" prefLabelEn="observation"/>
+    <concepts id="note.conversation" notation="conversation" prefLabel="Gesprächsnotiz" prefLabelEn="conversation note"/>
+    <concepts id="note.phone" notation="phone" prefLabel="Telefonnotiz" prefLabelEn="phone note"/>
+    <concepts id="note.agreement" notation="agreement" prefLabel="Absprache/Vereinbarung" prefLabelEn="agreement"/>
+    <concepts id="note.information" notation="information" prefLabel="Information/Mitteilung" prefLabelEn="information"/>
+    <concepts id="note.hypothesis" notation="hypothesis" prefLabel="Arbeitshypothese" prefLabelEn="working hypothesis"/>
+    <concepts id="note.assessment" notation="assessment" prefLabel="fachliche Einschätzung" prefLabelEn="professional assessment"/>
+    <concepts id="note.other" notation="other" prefLabel="sonstige Notiz" prefLabelEn="other"/>
+  </codeSystems>
+  <codeSystems id="cs.val.sociometric" title="Soziometrische Wahl (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.sociometric">
+    <concepts id="socio.choice" notation="choice" prefLabel="Wahl" prefLabelEn="choice"/>
+    <concepts id="socio.rejection" notation="rejection" prefLabel="Ablehnung" prefLabelEn="rejection"/>
+    <concepts id="socio.indifference" notation="indifference" prefLabel="Gleichgültigkeit" prefLabelEn="indifference"/>
+  </codeSystems>
+  <codeSystems id="cs.val.goalStatus" title="Zielstatus (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.goalStatus">
+    <concepts id="goal.proposed" notation="proposed" prefLabel="vorgeschlagen" prefLabelEn="proposed"/>
+    <concepts id="goal.active" notation="active" prefLabel="aktiv" prefLabelEn="active"/>
+    <concepts id="goal.achieved" notation="achieved" prefLabel="erreicht" prefLabelEn="achieved"/>
+    <concepts id="goal.partly" notation="partly" prefLabel="teilweise erreicht" prefLabelEn="partly achieved"/>
+    <concepts id="goal.notAchieved" notation="notAchieved" prefLabel="nicht erreicht" prefLabelEn="not achieved"/>
+    <concepts id="goal.cancelled" notation="cancelled" prefLabel="aufgegeben" prefLabelEn="cancelled"/>
+  </codeSystems>
+  <codeSystems id="cs.val.goalLevel" title="Zielebenen (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.goalLevel">
+    <concepts id="goalLevel.leit" notation="leit" prefLabel="Leitziel" prefLabelEn="guiding goal"/>
+    <concepts id="goalLevel.rahmen" notation="rahmen" prefLabel="Rahmenziel" prefLabelEn="framework goal"/>
+    <concepts id="goalLevel.handlung" notation="handlung" prefLabel="Handlungsziel" prefLabelEn="action goal"/>
+    <concepts id="goalLevel.safety" notation="safety" prefLabel="Sicherheitsziel" prefLabelEn="safety goal"/>
+  </codeSystems>
+  <codeSystems id="cs.val.plan" title="Planarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.plan">
+    <concepts id="plan.hilfeplan" notation="hilfeplan" prefLabel="Hilfeplan (§ 36)" prefLabelEn="care plan"/>
+    <concepts id="plan.safety" notation="safety" prefLabel="Sicherheitsplan" prefLabelEn="safety plan"/>
+    <concepts id="plan.crisis" notation="crisis" prefLabel="Krisenplan" prefLabelEn="crisis plan"/>
+    <concepts id="plan.transition" notation="transition" prefLabel="Übergangsplan" prefLabelEn="transition plan"/>
+  </codeSystems>
+  <codeSystems id="cs.val.action" title="Maßnahmearten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.action">
+    <concepts id="action.spfh" notation="spfh" prefLabel="SPFH" prefLabelEn="family support"/>
+    <concepts id="action.therapy" notation="therapy" prefLabel="Therapie" prefLabelEn="therapy"/>
+    <concepts id="action.schoolSupport" notation="schoolSupport" prefLabel="Schulbegleitung/Lernförderung" prefLabelEn="school support"/>
+    <concepts id="action.groupHome" notation="groupHome" prefLabel="Wohngruppe" prefLabelEn="residential group"/>
+    <concepts id="action.counselling" notation="counselling" prefLabel="Beratung" prefLabelEn="counselling"/>
+    <concepts id="action.safetyAgreement" notation="safetyAgreement" prefLabel="Schutzvereinbarung" prefLabelEn="safety agreement"/>
+    <concepts id="action.network" notation="network" prefLabel="Netzwerkaktivierung" prefLabelEn="network activation"/>
+    <concepts id="action.foster" notation="foster" prefLabel="Vollzeitpflege" prefLabelEn="foster care"/>
+    <concepts id="action.contact" notation="contact" prefLabel="Umgang (begleitet/unbegleitet)" prefLabelEn="contact arrangement"/>
+  </codeSystems>
+  <codeSystems id="cs.val.org" title="Organisationsarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.org">
+    <concepts id="org.youthOffice" notation="youthOffice" prefLabel="Jugendamt" prefLabelEn="youth office"/>
+    <concepts id="org.school" notation="school" prefLabel="Schule" prefLabelEn="school"/>
+    <concepts id="org.kita" notation="kita" prefLabel="Kita" prefLabelEn="daycare"/>
+    <concepts id="org.health" notation="health" prefLabel="Gesundheitswesen" prefLabelEn="health care"/>
+    <concepts id="org.provider" notation="provider" prefLabel="Freier Träger" prefLabelEn="service provider"/>
+    <concepts id="org.court" notation="court" prefLabel="Gericht" prefLabelEn="court"/>
+    <concepts id="org.club" notation="club" prefLabel="Verein" prefLabelEn="club"/>
+    <concepts id="org.religious" notation="religious" prefLabel="Religionsgemeinschaft" prefLabelEn="religious community"/>
+    <concepts id="org.counselling" notation="counselling" prefLabel="Beratungsstelle" prefLabelEn="counselling service"/>
+    <concepts id="org.police" notation="police" prefLabel="Polizei" prefLabelEn="police"/>
+    <concepts id="org.jobcenter" notation="jobcenter" prefLabel="Jobcenter" prefLabelEn="job centre"/>
+    <concepts id="org.residential" notation="residential" prefLabel="Wohngruppe/Einrichtung" prefLabelEn="residential facility"/>
+  </codeSystems>
+  <codeSystems id="cs.val.place" title="Ortsarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.place">
+    <concepts id="place.country" notation="country" prefLabel="Staat" prefLabelEn="country"/>
+    <concepts id="place.city" notation="city" prefLabel="Stadt/Gemeinde" prefLabelEn="city"/>
+    <concepts id="place.district" notation="district" prefLabel="Stadtteil" prefLabelEn="district"/>
+    <concepts id="place.home" notation="home" prefLabel="Wohnung/Zuhause" prefLabelEn="home"/>
+    <concepts id="place.school" notation="school" prefLabel="Schule/Kita" prefLabelEn="school"/>
+    <concepts id="place.leisure" notation="leisure" prefLabel="Freizeitort" prefLabelEn="leisure place"/>
+    <concepts id="place.public" notation="public" prefLabel="Öffentlicher Ort" prefLabelEn="public place"/>
+    <concepts id="place.service" notation="service" prefLabel="Einrichtung/Dienst" prefLabelEn="service"/>
+  </codeSystems>
+  <codeSystems id="cs.val.group" title="Gruppenarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.group">
+    <concepts id="group.household" notation="household" prefLabel="Haushalt" prefLabelEn="household"/>
+    <concepts id="group.family" notation="family" prefLabel="Familie" prefLabelEn="family"/>
+    <concepts id="group.safetyNetwork" notation="safetyNetwork" prefLabel="Sicherheitsnetzwerk" prefLabelEn="safety network"/>
+    <concepts id="group.class" notation="class" prefLabel="Schulklasse" prefLabelEn="class"/>
+    <concepts id="group.subsystem" notation="subsystem" prefLabel="Subsystem (Minuchin)" prefLabelEn="subsystem"/>
+    <concepts id="group.helpers" notation="helpers" prefLabel="Helfersystem" prefLabelEn="helper system"/>
+  </codeSystems>
+  <codeSystems id="cs.val.other" title="Weitere Akteure (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.other">
+    <concepts id="other.pet" notation="pet" prefLabel="Haustier" prefLabelEn="pet"/>
+    <concepts id="other.inner" notation="inner" prefLabel="innere Figur" prefLabelEn="inner figure"/>
+    <concepts id="other.deceased" notation="deceased" prefLabel="verstorbene Bezugsperson" prefLabelEn="deceased figure"/>
+  </codeSystems>
+  <codeSystems id="cs.val.participation" title="Rollen an Ereignissen (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.participation">
+    <concepts id="part.principal" notation="principal" prefLabel="Hauptbeteiligte:r" prefLabelEn="principal"/>
+    <concepts id="part.participant" notation="participant" prefLabel="beteiligt" prefLabelEn="participant"/>
+    <concepts id="part.reporter" notation="reporter" prefLabel="meldend" prefLabelEn="reporter"/>
+    <concepts id="part.declarant" notation="declarant" prefLabel="erklärend" prefLabelEn="declarant"/>
+    <concepts id="part.official" notation="official" prefLabel="amtlich" prefLabelEn="official"/>
+  </codeSystems>
+  <codeSystems id="cs.val.effect" title="Wirkungsarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.effect">
+    <concepts id="effect.triggers" notation="triggers" prefLabel="löst aus" prefLabelEn="triggers"/>
+    <concepts id="effect.worsens" notation="worsens" prefLabel="verschlechtert" prefLabelEn="worsens"/>
+    <concepts id="effect.improves" notation="improves" prefLabel="verbessert" prefLabelEn="improves"/>
+    <concepts id="effect.enables" notation="enables" prefLabel="ermöglicht" prefLabelEn="enables"/>
+    <concepts id="effect.ends" notation="ends" prefLabel="beendet" prefLabelEn="ends"/>
+  </codeSystems>
+  <codeSystems id="cs.val.mechanism" title="Wirkmechanismen (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.mechanism">
+    <concepts id="mech.isolation" notation="isolation" prefLabel="Isolation/Kontaktverlust" prefLabelEn="isolation"/>
+    <concepts id="mech.economic" notation="economic" prefLabel="ökonomischer Druck" prefLabelEn="economic strain"/>
+    <concepts id="mech.access" notation="access" prefLabel="Wegfall von Zugängen (Schule, Kita, Hilfen)" prefLabelEn="loss of access"/>
+    <concepts id="mech.legal" notation="legal" prefLabel="Rechtsänderung" prefLabelEn="legal change"/>
+    <concepts id="mech.trauma" notation="trauma" prefLabel="Traumatisierung" prefLabelEn="trauma"/>
+    <concepts id="mech.relocation" notation="relocation" prefLabel="Ortswechsel" prefLabelEn="relocation"/>
+    <concepts id="mech.loss" notation="loss" prefLabel="Verlust" prefLabelEn="loss"/>
+    <concepts id="mech.reinforcement.positive" notation="reinforcement.positive" prefLabel="positive Verstärkung (C+)" prefLabelEn="positive reinforcement"/>
+    <concepts id="mech.reinforcement.negative" notation="reinforcement.negative" prefLabel="negative Verstärkung (C−/ weg)" prefLabelEn="negative reinforcement"/>
+    <concepts id="mech.punishment" notation="punishment" prefLabel="Bestrafung" prefLabelEn="punishment"/>
+    <concepts id="mech.escalation" notation="escalation" prefLabel="Eskalation" prefLabelEn="escalation"/>
+    <concepts id="mech.withdrawal" notation="withdrawal" prefLabel="Rückzug" prefLabelEn="withdrawal"/>
+  </codeSystems>
+  <codeSystems id="cs.val.boundary" title="Grenzen nach Minuchin (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.boundary">
+    <concepts id="boundary.clear" notation="clear" prefLabel="klar" prefLabelEn="clear"/>
+    <concepts id="boundary.diffuse" notation="diffuse" prefLabel="diffus (verstrickt)" prefLabelEn="diffuse"/>
+    <concepts id="boundary.rigid" notation="rigid" prefLabel="starr (losgelöst)" prefLabelEn="rigid"/>
+  </codeSystems>
+  <codeSystems id="cs.val.icf" title="ICF-Domänen Aktivität und Teilhabe (Auswahl, Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.icf">
+    <concepts id="icf.d160" notation="d160" prefLabel="d160 Aufmerksamkeit fokussieren" prefLabelEn="focusing attention"/>
+    <concepts id="icf.d240" notation="d240" prefLabel="d240 Mit Stress und anderen psychischen Anforderungen umgehen" prefLabelEn="handling stress"/>
+    <concepts id="icf.d250" notation="d250" prefLabel="d250 Das eigene Verhalten steuern" prefLabelEn="managing one's own behaviour"/>
+    <concepts id="icf.d720" notation="d720" prefLabel="d720 Komplexe interpersonelle Interaktionen" prefLabelEn="complex interpersonal interactions"/>
+    <concepts id="icf.d760" notation="d760" prefLabel="d760 Familienbeziehungen" prefLabelEn="family relationships"/>
+    <concepts id="icf.d820" notation="d820" prefLabel="d820 Schulbildung" prefLabelEn="school education"/>
+    <concepts id="icf.d920" notation="d920" prefLabel="d920 Erholung und Freizeit" prefLabelEn="recreation and leisure"/>
+  </codeSystems>
+  <codeSystems id="cs.val.useContext" title="Verwendungskontext (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.useContext">
+    <concepts id="use.official" notation="official" prefLabel="amtlich" prefLabelEn="official"/>
+    <concepts id="use.usual" notation="usual" prefLabel="alltäglich" prefLabelEn="usual"/>
+    <concepts id="use.school" notation="school" prefLabel="Schule" prefLabelEn="school"/>
+    <concepts id="use.family" notation="family" prefLabel="Familie" prefLabelEn="family"/>
+  </codeSystems>
+</codes:CodeLibrary>

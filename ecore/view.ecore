@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="view" nsURI="http://diagram.social/model/view/0.1" nsPrefix="view">
+  <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+    <details key="documentation" value="Ansichten: deklarative Ansichtsvorlagen (ViewSpec). Speichern nur Filter, Zeitpunkt, Perspektive, Profil und Layout – keine Fachdaten."/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EEnum" name="DiagramType">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Diagrammtyp."/>
+    </eAnnotations>
+    <eLiterals name="genogram" value="0"/>
+    <eLiterals name="pedigree" value="1"/>
+    <eLiterals name="ecomap" value="2"/>
+    <eLiterals name="networkMap" value="3"/>
+    <eLiterals name="socialAtom" value="4"/>
+    <eLiterals name="sociogram" value="5"/>
+    <eLiterals name="structuralMap" value="6"/>
+    <eLiterals name="lifeLine" value="7"/>
+    <eLiterals name="profileRadar" value="8"/>
+    <eLiterals name="resourceMap" value="9"/>
+    <eLiterals name="helpPlan" value="10"/>
+    <eLiterals name="riskAssessment" value="11"/>
+    <eLiterals name="signsOfSafety" value="12"/>
+    <eLiterals name="caseTimeline" value="13"/>
+    <eLiterals name="familyBoard" value="14"/>
+    <eLiterals name="conditionModel" value="15"/>
+    <eLiterals name="metaphor" value="16"/>
+    <eLiterals name="placeMap" value="17"/>
+    <eLiterals name="weekPlan" value="18"/>
+    <eLiterals name="priorityMatrix" value="19"/>
+    <eLiterals name="timeSeries" value="20"/>
+    <eLiterals name="assessmentForm" value="21"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="TimeMode">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitmodus der Ansicht."/>
+    </eAnnotations>
+    <eLiterals name="snapshot" value="0"/>
+    <eLiterals name="interval" value="1"/>
+    <eLiterals name="history" value="2"/>
+    <eLiterals name="compare" value="3"/>
+    <eLiterals name="smallMultiples" value="4"/>
+    <eLiterals name="knowledge" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="TimeAxis">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Zeitachse."/>
+    </eAnnotations>
+    <eLiterals name="calendar" value="0"/>
+    <eLiterals name="age" value="1"/>
+    <eLiterals name="relativeLifetime" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="NameDisplay">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Namensanzeige (Standard: heute verwendeter Name, Regel D1)."/>
+    </eAnnotations>
+    <eLiterals name="current" value="0"/>
+    <eLiterals name="atTime" value="1"/>
+    <eLiterals name="pseudonym" value="2"/>
+    <eLiterals name="initials" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="LayoutKind">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Layoutart."/>
+    </eAnnotations>
+    <eLiterals name="generations" value="0"/>
+    <eLiterals name="radial" value="1"/>
+    <eLiterals name="sectors" value="2"/>
+    <eLiterals name="lanes" value="3"/>
+    <eLiterals name="free" value="4"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="DiagramView" eSuperTypes="facts.ecore#//Identifiable">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Ansichtsspezifikation. Fokus ist per Default die Hauptperson der Fallakte."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="type" lowerBound="1" eType="#//DiagramType"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="focus" eType="ecore:EClass facts.ecore#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Index-/Fokusperson der Ansicht."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="asOf" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Fachlicher Stichtag."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="knownAsOf" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Wissensstand (nur Aussagen mit recordedAt ≤ knownAsOf)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="perspective" eType="ecore:EClass facts.ecore#//Actor">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Sicht von …"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="notationProfile" eType="ecore:EClass symbol.ecore#//NotationProfile"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="profileVersion" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="timeMode" eType="#//TimeMode" defaultValueLiteral="snapshot"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="interval" eType="ecore:EClass time.ecore#//TimeSpan" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="compareAt" upperBound="-1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="timeAxis" eType="#//TimeAxis" defaultValueLiteral="calendar"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="nameDisplay" eType="#//NameDisplay" defaultValueLiteral="current"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="pseudonymize" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="radius" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" defaultValueLiteral="2">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Beziehungsradius ab Fokus."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="layout" eType="#//LayoutKind"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="filter" eType="#//ViewFilter" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sectors" upperBound="-1" eType="#//Sector" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="positions" upperBound="-1" eType="#//NodePosition" containment="true">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Gespeicherte Layoutpositionen (gehören der Ansicht, nicht der Person)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ViewFilter">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Filter einer Ansicht."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="relationshipFamilies" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="properties" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="eventTypes" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="eventScopes" upperBound="-1" eType="ecore:EEnum facts.ecore#//EventScope"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="minCertainty" eType="ecore:EEnum facts.ecore#//Certainty" defaultValueLiteral="hypothesis"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="includeDerived" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="includeHistorical" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="includeExternalEvents" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="include" upperBound="-1" eType="ecore:EClass facts.ecore#//Subject"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="exclude" upperBound="-1" eType="ecore:EClass facts.ecore#//Subject"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Sector">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Sektor einer Netzwerkkarte (Familie, Freunde, Schule/Arbeit, Professionelle)."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" iD="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="label" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="relationshipFamilies" upperBound="-1" eType="ecore:EClass codes.ecore#//Concept"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="NodePosition">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Gespeicherte Position eines Subjekts in dieser Ansicht."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subject" lowerBound="1" eType="ecore:EClass facts.ecore#//Subject"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="x" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="y" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="ring" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sector" eType="#//Sector"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="angle" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Blickrichtung in Grad (0 = nach oben), z. B. Figuren auf dem Familienbrett."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+</ecore:EPackage>

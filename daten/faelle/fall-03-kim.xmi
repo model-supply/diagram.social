@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FALL 03 · Kim S. (17) · Heimerziehung (§ 34 SGB VIII), Übergang in Hilfe für junge Volljährige (§ 41)
+  VOLLSTÄNDIG FIKTIV.
+
+  Was dieser Fall zeigt:
+  - Name und Geschlecht sind zeitliche Aussagen an EINER Person (Identitätsanker p.kim bleibt gleich).
+    • Selbstbezeichnung: männlich (2022–2023), nicht-binär (seit 2023-09); Pronomen ändern sich mit.
+    • Rufname „Kim“ seit 2022; amtlich seit der Erklärung nach SBGG (Februar 2025).
+    • Früherer amtlicher Vorname und Geschlechtseintrag: disclosure="sbgg13", sensitivity="restricted"
+      (Offenbarungsverbot § 13 SBGG). Anzeige folgt D1/D4: heutiger Name und heutige Identität, auch rückblickend.
+  - Ein Gesetz (SBGG, Register) ermöglicht ein persönliches Ereignis (Influence, effect.enables).
+  - Tod der Großmutter 2023: In Ansichten vor November 2023 lebt sie, danach mit Verstorben-Markierung.
+  - Kontaktabbruch zum Vater seit 2015, Reparatur 2025 auf Kims Initiative.
+  - Teilentzug der elterlichen Sorge (§ 1666 BGB) und Ergänzungspflegschaft als Fallrolle.
+  - Übergangsplanung: Fälligkeit aus der Vorgabe „17. Geburtstag + 6 Monate“ (afterEvent, P17Y).
+  - Perspektivklärung § 37c (Vorgabe v3 ab 2025) wurde NICHT erzeugt: Die Unterbringung begann 2022, Vorgaben wirken nicht rückwirkend.
+-->
+<casefile:Case xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:casefile="http://diagram.social/model/casefile/0.1" xmlns:facts="http://diagram.social/model/facts/0.1"
+    xmlns:instrument="http://diagram.social/model/instrument/0.1" xmlns:view="http://diagram.social/model/view/0.1"
+    id="fall03" fileNumber="JA-MS-2021-0910" title="Kim S. – Heimerziehung und Übergang"
+    mainPerson="p.kim" responsibleOrganisation="../gemeinsam/register.xmi#o.jugendamt"
+    purpose="Heimerziehung nach Inobhutnahme; Verselbstständigung und Übergang in die Volljährigkeit."
+    protocol="../gemeinsam/vorgaben.xmi#qh.hze.v3">
+  <validTime start="2021-09-10" endState="ongoing"/>
+  <kind href="../gemeinsam/codelisten.xmi#case.kind.residential"/>
+  <legalBasis href="../gemeinsam/codelisten.xmi#law.sgb8.42"/>
+  <legalBasis href="../gemeinsam/codelisten.xmi#law.sgb8.34"/>
+  <legalBasis href="../gemeinsam/codelisten.xmi#law.sgb8.36b"/>
+
+  <phases><validTime start="2021-09-10" end="2022-01-14"/><phase href="../gemeinsam/codelisten.xmi#phase.intake"/></phases>
+  <phases><validTime start="2022-01-15" endState="ongoing"/><phase href="../gemeinsam/codelisten.xmi#phase.delivery"/></phases>
+  <phases note="Übergangsplanung vor der Volljährigkeit (§ 36b)"><validTime start="2026-05-20" end="2027-05-20"/><phase href="../gemeinsam/codelisten.xmi#phase.transition"/></phases>
+
+  <participants id="cp.f3.kim" actor="p.kim" recordedAt="2021-09-10"><validTime start="2021-09-10" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.main"/></participants>
+  <participants id="cp.f3.sandra1" actor="p.sandra" recordedAt="2021-09-10"><validTime start="2021-09-10" end="2021-11-17"/><role href="../gemeinsam/codelisten.xmi#role.custodian"/></participants>
+  <participants id="cp.f3.sandra2" actor="p.sandra" recordedAt="2021-11-18" note="Sorge teilweise entzogen; Mutter bleibt beteiligt."><validTime start="2021-11-18" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.custodian"/></participants>
+  <participants id="cp.f3.thomas" actor="p.thomas" recordedAt="2025-06-10"><validTime start="2025-06-10" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.parentNoCustody"/></participants>
+  <participants id="cp.f3.yilmaz" actor="p.yilmaz" onBehalfOf="../gemeinsam/register.xmi#o.jugendamt" recordedAt="2021-11-18" note="Ergänzungspflegerin (Aufenthaltsbestimmung, Gesundheit, Schule)"><validTime start="2021-11-18" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.guardian"/></participants>
+  <participants id="cp.f3.brandt" actor="p.brandt" onBehalfOf="../gemeinsam/register.xmi#o.jugendamt" recordedAt="2021-09-10"><validTime start="2021-09-10" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.caseManager"/></participants>
+  <participants id="cp.f3.weber" actor="p.weber" onBehalfOf="../gemeinsam/register.xmi#o.wohngruppe" recordedAt="2022-01-15"><validTime start="2022-01-15" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.provider"/></participants>
+  <participants id="cp.f3.hoffmann" actor="fall-01-lena.xmi#p.hoffmann" recordedAt="2021-09-10"><validTime start="2021-09-10" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.teamLead"/></participants>
+
+  <subjects xsi:type="facts:Person" id="p.kim" pseudonym="Jugendliche:r C"/>
+  <subjects xsi:type="facts:Person" id="p.sandra" pseudonym="Mutter C"/>
+  <subjects xsi:type="facts:Person" id="p.thomas" pseudonym="Vater C"/>
+  <subjects xsi:type="facts:Person" id="p.renate" pseudonym="Großmutter C"/>
+  <subjects xsi:type="facts:Person" id="p.yilmaz" pseudonym="Ergänzungspflegerin"/>
+  <subjects xsi:type="facts:Person" id="p.weber" pseudonym="Bezugsbetreuer"/>
+  <subjects xsi:type="facts:Person" id="p.brandt" pseudonym="ASD-Fachkraft C"/>
+  <subjects xsi:type="facts:Person" id="p.alex" pseudonym="Freund:in"/>
+  <subjects xsi:type="facts:Person" id="p.noor" pseudonym="Partner:in"/>
+  <subjects xsi:type="facts:Organisation" id="o.f3.ausbildung" note="Ausbildungsbetrieb (fiktiv)"/>
+
+  <!-- Beziehungen -->
+  <subjects xsi:type="facts:Relationship" id="r.sandra.kim" source="p.sandra" target="p.kim" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.parent"/>
+    <episodes id="ep.sandra.kim" startEvent="e.geburt.kim" recordedAt="2021-09-10"><validTime start="2009-05-20" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.parent.biological"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.thomas.kim" source="p.thomas" target="p.kim" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.parent"/>
+    <episodes id="ep.thomas.kim" startEvent="e.geburt.kim" recordedAt="2021-09-10"><validTime start="2009-05-20" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.parent.biological"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.renate.sandra" source="p.renate" target="p.sandra" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.parent"/>
+    <episodes id="ep.renate.sandra" recordedAt="2021-09-10"><validTime start="1985-02-11" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.parent.biological"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.sandra.thomas" source="p.sandra" target="p.thomas">
+    <family href="../gemeinsam/codelisten.xmi#relf.partner"/>
+    <episodes id="ep.sandra.thomas" recordedAt="2021-09-10"><validTime start="2007" end="2014-12" precision="month" qualifier="approximate"/><type href="../gemeinsam/codelisten.xmi#rel.partner.cohabitation"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.kim.renate" source="p.kim" target="p.renate" derived="true" derivationRule="Elternteil eines Elternteils">
+    <family href="../gemeinsam/codelisten.xmi#relf.kin"/></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.weber.kim" source="p.weber" target="p.kim" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
+    <episodes id="ep.weber.kim" recordedAt="2022-01-15"><validTime start="2022-01-15" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.carer"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.yilmaz.kim" source="p.yilmaz" target="p.kim" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
+    <episodes id="ep.yilmaz.kim" recordedAt="2021-11-18"><validTime start="2021-11-18" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.guardian"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.brandt.kim" source="p.brandt" target="p.kim" directed="true">
+    <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
+    <episodes id="ep.brandt.kim" recordedAt="2021-09-10"><validTime start="2021-09-10" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.caseworker"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.kim.alex" source="p.kim" target="p.alex">
+    <family href="../gemeinsam/codelisten.xmi#relf.friend"/>
+    <episodes id="ep.kim.alex" recordedAt="2022-03-10"><validTime start="2021-09" precision="month" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.friend"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.kim.noor" source="p.kim" target="p.noor">
+    <family href="../gemeinsam/codelisten.xmi#relf.partner"/>
+    <episodes id="ep.kim.noor" sensitivity="sensitive" knownBy="p.kim p.noor p.weber p.alex" recordedAt="2025-10-02" statedBy="p.kim"><validTime start="2025-09" precision="month" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.partner.dating"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.kim.wg" source="p.kim" target="../gemeinsam/register.xmi#o.wohngruppe">
+    <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
+    <episodes id="ep.kim.wg" startEvent="e.wg.start" recordedAt="2022-01-15"><validTime start="2022-01-15" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.client"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.kim.schule" source="p.kim" target="../gemeinsam/register.xmi#o.gesamtschule">
+    <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
+    <episodes id="ep.kim.schule" recordedAt="2021-09-10"><validTime start="2019-08-01" end="2026-07-15"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.attends"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.kim.ausbildung" source="p.kim" target="o.f3.ausbildung">
+    <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
+    <episodes id="ep.kim.ausbildung" recordedAt="2026-08-03"><validTime start="2026-08-01" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.member"/></episodes></subjects>
+  <subjects xsi:type="facts:Relationship" id="r.sandra.beratung" source="p.sandra" target="../gemeinsam/register.xmi#o.beratungsstelle">
+    <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
+    <episodes id="ep.sandra.beratung" recordedAt="2024-02-08"><validTime start="2023-10" precision="month" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.client"/></episodes></subjects>
+
+  <sources id="src.f3.inobhut" kind="fileRecord" title="Inobhutnahme-Protokoll" date="2021-09-10" author="p.brandt"/>
+  <sources id="src.f3.beschluss" kind="document" title="Beschluss des Familiengerichts (§ 1666 BGB)" date="2021-11-18"/>
+  <sources id="src.f3.sbgg" kind="document" title="Bescheinigung des Standesamts über die Erklärung nach § 2 SBGG (Kopie)" date="2025-02-15" author="p.kim"/>
+  <sources id="src.f3.kim" kind="selfReport" title="Gespräche mit Kim" date="2022-03-10" author="p.weber"/>
+
+  <!-- ================================================================ Ereignisse -->
+  <statements xsi:type="facts:Event" id="e.geburt.renate" title="Geburt Renate" recordedAt="2021-09-10"><validTime start="1961" precision="year"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/>
+    <participants actor="p.renate"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.geburt.sandra" title="Geburt Sandra" recordedAt="2021-09-10"><validTime start="1985-02-11"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/>
+    <participants actor="p.sandra"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.geburt.thomas" title="Geburt Thomas" recordedAt="2021-09-10"><validTime start="1983" precision="year"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/>
+    <participants actor="p.thomas"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.geburt.kim" title="Geburt" place="../gemeinsam/register.xmi#ort.musterstadt" recordedAt="2021-09-10"><validTime start="2009-05-20"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/>
+    <participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.geburt.alex" title="Geburt Alex" recordedAt="2022-03-10"><validTime start="2009" precision="year"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/>
+    <participants actor="p.alex"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.geburt.noor" title="Geburt Noor" recordedAt="2025-10-02"><validTime start="2008" precision="year"/><type href="../gemeinsam/codelisten.xmi#evt.birth"/>
+    <participants actor="p.noor"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.trennung" title="Trennung der Eltern, Vater zieht weg" recordedAt="2021-09-10"><validTime start="2014-12" precision="month" qualifier="approximate"/><type href="../gemeinsam/codelisten.xmi#evt.separation"/>
+    <participants actor="p.sandra"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants><participants actor="p.thomas"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.abbruch" title="Kein Kontakt mehr zum Vater" recordedAt="2021-09-10"><validTime start="2015" precision="year"/><type href="../gemeinsam/codelisten.xmi#evt.contact.cutoff"/>
+    <participants actor="p.thomas"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants><participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.polizei" title="Polizeieinsatz: Mutter nach Rückfall nicht ansprechbar, Kim allein" recordedAt="2021-09-10" source="src.f3.inobhut"><validTime start="2021-09-09"/><type href="../gemeinsam/codelisten.xmi#evt.police"/>
+    <participants actor="p.sandra"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants><participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.participant"/></participants>
+    <participants actor="../gemeinsam/register.xmi#o.polizei"><role href="../gemeinsam/codelisten.xmi#part.official"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.inobhut" title="Inobhutnahme (§ 42 SGB VIII)" scope="institutional" recordedAt="2021-09-10" source="src.f3.inobhut"><validTime start="2021-09-10"/><type href="../gemeinsam/codelisten.xmi#evt.inobhutnahme"/>
+    <participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.sorge" title="Teilentzug der elterlichen Sorge, Ergänzungspflegschaft" scope="institutional" recordedAt="2021-11-18" source="src.f3.beschluss"><validTime start="2021-11-18"/><type href="../gemeinsam/codelisten.xmi#evt.custody.decision"/>
+    <participants actor="p.sandra"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants><participants actor="../gemeinsam/register.xmi#o.familiengericht"><role href="../gemeinsam/codelisten.xmi#part.official"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.wg.start" title="Einzug in die Wohngruppe Lindenhof" recordedAt="2022-01-15"><validTime start="2022-01-15"/><type href="../gemeinsam/codelisten.xmi#evt.placement.start"/>
+    <participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <!-- D9: knownBy steuert, in welchen Perspektiv-Ansichten das Coming-out sichtbar ist -->
+  <statements xsi:type="facts:Event" id="e.f3.comingout" title="Coming-out in der Wohngruppe" sensitivity="restricted" knownBy="p.kim p.weber p.alex p.brandt p.yilmaz p.renate p.sandra" statedBy="p.kim" recordedAt="2022-03-10" source="src.f3.kim">
+    <validTime start="2022-03" precision="month"/><type href="../gemeinsam/codelisten.xmi#evt.comingout"/>
+    <participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.tod.renate" title="Tod der Großmutter" recordedAt="2023-11-10"><validTime start="2023-11-08"/><type href="../gemeinsam/codelisten.xmi#evt.death"/>
+    <participants actor="p.renate"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <!-- Ein Gesetz ermöglicht ein persönliches Ereignis. Der frühere Name erscheint im Ereignis NICHT (D3). -->
+  <statements xsi:type="facts:Event" id="e.f3.sbgg" title="Erklärung nach SBGG: neuer Vorname und Geschlechtseintrag" sensitivity="restricted" disclosure="sbgg13" recordedAt="2025-02-20" source="src.f3.sbgg">
+    <validTime start="2025-02-15"/><type href="../gemeinsam/codelisten.xmi#evt.transition.legal"/>
+    <participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.declarant"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.vater" title="Erstes Treffen mit dem Vater nach 10 Jahren (auf Kims Wunsch)" recordedAt="2025-06-10"><validTime start="2025-06-07"/><type href="../gemeinsam/codelisten.xmi#evt.contact.repair"/>
+    <participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants><participants actor="p.thomas"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.abschluss" title="Mittlerer Schulabschluss" recordedAt="2026-07-20"><validTime start="2026-07-15"/><type href="../gemeinsam/codelisten.xmi#evt.school.change"/>
+    <participants actor="p.kim"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
+  <statements xsi:type="facts:Event" id="e.f3.volljaehrig" title="18. Geburtstag (Volljährigkeit)" modality="expected" recordedAt="2026-05-20"><validTime start="2027-05-20" anchor="e.geburt.kim" anchorRelation="after" offset="P18Y"/><type href="../gemeinsam/codelisten.xmi#evt.majority"/></statements>
+
+  <statements xsi:type="facts:Influence" id="inf.f3.sbgg" cause="../gemeinsam/register.xmi#ext.sbgg" effect="e.f3.sbgg" direction="protective" recordedAt="2025-02-20" statedBy="p.kim">
+    <effectKind href="../gemeinsam/codelisten.xmi#effect.enables"/><mechanism href="../gemeinsam/codelisten.xmi#mech.legal"/></statements>
+  <statements xsi:type="facts:Influence" id="inf.f3.sucht" cause="a.sandra.sucht" effect="e.f3.inobhut" direction="risk" recordedAt="2021-09-10" source="src.f3.inobhut">
+    <effectKind href="../gemeinsam/codelisten.xmi#effect.triggers"/></statements>
+  <statements xsi:type="facts:Influence" id="inf.f3.trauer" cause="e.tod.renate" effect="a.kim.trauer" direction="risk" recordedAt="2023-12-01" statedBy="p.weber">
+    <effectKind href="../gemeinsam/codelisten.xmi#effect.triggers"/><mechanism href="../gemeinsam/codelisten.xmi#mech.loss"/></statements>
+  <statements xsi:type="facts:Influence" id="inf.f3.lockdown" cause="../gemeinsam/register.xmi#ext.corona.lockdown2" effect="a.sandra.sucht" direction="risk" certainty="hypothesis" recordedAt="2021-09-10" statedBy="p.brandt"
+      note="Rückfall der Mutter im Winter 2020/21 bei Wegfall von Tagesstruktur und Beratung (Hypothese).">
+    <effectKind href="../gemeinsam/codelisten.xmi#effect.worsens"/><mechanism href="../gemeinsam/codelisten.xmi#mech.isolation"/></statements>
+
+  <!-- ================================================================ Identität von Kim (zeitlich, geschützt) -->
+  <!-- Früherer amtlicher Vorname: Offenbarungsverbot § 13 SBGG. Wird in keiner Standardansicht und in keinem Export angezeigt. -->
+  <statements xsi:type="facts:Assertion" id="a.kim.vn.alt" subject="p.kim" value="Katharina" sensitivity="restricted" disclosure="sbgg13" recordedAt="2021-09-10" source="src.f3.inobhut">
+    <validTime start="2009-05-20" end="2025-02-14"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/><contextOfUse href="../gemeinsam/codelisten.xmi#use.official"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.rufname" subject="p.kim" value="Kim" statedBy="p.kim" recordedAt="2022-03-10" source="src.f3.kim">
+    <validTime start="2022-03" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/><contextOfUse href="../gemeinsam/codelisten.xmi#use.usual"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.vn.neu" subject="p.kim" value="Kim" recordedAt="2025-02-20" source="src.f3.sbgg">
+    <validTime start="2025-02-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/><contextOfUse href="../gemeinsam/codelisten.xmi#use.official"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.fn" subject="p.kim" value="Schröder" recordedAt="2021-09-10"><validTime start="2009-05-20" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.zugewiesen" subject="p.kim" sensitivity="specialCategory" disclosure="consentRequired" recordedAt="2021-09-10" source="src.f3.inobhut">
+    <validTime start="2009-05-20" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.sex.assigned"/><valueConcept href="../gemeinsam/codelisten.xmi#assigned.f"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.eintrag.alt" subject="p.kim" sensitivity="restricted" disclosure="sbgg13" recordedAt="2021-09-10" source="src.f3.inobhut">
+    <validTime start="2009-05-20" end="2025-02-14"/><property href="../gemeinsam/codelisten.xmi#prop.sex.legal"/><valueConcept href="../gemeinsam/codelisten.xmi#sexLegal.f"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.eintrag.neu" subject="p.kim" recordedAt="2025-02-20" source="src.f3.sbgg">
+    <validTime start="2025-02-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.sex.legal"/><valueConcept href="../gemeinsam/codelisten.xmi#sexLegal.d"/></statements>
+  <!-- Bei Aufnahme nach Angabe der Mutter erfasst (Perspektive Mutter); danach Selbstauskunft. -->
+  <statements xsi:type="facts:Assertion" id="a.kim.gi.1" subject="p.kim" statedBy="p.sandra" perspective="p.sandra" sensitivity="restricted" recordedAt="2021-09-10" source="src.f3.inobhut">
+    <validTime start="2009-05-20" end="2022-02"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.gi.2" subject="p.kim" statedBy="p.kim" perspective="p.kim" sensitivity="sensitive" knownBy="p.kim p.weber p.alex p.brandt p.yilmaz p.renate p.sandra" recordedAt="2022-03-10" source="src.f3.kim">
+    <validTime start="2022-03" end="2023-08" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.gi.3" subject="p.kim" statedBy="p.kim" perspective="p.kim" recordedAt="2023-09-14" source="src.f3.kim">
+    <validTime start="2023-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.nonbinary"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.pron.1" subject="p.kim" value="er/ihm" statedBy="p.kim" recordedAt="2022-03-10"><validTime start="2022-03" end="2023-08" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.pronouns"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.pron.2" subject="p.kim" value="keine – bitte den Namen Kim verwenden" statedBy="p.kim" recordedAt="2023-09-14"><validTime start="2023-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.pronouns"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.sorge.1" subject="p.kim" recordedAt="2021-09-10" note="Alleinige Sorge der Mutter"><validTime start="2009-05-20" end="2021-11-17"/><property href="../gemeinsam/codelisten.xmi#prop.custody"/><valueConcept href="../gemeinsam/codelisten.xmi#custody.sole"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.sorge.2" subject="p.kim" recordedAt="2021-11-18" source="src.f3.beschluss" note="Aufenthaltsbestimmung, Gesundheits- und Schulangelegenheiten auf Ergänzungspflegerin übertragen (§ 1666 BGB)">
+    <validTime start="2021-11-18" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.custody"/><valueConcept href="../gemeinsam/codelisten.xmi#custody.partial"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.wohnort1" subject="p.kim" valueSubject="../gemeinsam/register.xmi#ort.musterstadt" recordedAt="2021-09-10"><validTime start="2009-05-20" end="2021-09-09"/><property href="../gemeinsam/codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.wohnort2" subject="p.kim" value="Wohngruppe Lindenhof" recordedAt="2022-01-15"><validTime start="2022-01-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.residence"/></statements>
+  <!-- Stärken, Interessen, Gefühle, Belastungen -->
+  <statements xsi:type="facts:Assertion" id="a.kim.st.kreativ" subject="p.kim" value="kreativ (Fotografie, eigene Ausstellung im Jugendzentrum)" statedBy="p.weber" recordedAt="2023-03-09"><validTime start="2022" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.st.engagiert" subject="p.kim" value="setzt sich für andere ein (Sprecher:in im Gruppenrat)" statedBy="p.weber" recordedAt="2024-02-08"><validTime start="2023-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.int.foto" subject="p.kim" value="Fotografie" statedBy="p.kim" recordedAt="2022-03-10"><validTime start="2021" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.interest"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.int.gitarre" subject="p.kim" value="Gitarre" statedBy="p.kim" recordedAt="2024-02-08"><validTime start="2023" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.interest"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.wunsch" subject="p.kim" value="eigene Wohnung nach dem 18. Geburtstag, Ausbildung als Mediengestalter:in" statedBy="p.kim" perspective="p.kim" recordedAt="2025-02-06"><validTime start="2025-02" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.wish"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.beduerfnis" subject="p.kim" value="Anerkennung der eigenen Identität durch die Familie" statedBy="p.kim" recordedAt="2023-09-14"><validTime start="2022-03" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.need"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.belastung" subject="p.kim" value="Diskriminierungserfahrungen in der Schule" statedBy="p.kim" recordedAt="2023-03-09"><validTime start="2022-04" end="2023-12" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.burden"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.risiko" subject="p.kim" value="Suchterkrankung eines Elternteils" derived="true" derivedFrom="a.sandra.sucht" recordedAt="2021-09-10"><validTime start="2016" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.risk.factor"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.schutz1" subject="p.kim" value="verlässliche Bezugsperson in der Wohngruppe" statedBy="p.brandt" recordedAt="2023-02-09"><validTime start="2022-02" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.protective.factor"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.schutz2" subject="p.kim" value="stabiler Freundeskreis" statedBy="p.weber" recordedAt="2024-02-08"><validTime start="2022" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.protective.factor"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.dep" subject="p.kim" value="depressive Episode" sensitivity="specialCategory" recordedAt="2021-12-01"><validTime start="2021-09" end="2022-12" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.health.mental"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.angst" subject="p.kim" value="Angst um die Mutter" recordedAt="2021-09-10"><validTime start="2021-09" end="2022-06" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.fear"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.trauer" subject="p.kim" value="Trauer um die Großmutter" recordedAt="2023-12-01" statedBy="p.weber"><validTime start="2023-11" end="2024-06" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.sadness"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.ruhe" subject="p.kim" value="„Ich bin angekommen.“" statedBy="p.kim" perspective="p.kim" recordedAt="2025-03-11"><validTime start="2025-03" end="2026-07" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.calm"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.freude" subject="p.kim" value="Freude über den Ausbildungsplatz" statedBy="p.kim" perspective="p.kim" recordedAt="2026-08-03"><validTime start="2026-08" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.joy"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.bildung" subject="p.kim" value="Mittlerer Schulabschluss" recordedAt="2026-07-20"><validTime start="2026-07-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.education"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.kim.beruf" subject="p.kim" value="Auszubildende:r Mediengestaltung" recordedAt="2026-08-03"><validTime start="2026-08-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.occupation"/></statements>
+
+  <!-- ================================================================ Weitere Personen -->
+  <statements xsi:type="facts:Assertion" id="a.sandra.vn" subject="p.sandra" value="Sandra" recordedAt="2021-09-10"><validTime start="1985-02-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.sandra.fn" subject="p.sandra" value="Schröder" recordedAt="2021-09-10"><validTime start="1985-02-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.sandra.gi" subject="p.sandra" recordedAt="2021-09-10"><validTime start="1985-02-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.sandra.sucht" subject="p.sandra" value="Alkoholabhängigkeit" sensitivity="specialCategory" recordedAt="2021-09-10" source="src.f3.inobhut"><validTime start="2016" end="2023-12" precision="year"/><property href="../gemeinsam/codelisten.xmi#prop.substance.use"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.sandra.abstinent" subject="p.sandra" value="abstinent seit Januar 2024" sensitivity="specialCategory" statedBy="p.sandra" recordedAt="2024-02-08"><validTime start="2024-01" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.health.status"/><valueConcept href="../gemeinsam/codelisten.xmi#health.remission"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.thomas.vn" subject="p.thomas" value="Thomas" recordedAt="2021-09-10"><validTime start="1983" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.thomas.fn" subject="p.thomas" value="Reuter" recordedAt="2021-09-10"><validTime start="1983" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.thomas.gi" subject="p.thomas" recordedAt="2021-09-10"><validTime start="1983" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.thomas.ort" subject="p.thomas" value="Hamburg" recordedAt="2025-06-10"><validTime start="2015" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.residence"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.renate.vn" subject="p.renate" value="Renate" recordedAt="2021-09-10"><validTime start="1961" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.renate.fn" subject="p.renate" value="Schröder" recordedAt="2021-09-10"><validTime start="1961" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.renate.gi" subject="p.renate" recordedAt="2021-09-10"><validTime start="1961" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yilmaz.n" subject="p.yilmaz" value="Aylin Yılmaz" recordedAt="2021-11-18"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yilmaz.gi" subject="p.yilmaz" recordedAt="2021-11-18"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.weber.n" subject="p.weber" value="Jonas Weber" recordedAt="2022-01-15"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.weber.gi" subject="p.weber" recordedAt="2022-01-15"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.brandt.n" subject="p.brandt" value="Miriam Brandt" recordedAt="2021-09-10"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.brandt.gi" subject="p.brandt" recordedAt="2021-09-10"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.alex.n" subject="p.alex" value="Alex" recordedAt="2022-03-10"><validTime start="2009" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.alex.gi" subject="p.alex" recordedAt="2022-03-10" note="nicht erfragt"><validTime start="2009" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.undisclosed"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.noor.n" subject="p.noor" value="Noor" recordedAt="2025-10-02"><validTime start="2008" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.noor.gi" subject="p.noor" recordedAt="2025-10-02" note="nicht erfragt"><validTime start="2008" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.undisclosed"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.f3.ausbildung.n" subject="o.f3.ausbildung" value="Medienwerkstatt Nord (Ausbildungsbetrieb)" recordedAt="2026-08-03"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+
+  <!-- ================================================================ Beziehungsqualität -->
+  <statements xsi:type="facts:Assertion" id="q.sandra.kim.konflikt" subject="r.sandra.kim" valueNumber="2" recordedAt="2021-09-10"><validTime start="2019" end="2021-09" precision="year"/><property href="../gemeinsam/codelisten.xmi#rq.hostility"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.sandra.kim.fuersorge" subject="r.sandra.kim" valueSubject="p.kim" value="Kim versorgte die Mutter bei Rückfällen" recordedAt="2021-09-10"><validTime start="2019" end="2021-09" precision="year"/><property href="../gemeinsam/codelisten.xmi#rq.caretaking"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.sandra.kim.distanz" subject="r.sandra.kim" recordedAt="2022-02-10"><validTime start="2021-09" end="2023-12" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.distance"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.sandra.kim.nah" subject="r.sandra.kim" valueNumber="1" recordedAt="2024-02-08" note="begleitete Besuche, vorsichtige Annäherung"><validTime start="2024-01" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.closeness"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.thomas.kim.abbruch" subject="r.thomas.kim" recordedAt="2021-09-10"><validTime start="2015" end="2025-06-06" precision="year"/><property href="../gemeinsam/codelisten.xmi#rq.cutoff"/><valueConcept href="../gemeinsam/codelisten.xmi#cutoff.active"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.thomas.kim.repariert" subject="r.thomas.kim" recordedAt="2025-06-10"><validTime start="2025-06-07" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.cutoff"/><valueConcept href="../gemeinsam/codelisten.xmi#cutoff.repaired"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.thomas.kim.nah" subject="r.thomas.kim" valueNumber="1" recordedAt="2025-08-12"><validTime start="2025-06-07" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.closeness"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.sandra.thomas.konflikt" subject="r.sandra.thomas" valueNumber="2" recordedAt="2021-09-10"><validTime start="2013" end="2014-12" precision="year"/><property href="../gemeinsam/codelisten.xmi#rq.hostility"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.sandra.thomas.distanz" subject="r.sandra.thomas" recordedAt="2021-09-10"><validTime start="2015" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.cutoff"/><valueConcept href="../gemeinsam/codelisten.xmi#cutoff.active"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.renate.nah" subject="r.kim.renate" valueNumber="3" recordedAt="2021-09-10"><validTime start="2009-05-20" end="2023-11-08"/><property href="../gemeinsam/codelisten.xmi#rq.closeness"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.renate.halt" subject="r.kim.renate" recordedAt="2021-09-10"><validTime start="2015" end="2023-11-08" precision="year"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.emotional"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.weber.kim.halt" subject="r.weber.kim" recordedAt="2022-03-10"><validTime start="2022-02" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.emotional"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.weber.kim.st" subject="r.weber.kim" valueNumber="3" recordedAt="2023-02-09"><validTime start="2022-06" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yilmaz.kim.halt" subject="r.yilmaz.kim" recordedAt="2022-02-10"><validTime start="2021-11-18" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.informational"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.alex.st" subject="r.kim.alex" valueNumber="3" recordedAt="2022-03-10"><validTime start="2021-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.alex.halt" subject="r.kim.alex" recordedAt="2022-03-10"><validTime start="2021-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.emotional"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.noor.nah" subject="r.kim.noor" valueNumber="2" sensitivity="sensitive" recordedAt="2025-10-02"><validTime start="2025-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.closeness"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.wg.st" subject="r.kim.wg" valueNumber="3" recordedAt="2023-02-09"><validTime start="2022-01-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.schule.stress" subject="r.kim.schule" valueNumber="2" statedBy="p.kim" recordedAt="2023-03-09"><validTime start="2022-04" end="2023-12" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.stress"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.schule.st" subject="r.kim.schule" valueNumber="2" recordedAt="2021-09-10"><validTime start="2019-08-01" end="2026-07-15"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.kim.ausbildung.st" subject="r.kim.ausbildung" valueNumber="2" recordedAt="2026-08-03"><validTime start="2026-08-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.sandra.beratung.halt" subject="r.sandra.beratung" recordedAt="2024-02-08"><validTime start="2023-10" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.emotional"/></statements>
+  <!-- Netzwerkkarte aus Sicht von Kim (2025) -->
+  <statements xsi:type="facts:Assertion" id="nwk.f3.weber" subject="r.weber.kim" valueNumber="1" perspective="p.kim" statedBy="p.kim" recordedAt="2025-03-11"><validTime start="2025-03-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <statements xsi:type="facts:Assertion" id="nwk.f3.alex" subject="r.kim.alex" valueNumber="1" perspective="p.kim" statedBy="p.kim" recordedAt="2025-03-11"><validTime start="2025-03-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <statements xsi:type="facts:Assertion" id="nwk.f3.sandra" subject="r.sandra.kim" valueNumber="2" perspective="p.kim" statedBy="p.kim" recordedAt="2025-03-11"><validTime start="2025-03-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <statements xsi:type="facts:Assertion" id="nwk.f3.yilmaz" subject="r.yilmaz.kim" valueNumber="3" perspective="p.kim" statedBy="p.kim" recordedAt="2025-03-11"><validTime start="2025-03-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <statements xsi:type="facts:Assertion" id="nwk.f3.brandt" subject="r.brandt.kim" valueNumber="3" perspective="p.kim" statedBy="p.kim" recordedAt="2025-03-11"><validTime start="2025-03-11" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <statements xsi:type="facts:Assertion" id="nwk.f3.schule" subject="r.kim.schule" valueNumber="2" perspective="p.kim" statedBy="p.kim" recordedAt="2025-03-11"><validTime start="2025-03-11" end="2026-07-15"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <statements xsi:type="facts:Assertion" id="nwk.f3.thomas" subject="r.thomas.kim" valueNumber="3" perspective="p.kim" statedBy="p.kim" recordedAt="2025-08-12"><validTime start="2025-08-12" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <statements xsi:type="facts:Assertion" id="nwk.f3.noor" subject="r.kim.noor" valueNumber="1" perspective="p.kim" statedBy="p.kim" sensitivity="sensitive" recordedAt="2025-10-02"><validTime start="2025-10-02" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.importance"/></statements>
+  <!-- Kontaktdaten (fiktiv: Domains *.example, Vorwahl 000 – nicht erreichbar); zeitlich gültig wie alle Angaben -->
+  <statements xsi:type="facts:Assertion" id="a.yilmaz.mail" subject="p.yilmaz" value="yilmaz@betreuungsverein.example" recordedAt="2021-09-20"><validTime start="2021-09-20" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.yilmaz.tel" subject="p.yilmaz" value="+49 000 8642 1" recordedAt="2021-09-20"><validTime start="2021-09-20" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.weber.mail" subject="p.weber" value="j.weber@wohngruppe-lindenhof.example" recordedAt="2021-09-15"><validTime start="2021-09-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.weber.tel" subject="p.weber" value="+49 000 7777 12" recordedAt="2021-09-15"><validTime start="2021-09-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.weber.mobil" subject="p.weber" value="+49 000 1555 0712" recordedAt="2021-09-15"><validTime start="2021-09-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.mobile"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.weber.erreichbar" subject="p.weber" value="Dienstplan: Mo–Mi Spätdienst" recordedAt="2021-09-15"><validTime start="2021-09-15" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.availability"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.brandt.mail" subject="p.brandt" value="m.brandt@jugendamt-musterstadt.example" recordedAt="2021-09-10"><validTime start="2021-09-10" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.brandt.tel" subject="p.brandt" value="+49 000 4711-245" recordedAt="2021-09-10"><validTime start="2021-09-10" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.sandra.mobil" subject="p.sandra" value="+49 000 1555 0303" recordedAt="2021-09-10" sensitivity="sensitive"><validTime start="2021-09-10" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.mobile"/></statements>
+
+  <!-- ================================================================ Bewertungen (v1 bis 2024, v2 ab 2025) -->
+  <assessments id="rs.f3.1" instrument="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v1" subject="p.kim" rater="p.kim" recordedBy="p.weber" recordedAt="2022-03-10"><validTime start="2022-03-10"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb1.wohnen" value="5"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.familie" value="2"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.schule" value="4"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.gesundheit" value="4"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb1.gefuehle" value="3"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.freunde" value="6"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.sicherheit" value="6"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.selbst" value="4"/></assessments>
+  <assessments id="rs.f3.2" instrument="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v1" subject="p.kim" rater="p.kim" recordedBy="p.weber" recordedAt="2023-03-09"><validTime start="2023-03-09"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb1.wohnen" value="7"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.familie" value="3"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.schule" value="4"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.gesundheit" value="6"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb1.gefuehle" value="5"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.freunde" value="7"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.sicherheit" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.selbst" value="5"/></assessments>
+  <assessments id="rs.f3.3" instrument="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v1" subject="p.kim" rater="p.kim" recordedBy="p.weber" recordedAt="2024-03-12"><validTime start="2024-03-12"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb1.wohnen" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.familie" value="3"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.schule" value="6"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.gesundheit" value="7"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb1.gefuehle" value="4" comment="Trauer um die Großmutter"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.freunde" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.sicherheit" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb1.selbst" value="6"/></assessments>
+  <assessments id="rs.f3.4" instrument="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v2" subject="p.kim" rater="p.kim" recordedBy="p.weber" recordedAt="2025-03-11"><validTime start="2025-03-11"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.wohnen" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.familie" value="4"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.schule" value="7"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.gesundheit" value="8"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.gefuehle" value="7"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.freunde" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.sicherheit" value="9"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.selbst" value="7"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.digital" value="7"/></assessments>
+  <assessments id="rs.f3.5" instrument="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v2" subject="p.kim" rater="p.kim" recordedBy="p.weber" recordedAt="2026-03-10"><validTime start="2026-03-10"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.wohnen" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.familie" value="6"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.schule" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.gesundheit" value="8"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.gefuehle" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.freunde" value="8"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.sicherheit" value="9"/><ratings dimension="../gemeinsam/instrumente.xmi#lb2.selbst" value="8"/>
+    <ratings dimension="../gemeinsam/instrumente.xmi#lb2.digital" value="8"/></assessments>
+
+  <!-- ================================================================ Ziele, Maßnahmen, Pläne -->
+  <goals id="goal.f3.leit" title="Kim lebt sicher und wird selbstständig" subject="p.kim" recordedAt="2022-02-10">
+    <validTime start="2022-02-10" endState="ongoing"/><level href="../gemeinsam/codelisten.xmi#goalLevel.leit"/>
+    <statusHistory><validTime start="2022-02-10" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory></goals>
+  <goals id="goal.f3.schule" title="Kim schafft den Mittleren Schulabschluss" subject="p.kim" parent="goal.f3.leit" recordedAt="2022-02-10">
+    <validTime start="2022-02-10" end="2026-07-15"/><level href="../gemeinsam/codelisten.xmi#goalLevel.rahmen"/><due start="2026-07-31"/>
+    <statusHistory><validTime start="2022-02-10" end="2026-07-14"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory>
+    <statusHistory><validTime start="2026-07-15" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.achieved"/></statusHistory></goals>
+  <goals id="goal.f3.mutter" title="Kim und die Mutter finden einen Kontakt, der beiden guttut" subject="r.sandra.kim" parent="goal.f3.leit" recordedAt="2023-02-09">
+    <validTime start="2023-02-09" endState="ongoing"/><level href="../gemeinsam/codelisten.xmi#goalLevel.rahmen"/>
+    <statusHistory><validTime start="2023-02-09" end="2025-02-05"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory>
+    <statusHistory note="monatliche Treffen, Mutter nutzt den Namen Kim"><validTime start="2025-02-06" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.partly"/></statusHistory></goals>
+  <goals id="goal.f3.wohnen" title="Kim bezieht nach dem 18. Geburtstag eine eigene Wohnung mit ambulanter Begleitung" subject="p.kim" parent="goal.f3.leit" measuredBy="../gemeinsam/instrumente.xmi#lb2.selbst" targetValue="8" recordedAt="2026-11-10">
+    <validTime start="2026-11-10" endState="ongoing"/><level href="../gemeinsam/codelisten.xmi#goalLevel.rahmen"/><due start="2027-08-31"/>
+    <statusHistory><validTime start="2026-11-10" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory></goals>
+  <actions id="act.f3.wg" title="Heimerziehung in der Wohngruppe Lindenhof (§ 34)" performer="../gemeinsam/register.xmi#o.wohngruppe" goals="goal.f3.leit goal.f3.schule" recordedAt="2022-01-15">
+    <validTime start="2022-01-15" end="2027-05-19"/><kind href="../gemeinsam/codelisten.xmi#action.groupHome"/></actions>
+  <actions id="act.f3.verselbst" title="Verselbstständigung: Trainingswohnung, dann eigene Wohnung mit ambulanter Begleitung (§ 41)" modality="planned" performer="../gemeinsam/register.xmi#o.traeger" goals="goal.f3.wohnen" recordedAt="2026-11-10">
+    <validTime start="2027-05-20" endState="ongoing"/><kind href="../gemeinsam/codelisten.xmi#action.groupHome"/></actions>
+  <plans id="plan.f3.hp" title="Hilfeplan (Fortschreibung August 2026)" goals="goal.f3.leit goal.f3.mutter" actions="act.f3.wg" recordedAt="2026-08-06">
+    <validTime start="2026-08-06" endState="ongoing"/><kind href="../gemeinsam/codelisten.xmi#plan.hilfeplan"/></plans>
+  <plans id="plan.f3.uebergang" title="Übergangsplan (§§ 36b, 41 SGB VIII)" goals="goal.f3.wohnen" actions="act.f3.verselbst" recordedAt="2026-11-10">
+    <validTime start="2026-11-10" endState="ongoing"/><kind href="../gemeinsam/codelisten.xmi#plan.transition"/></plans>
+
+  <!-- ================================================================ Ansichten -->
+  <views id="v.f3.geno" title="Genogramm" type="genogram" focus="p.kim" notationProfile="../../symbole/katalog.xmi#P-CORE" profileVersion="0.1" layout="generations" radius="3" nameDisplay="current">
+    <filter includeExternalEvents="false">
+      <relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.parent"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.partner"/>
+      <relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.sibling"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.kin"/>
+    </filter></views>
+  <views id="v.f3.oeko" title="Ökogramm" type="ecomap" focus="p.kim" notationProfile="../../symbole/katalog.xmi#P-CORE" profileVersion="0.1" layout="radial" radius="1"/>
+  <views id="v.f3.nwk" title="Netzwerkkarte (Sicht Kim)" type="networkMap" focus="p.kim" perspective="p.kim" notationProfile="../../symbole/katalog.xmi#P-CORE" profileVersion="0.1" layout="sectors" radius="1">
+    <sectors id="sec.f3.familie" label="Familie"><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.parent"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.sibling"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.kin"/></sectors>
+    <sectors id="sec.f3.freunde" label="Freund:innen/Partnerschaft"><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.friend"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.partner"/><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.peer"/></sectors>
+    <sectors id="sec.f3.schule" label="Schule/Ausbildung"><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.institutional"/></sectors>
+    <sectors id="sec.f3.profi" label="Professionelle Helfer:innen"><relationshipFamilies href="../gemeinsam/codelisten.xmi#relf.professional"/></sectors>
+  </views>
+  <views id="v.f3.zeit" title="Lebenslinie und Fallverlauf" type="lifeLine" focus="p.kim" timeMode="history" layout="lanes"><interval start="2005" end="2027-12" precision="year"/></views>
+  <views id="v.f3.radar" title="Lebensbereiche im Vergleich" type="profileRadar" focus="p.kim" timeMode="compare"><compareAt>2022-03-10</compareAt><compareAt>2026-03-10</compareAt></views>
+
+  <!-- ================================================================ Fälligkeiten und Ergebnisse (Auswahl) -->
+  <scheduled id="sa.f3.oeko1" item="../gemeinsam/vorgaben.xmi#qh2.oekogramm" protocolVersion="2" status="completed" owner="p.brandt" triggeredBy="e.f3.inobhut" result="ai.f3.oeko1">
+    <due start="2021-09-10" end="2021-10-22"/><statusHistory status="planned" at="2021-09-10"/><statusHistory status="completed" at="2021-10-20" by="p.brandt"/></scheduled>
+  <scheduled id="sa.f3.geno1" item="../gemeinsam/vorgaben.xmi#qh2.genogramm" protocolVersion="2" status="completed" owner="p.brandt" triggeredBy="e.f3.inobhut" result="ai.f3.geno1">
+    <due start="2021-09-10" end="2021-10-22"/><statusHistory status="planned" at="2021-09-10"/><statusHistory status="completed" at="2021-10-14" by="p.brandt"/></scheduled>
+  <scheduled id="sa.f3.hp22" item="../gemeinsam/vorgaben.xmi#qh2.hilfeplan" protocolVersion="2" status="completed" owner="p.brandt" result="ai.f3.hp22">
+    <due start="2022-01-15" end="2022-03-12"/><statusHistory status="planned" at="2022-01-15"/><statusHistory status="completed" at="2022-02-10" by="p.brandt"/></scheduled>
+  <scheduled id="sa.f3.lb22" item="../gemeinsam/vorgaben.xmi#qh2.lebensbereiche" protocolVersion="2" status="completed" owner="p.weber" result="ai.f3.lb22">
+    <due start="2022-02-10" end="2022-03-10"/><statusHistory status="planned" at="2022-02-10"/><statusHistory status="completed" at="2022-03-10" by="p.weber"/></scheduled>
+  <scheduled id="sa.f3.lb23" item="../gemeinsam/vorgaben.xmi#qh2.lebensbereiche" protocolVersion="2" status="completed" owner="p.weber" result="ai.f3.lb23">
+    <due start="2023-02-10" end="2023-03-10"/><statusHistory status="planned" at="2022-03-10"/><statusHistory status="completed" at="2023-03-09" by="p.weber"/></scheduled>
+  <scheduled id="sa.f3.lb24" item="../gemeinsam/vorgaben.xmi#qh2.lebensbereiche" protocolVersion="2" status="completed" owner="p.weber" result="ai.f3.lb24">
+    <due start="2024-02-10" end="2024-03-10"/><statusHistory status="planned" at="2023-03-09"/><statusHistory status="completed" at="2024-03-12" by="p.weber"/></scheduled>
+  <scheduled id="sa.f3.lb25" item="../gemeinsam/vorgaben.xmi#qh3.lebensbereiche" protocolVersion="3" status="completed" owner="p.weber" result="ai.f3.lb25">
+    <due start="2025-02-10" end="2025-03-10"/><statusHistory status="planned" at="2025-01-01"/><statusHistory status="completed" at="2025-03-11" by="p.weber"/></scheduled>
+  <scheduled id="sa.f3.nwk" item="../gemeinsam/vorgaben.xmi#qh3.netzwerkkarte" protocolVersion="3" status="completed" owner="p.weber" result="ai.f3.nwk">
+    <due start="2025-02-10" end="2025-03-14"/><statusHistory status="planned" at="2025-01-01"/><statusHistory status="completed" at="2025-03-11" by="p.weber"/></scheduled>
+  <scheduled id="sa.f3.lb26" item="../gemeinsam/vorgaben.xmi#qh3.lebensbereiche" protocolVersion="3" status="completed" owner="p.weber" result="ai.f3.lb26">
+    <due start="2025-08-10" end="2025-09-10"/><statusHistory status="planned" at="2025-03-11"/><statusHistory status="overdue" at="2025-09-11"/><statusHistory status="completed" at="2026-03-10" by="p.weber" reason="Erhebung im Herbst 2025 versäumt, im März 2026 nachgeholt"/></scheduled>
+  <scheduled id="sa.f3.oeko26" item="../gemeinsam/vorgaben.xmi#qh3.oekogramm" protocolVersion="3" status="completed" owner="p.brandt" result="ai.f3.oeko26">
+    <due start="2026-07-01" end="2026-08-31"/><statusHistory status="planned" at="2026-02-01"/><statusHistory status="completed" at="2026-08-06" by="p.brandt"/></scheduled>
+  <scheduled id="sa.f3.hp26" item="../gemeinsam/vorgaben.xmi#qh3.hilfeplan" protocolVersion="3" status="completed" owner="p.brandt" result="ai.f3.hp26">
+    <due start="2026-07-15" end="2026-09-09"/><statusHistory status="planned" at="2026-02-05"/><statusHistory status="completed" at="2026-08-06" by="p.brandt"/></scheduled>
+  <!-- Aus der Vorgabe: 17. Geburtstag (2026-05-20) + Frist 6 Monate -->
+  <scheduled id="sa.f3.uebergang" item="../gemeinsam/vorgaben.xmi#qh3.uebergang" protocolVersion="3" status="completed" owner="p.brandt" triggeredBy="e.geburt.kim" result="ai.f3.uebergang">
+    <due start="2026-05-20" end="2026-11-20"/><statusHistory status="planned" at="2025-01-01"/><statusHistory status="due" at="2026-05-20"/><statusHistory status="completed" at="2026-11-10" by="p.brandt"/></scheduled>
+  <scheduled id="sa.f3.hp27" item="../gemeinsam/vorgaben.xmi#qh3.hilfeplan" protocolVersion="3" status="planned" owner="p.brandt">
+    <due start="2027-01-15" end="2027-03-12"/><statusHistory status="planned" at="2026-08-06"/></scheduled>
+
+  <instances id="ai.f3.oeko1" kind="diagram" title="Ökogramm nach Inobhutnahme" scheduled="sa.f3.oeko1" view="v.f3.oeko" asOf="2021-10-20" knownAsOf="2021-10-20" createdAt="2021-10-20" createdBy="p.brandt" status="final" profileRef="P-CORE@0.1"/>
+  <instances id="ai.f3.geno1" kind="diagram" title="Genogramm nach Inobhutnahme" scheduled="sa.f3.geno1" view="v.f3.geno" asOf="2021-10-14" knownAsOf="2021-10-14" createdAt="2021-10-14" createdBy="p.brandt" status="final" profileRef="P-CORE@0.1"
+      note="Rekonstruiert mit heutigen Darstellungsregeln: Name und Identität folgen D1/D4, auch für den Stand 2021."/>
+  <instances id="ai.f3.hp22" kind="plan" title="Hilfeplan (Aufstellung)" scheduled="sa.f3.hp22" asOf="2022-02-10" knownAsOf="2022-02-10" createdAt="2022-02-11" createdBy="p.brandt" status="signed">
+    <attestations party="p.kim" mode="personal" at="2022-02-10"/><attestations party="p.yilmaz" mode="legal" at="2022-02-10"/><attestations party="p.brandt" mode="professional" at="2022-02-11"/></instances>
+  <instances id="ai.f3.lb22" kind="rating" title="Lebensbereiche 2022" scheduled="sa.f3.lb22" assessment="rs.f3.1" view="v.f3.radar" asOf="2022-03-10" knownAsOf="2022-03-10" createdAt="2022-03-10" createdBy="p.weber" status="final"/>
+  <instances id="ai.f3.lb23" kind="rating" title="Lebensbereiche 2023" scheduled="sa.f3.lb23" assessment="rs.f3.2" view="v.f3.radar" asOf="2023-03-09" knownAsOf="2023-03-09" createdAt="2023-03-09" createdBy="p.weber" status="final" previous="ai.f3.lb22"/>
+  <instances id="ai.f3.lb24" kind="rating" title="Lebensbereiche 2024" scheduled="sa.f3.lb24" assessment="rs.f3.3" view="v.f3.radar" asOf="2024-03-12" knownAsOf="2024-03-12" createdAt="2024-03-12" createdBy="p.weber" status="final" previous="ai.f3.lb23"/>
+  <instances id="ai.f3.lb25" kind="rating" title="Lebensbereiche 2025 (Instrument v2)" scheduled="sa.f3.lb25" assessment="rs.f3.4" view="v.f3.radar" asOf="2025-03-11" knownAsOf="2025-03-11" createdAt="2025-03-11" createdBy="p.weber" status="final" previous="ai.f3.lb24"/>
+  <instances id="ai.f3.nwk" kind="diagram" title="Netzwerkkarte mit Kim" scheduled="sa.f3.nwk" view="v.f3.nwk" asOf="2025-03-11" knownAsOf="2025-03-11" createdAt="2025-03-11" createdBy="p.weber" status="final" profileRef="P-CORE@0.1"/>
+  <instances id="ai.f3.lb26" kind="rating" title="Lebensbereiche 2026" scheduled="sa.f3.lb26" assessment="rs.f3.5" view="v.f3.radar" asOf="2026-03-10" knownAsOf="2026-03-10" createdAt="2026-03-10" createdBy="p.weber" status="final" previous="ai.f3.lb25"/>
+  <instances id="ai.f3.oeko26" kind="diagram" title="Ökogramm 2026" scheduled="sa.f3.oeko26" view="v.f3.oeko" asOf="2026-08-06" knownAsOf="2026-08-06" createdAt="2026-08-06" createdBy="p.brandt" status="final" previous="ai.f3.oeko1" profileRef="P-CORE@0.1"/>
+  <instances id="ai.f3.hp26" kind="plan" title="Hilfeplan (Fortschreibung August 2026)" scheduled="sa.f3.hp26" plan="plan.f3.hp" asOf="2026-08-06" knownAsOf="2026-08-06" createdAt="2026-08-07" createdBy="p.brandt" status="signed" previous="ai.f3.hp22">
+    <attestations party="p.kim" mode="personal" at="2026-08-06"/><attestations party="p.yilmaz" mode="legal" at="2026-08-06"/><attestations party="p.brandt" mode="professional" at="2026-08-07"/></instances>
+  <instances id="ai.f3.uebergang" kind="plan" title="Übergangsplan (§§ 36b, 41)" scheduled="sa.f3.uebergang" plan="plan.f3.uebergang" asOf="2026-11-10" knownAsOf="2026-11-10" createdAt="2026-11-10" createdBy="p.brandt" status="signed">
+    <attestations party="p.kim" mode="personal" at="2026-11-10"/><attestations party="p.brandt" mode="professional" at="2026-11-10"/></instances>
+</casefile:Case>

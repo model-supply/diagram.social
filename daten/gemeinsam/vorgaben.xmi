@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Vorgaben (Qualitätshandbuch eines FIKTIVEN Jugendamts): welche Diagramme, Bewertungen, Checklisten,
+  Risikoeinschätzungen und Pläne wann verlangt werden (Vorgabe → Fälligkeit → Ergebnis).
+
+  Wichtig (Recherche E, Kap. 5 und F, Abschnitt 4.6): Das SGB VIII nennt fast keine festen Fristen.
+  Fristen sind deshalb versionierte LOKALE Vorgaben. Jede Vorgabe trägt einen Beleg (evidence);
+  Fristen ohne Beleg sind mit placeholder="true" markiert.
+
+  Versionierung: qh.hze.v2 (bis 2024) → qh.hze.v3 (ab 2025). v3 verkürzt die Hilfeplanfortschreibung von
+  12 auf 6 Monate, ergänzt Netzwerkkarte und Übergangsplanung (§ 36b, seit KJSG). Fälligkeiten in den Fällen
+  binden die Version, unter der sie entstanden sind.
+-->
+<casefile:ProtocolLibrary xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:casefile="http://diagram.social/model/casefile/0.1"
+    id="vorgaben" title="Qualitätshandbuch Jugendamt Musterstadt (fiktiv)">
+
+  <!-- ================================================================ HzE v2 (abgelöst) -->
+  <definitions id="qh.hze.v2" title="QH Hilfen zur Erziehung" version="2" status="retired" issuer="Jugendamt Musterstadt (fiktiv)">
+    <effectivePeriod start="2019-01-01" end="2024-12-31"/>
+    <legalBasis href="codelisten.xmi#law.sgb8.36"/>
+    <caseKinds href="codelisten.xmi#case.kind.hze"/>
+    <caseKinds href="codelisten.xmi#case.kind.spfh"/>
+    <caseKinds href="codelisten.xmi#case.kind.residential"/>
+    <caseKinds href="codelisten.xmi#case.kind.integration"/>
+
+    <items id="qh2.genogramm" title="Genogramm" artefactKind="diagram" viewType="genogram" deadline="P6W" obligation="mandatory"
+        placeholder="true" evidence="Erstellung bei Aufnahme ist in der Literatur belegt (Recherche A); die Frist von 6 Wochen ist eine lokale Annahme.">
+      <triggers kind="caseOpened"/>
+      <requiredRoles href="codelisten.xmi#role.caseManager"/>
+    </items>
+    <items id="qh2.oekogramm" title="Ökogramm" artefactKind="diagram" viewType="ecomap" deadline="P6W" obligation="mandatory"
+        evidence="Löcherbach (Case Management): Ökogramm zu Beginn und zum Ende (Recherche B).">
+      <triggers kind="caseOpened"/>
+      <triggers kind="caseClosing"/>
+    </items>
+    <items id="qh2.lebensbereiche" title="Lebensbereiche-Skala" artefactKind="rating" instrument="instrumente.xmi#inst.lebensbereiche.v1"
+        deadline="P4W" obligation="mandatory" placeholder="true" evidence="Rhythmus laut Instrumentenbeschreibung; Frist lokal.">
+      <triggers kind="caseOpened"/>
+      <triggers kind="interval" recurrence="R/P12M"/>
+    </items>
+    <items id="qh2.hilfeplan" title="Hilfeplan (§ 36 SGB VIII) – Aufstellung und Fortschreibung" artefactKind="plan" deadline="P8W"
+        obligation="mandatory" approvalRequired="true" placeholder="true"
+        evidence="§ 36 Abs. 2 SGB VIII: regelmäßige Prüfung; keine gesetzliche Frist. v2: jährlich (lokal).">
+      <triggers kind="phaseEntered"><phase href="codelisten.xmi#phase.planning"/></triggers>
+      <triggers kind="interval" recurrence="R/P12M"/>
+      <requiredRoles href="codelisten.xmi#role.main"/>
+      <requiredRoles href="codelisten.xmi#role.custodian"/>
+      <requiredRoles href="codelisten.xmi#role.provider"/>
+    </items>
+  </definitions>
+
+  <!-- ================================================================ HzE v3 (gültig) -->
+  <definitions id="qh.hze.v3" title="QH Hilfen zur Erziehung" version="3" status="active" issuer="Jugendamt Musterstadt (fiktiv)"
+      previousVersion="qh.hze.v2">
+    <effectivePeriod start="2025-01-01" endState="ongoing"/>
+    <legalBasis href="codelisten.xmi#law.sgb8.36"/>
+    <legalBasis href="codelisten.xmi#law.sgb8.36b"/>
+    <caseKinds href="codelisten.xmi#case.kind.hze"/>
+    <caseKinds href="codelisten.xmi#case.kind.spfh"/>
+    <caseKinds href="codelisten.xmi#case.kind.residential"/>
+    <caseKinds href="codelisten.xmi#case.kind.integration"/>
+    <caseKinds href="codelisten.xmi#case.kind.careleaver"/>
+    <caseKinds href="codelisten.xmi#case.kind.foster"/>
+
+    <items id="qh3.genogramm" title="Genogramm" artefactKind="diagram" viewType="genogram" deadline="P6W" obligation="mandatory"
+        placeholder="true" evidence="Erstellung bei Aufnahme belegt (Recherche A, FAM-01); Frist lokal.">
+      <triggers kind="caseOpened"/>
+      <requiredRoles href="codelisten.xmi#role.caseManager"/>
+    </items>
+    <items id="qh3.oekogramm" title="Ökogramm" artefactKind="diagram" viewType="ecomap" deadline="P6W" obligation="mandatory"
+        placeholder="true" evidence="Löcherbach: Beginn und Ende; Re-Assessment nach 2, dann alle 3 Monate (Recherche B). Hier lokal: halbjährlich mit der Hilfeplanfortschreibung.">
+      <triggers kind="caseOpened"/>
+      <triggers kind="interval" recurrence="R/P6M"/>
+      <triggers kind="caseClosing"/>
+    </items>
+    <items id="qh3.netzwerkkarte" title="Netzwerkkarte aus Sicht der Hauptperson" artefactKind="diagram" viewType="networkMap"
+        instrument="instrumente.xmi#inst.netzwerkkarte" deadline="P4W" obligation="mandatoryUnlessDocumented"
+        evidence="Netzwerkkarte zu Beginn und zum Vergleich am Ende (Pantuček, Recherche B); Beteiligung § 8 SGB VIII.">
+      <triggers kind="phaseEntered"><phase href="codelisten.xmi#phase.planning"/></triggers>
+      <triggers kind="caseClosing"/>
+      <requiredRoles href="codelisten.xmi#role.main"/>
+    </items>
+    <items id="qh3.lebensbereiche" title="Lebensbereiche-Skala" artefactKind="rating" instrument="instrumente.xmi#inst.lebensbereiche.v2"
+        deadline="P4W" obligation="mandatory" placeholder="true"
+        evidence="Wiederholungsmessung wie bei CANS (Aufnahme, Intervall, Abschluss; Recherche C); Intervall lokal 6 Monate.">
+      <triggers kind="caseOpened"/>
+      <triggers kind="interval" recurrence="R/P6M"/>
+      <triggers kind="caseClosing"/>
+    </items>
+    <items id="qh3.hpg.checkliste" title="Checkliste Vorbereitung Hilfeplangespräch" artefactKind="checklist"
+        instrument="instrumente.xmi#inst.hpg.checkliste" deadline="P0D" obligation="mandatory"
+        evidence="Lokale Vorgabe: spätestens eine Woche vor jedem Hilfeplangespräch.">
+      <triggers kind="beforeEvent" offset="-P7D"><eventType href="codelisten.xmi#evt.hpg"/></triggers>
+    </items>
+    <items id="qh3.hilfeplan" title="Hilfeplan (§ 36 SGB VIII) – Aufstellung und Fortschreibung" artefactKind="plan" deadline="P8W"
+        obligation="mandatory" approvalRequired="true" placeholder="true" escalateAfter="P14D"
+        evidence="§ 36 Abs. 2 SGB VIII: regelmäßige Prüfung; keine gesetzliche Frist. v3: halbjährlich (lokal).">
+      <triggers kind="phaseEntered"><phase href="codelisten.xmi#phase.planning"/></triggers>
+      <triggers kind="interval" recurrence="R/P6M"/>
+      <requiredRoles href="codelisten.xmi#role.main"/>
+      <requiredRoles href="codelisten.xmi#role.custodian"/>
+      <requiredRoles href="codelisten.xmi#role.provider"/>
+      <escalateTo href="codelisten.xmi#role.teamLead"/>
+    </items>
+    <items id="qh3.uebergang" title="Übergangsplanung vor Volljährigkeit (§§ 36b, 41 SGB VIII)" artefactKind="plan" deadline="P6M"
+        obligation="mandatory" placeholder="true"
+        evidence="§ 36b SGB VIII (seit KJSG 2021): Zuständigkeitsübergang rechtzeitig planen. Zeitpunkt „mit 17“ ist lokal.">
+      <triggers kind="afterEvent" offset="P17Y"><eventType href="codelisten.xmi#evt.birth"/></triggers>
+      <requiredRoles href="codelisten.xmi#role.main"/>
+      <requiredRoles href="codelisten.xmi#role.caseManager"/>
+    </items>
+    <items id="qh3.perspektive" title="Perspektivklärung (§ 37c SGB VIII)" artefactKind="record" deadline="P3M" obligation="mandatory"
+        placeholder="true" evidence="§ 37c: Perspektivklärung bei Unterbringung außerhalb der Familie (seit KJSG 2021). Frist lokal.">
+      <triggers kind="event"><eventType href="codelisten.xmi#evt.placement.start"/></triggers>
+    </items>
+    <items id="qh3.fragebogen" title="Kinderfragebogen vor dem Hilfeplangespräch" artefactKind="rating" instrument="instrumente.xmi#inst.fragebogen.kind"
+        deadline="P14D" obligation="optional" evidence="Beteiligung nach § 8 Abs. 1 und § 36 Abs. 1 SGB VIII; Form lokal (Ergänzung v0.2).">
+      <triggers kind="beforeEvent" offset="P14D"><eventType href="codelisten.xmi#evt.hpg"/></triggers>
+      <requiredRoles href="codelisten.xmi#role.main"/>
+    </items>
+    <items id="qh3.familienbrett" title="Familienbrett/Systembrett mit dem Kind" artefactKind="diagram" viewType="familyBoard"
+        deadline="P4W" obligation="optional" evidence="Methode nach Ludewig; Anlass fachlich (Ergänzung v0.2).">
+      <triggers kind="manual"/>
+      <requiredRoles href="codelisten.xmi#role.main"/>
+    </items>
+    <items id="qh3.stellungnahme35a" title="Stellungnahme nach § 35a Abs. 1a" artefactKind="record" deadline="P8W" obligation="mandatory"
+        placeholder="true" evidence="§ 35a Abs. 1a SGB VIII: Stellungnahme einer Fachärztin/eines Facharztes bzw. Psychotherapeut:in.">
+      <triggers kind="caseOpened"/>
+      <requiredRoles href="codelisten.xmi#role.expert35a"/>
+    </items>
+  </definitions>
+
+  <!-- ================================================================ Kinderschutz § 8a v3 -->
+  <definitions id="qh.8a.v3" title="QH Schutzauftrag § 8a SGB VIII" version="3" status="active" issuer="Jugendamt Musterstadt (fiktiv)">
+    <effectivePeriod start="2023-01-01" endState="ongoing"/>
+    <legalBasis href="codelisten.xmi#law.sgb8.8a"/>
+    <caseKinds href="codelisten.xmi#case.kind.protection"/>
+
+    <items id="k3.ersteinschaetzung" title="Ersteinschätzung und Dringlichkeit" artefactKind="record" deadline="P1D" obligation="mandatory"
+        placeholder="true" evidence="Lokale Standards variieren (Recherche E, Kap. 5); das SGB VIII nennt keine Frist.">
+      <triggers kind="event"><eventType href="codelisten.xmi#evt.report8a"/></triggers>
+      <requiredRoles href="codelisten.xmi#role.caseManager"/>
+    </items>
+    <items id="k3.gefaehrdung" title="Gefährdungseinschätzung im Zusammenwirken mehrerer Fachkräfte" artefactKind="riskAssessment"
+        instrument="instrumente.xmi#inst.gefaehrdung.v3" deadline="P3D" obligation="mandatory" approvalRequired="true" placeholder="true"
+        evidence="§ 8a Abs. 1 SGB VIII: Zusammenwirken mehrerer Fachkräfte. Neu bei gewichtigen neuen Informationen (manuell), sonst alle 3 Monate bis Abschluss; Fristen lokal.">
+      <triggers kind="event"><eventType href="codelisten.xmi#evt.report8a"/></triggers>
+      <triggers kind="manual"/>
+      <triggers kind="interval" recurrence="R/P3M"><untilPhase href="codelisten.xmi#phase.closing"/></triggers>
+      <requiredRoles href="codelisten.xmi#role.caseManager"/>
+      <requiredRoles href="codelisten.xmi#role.teamLead"/>
+    </items>
+    <items id="k3.mapping" title="Signs-of-Safety-Mapping (Gefahren, Sorgen, was gut läuft)" artefactKind="diagram" viewType="signsOfSafety"
+        deadline="P7D" obligation="mandatory" placeholder="true" evidence="Lokale Vorgabe; Methode nach Turnell/Edwards (Recherche E, JUH-27).">
+      <triggers kind="phaseEntered"><phase href="codelisten.xmi#phase.riskAssessment"/></triggers>
+      <requiredRoles href="codelisten.xmi#role.custodian"/>
+    </items>
+    <items id="k3.sicherheitsskala" title="Sicherheitsskala 0–10" artefactKind="rating" instrument="instrumente.xmi#inst.sicherheitsskala"
+        deadline="P7D" obligation="mandatory" evidence="Bei jedem Netzwerktreffen; lokal alle 2 Monate (Instrumentenbeschreibung: mindestens monatlich im akuten Schutzprozess).">
+      <triggers kind="phaseEntered"><phase href="codelisten.xmi#phase.safetyPlanning"/></triggers>
+      <triggers kind="interval" recurrence="R/P2M"><untilPhase href="codelisten.xmi#phase.closing"/></triggers>
+    </items>
+    <items id="k3.schutzplan" title="Schutz- bzw. Sicherheitsplan" artefactKind="plan" deadline="P14D" obligation="mandatory"
+        approvalRequired="true" placeholder="true" evidence="Lokale Vorgabe.">
+      <triggers kind="phaseEntered"><phase href="codelisten.xmi#phase.safetyPlanning"/></triggers>
+      <requiredRoles href="codelisten.xmi#role.custodian"/>
+      <requiredRoles href="codelisten.xmi#role.caseManager"/>
+    </items>
+    <items id="k3.chronologie" title="Fallchronologie aktualisieren" artefactKind="diagram" viewType="caseTimeline" deadline="P0D"
+        obligation="mandatory" evidence="Chronologien im Kinderschutz (Recherche E, JUH-25/42); Lehre aus Fallanalysen.">
+      <triggers kind="interval" recurrence="R/P1M"/>
+    </items>
+    <items id="k3.genogramm" title="Genogramm (Familiensystem)" artefactKind="diagram" viewType="genogram" deadline="P14D"
+        obligation="optional" evidence="Empfehlung in Kinderschutzbögen (Recherche E, JUH-15/17: combined_with Genogramm).">
+      <triggers kind="phaseEntered"><phase href="codelisten.xmi#phase.riskAssessment"/></triggers>
+    </items>
+  </definitions>
+</casefile:ProtocolLibrary>
