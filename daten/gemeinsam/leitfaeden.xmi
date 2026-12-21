@@ -10,13 +10,13 @@
   <guides id="lf.hpg.v1" title="Mein Hilfeplangespräch – Das bin ich" canonicalId="lf.hpg" version="1" license="Beispiel des Projekts"
       origin="Vorbild: „Mein Hilfeplangespräch – Das bin ich“ (Prototyp Jugendhilfe): Ablauf, Gliederung und Texte; um alle Diagramme ergänzt">
     <validTime start="2026-01-01" endState="ongoing"/>
-    <variants id="lf.hpg.v1.self" variant="self" title="Das bin ich" onlySharedTopics="true">
+    <variants id="lf.hpg.v1.self" variant="self" title="Das bin ich" onlySharedTopics="false">
       <audiences>family</audiences><audiences>internal</audiences>
       <ratingSymbols>😟</ratingSymbols><ratingSymbols>🙁</ratingSymbols><ratingSymbols>😐</ratingSymbols><ratingSymbols>🙂</ratingSymbols><ratingSymbols>😄</ratingSymbols>
       <questionInstrument href="instrumente.xmi#inst.hpg.dasbinich.v1"/>
       <ratingInstrument href="instrumente.xmi#inst.lebensbereiche.jugend.v1"/>
     </variants>
-    <variants id="lf.hpg.v1.caregiver" variant="caregiver" title="So sehe ich {name}" onlySharedTopics="true">
+    <variants id="lf.hpg.v1.caregiver" variant="caregiver" title="So sehe ich {name}" onlySharedTopics="false">
       <audiences>family</audiences><audiences>internal</audiences>
       <ratingSymbols>😟</ratingSymbols><ratingSymbols>🙁</ratingSymbols><ratingSymbols>😐</ratingSymbols><ratingSymbols>🙂</ratingSymbols><ratingSymbols>😄</ratingSymbols>
       <questionInstrument href="instrumente.xmi#inst.hpg.soseheich.v1"/>
@@ -96,15 +96,15 @@
     <texts key="summary.title" variant="self" text="Das ist mir wichtig."/>
     <texts key="summary.title" variant="caregiver" text="Das ist mir wichtig."/>
     <texts key="summary.title" variant="professional" text="Zusammenfassung"/>
-    <texts key="summary.lead" variant="self" text="Überprüfe, welche Themen du mitnehmen möchtest. Nur ausgewählte Inhalte gehen an {empfaenger}."/>
-    <texts key="summary.lead" variant="caregiver" text="Überprüfen Sie, welche Themen Sie mitgeben möchten. Nur ausgewählte Inhalte gehen an {empfaenger}."/>
-    <texts key="summary.lead" variant="professional" text="Alle Angaben werden Teil der Akte. Ausgewählte Themen erscheinen in der Gesprächsvorlage."/>
-    <texts key="summary.leadInternal" variant="self" text="Überprüfe, welche Themen du mitnehmen möchtest. Nur ausgewählte Inhalte kommen in die Akte."/>
-    <texts key="summary.leadInternal" variant="caregiver" text="Überprüfen Sie, welche Themen Sie mitgeben möchten. Nur ausgewählte Inhalte kommen in die Akte."/>
-    <texts key="summary.leadInternal" variant="professional" text="Alle Angaben werden Teil der Akte. Ausgewählte Themen erscheinen in der Gesprächsvorlage."/>
-    <texts key="summary.selectTopics" variant="self" text="Meine Themen auswählen"/>
-    <texts key="summary.selectTopics" variant="caregiver" text="Themen auswählen"/>
-    <texts key="summary.selectTopics" variant="professional" text="Themen für die Gesprächsvorlage"/>
+    <texts key="summary.lead" variant="self" text="Überprüfe, was du eingetragen hast. Alles, was du eingetragen hast, geht an {empfaenger}."/>
+    <texts key="summary.lead" variant="caregiver" text="Überprüfen Sie Ihre Eingaben. Alles, was Sie eingetragen haben, geht an {empfaenger}."/>
+    <texts key="summary.lead" variant="professional" text="Alle Angaben gehen an {empfaenger} und erscheinen in der Gesprächsvorlage."/>
+    <texts key="summary.leadInternal" variant="self" text="Überprüfe, was du eingetragen hast. Alles, was du eingetragen hast, kommt in die Akte."/>
+    <texts key="summary.leadInternal" variant="caregiver" text="Überprüfen Sie Ihre Eingaben. Alles, was Sie eingetragen haben, kommt in die Akte."/>
+    <texts key="summary.leadInternal" variant="professional" text="Alle Angaben werden Teil der Akte und erscheinen in der Gesprächsvorlage."/>
+    <texts key="summary.selectTopics" variant="self" text="Meine Themen"/>
+    <texts key="summary.selectTopics" variant="caregiver" text="Themen"/>
+    <texts key="summary.selectTopics" variant="professional" text="Themen der Gesprächsvorlage"/>
     <texts key="summary.hasAnswers" text="· Antworten vorhanden"/>
     <texts key="summary.myRating" variant="self" text="Meine Einschätzung:"/>
     <texts key="summary.myRating" variant="caregiver" text="Meine Einschätzung:"/>
@@ -112,9 +112,9 @@
     <texts key="summary.noText" variant="self" text="Darüber möchte ich sprechen."/>
     <texts key="summary.noText" variant="caregiver" text="Darüber möchte ich sprechen."/>
     <texts key="summary.noText" variant="professional" text="Im Gespräch zu besprechen."/>
-    <texts key="summary.none" variant="self" text="Du hast noch keine Themen ausgewählt."/>
-    <texts key="summary.none" variant="caregiver" text="Sie haben noch keine Themen ausgewählt."/>
-    <texts key="summary.none" variant="professional" text="Noch keine Themen ausgewählt."/>
+    <texts key="summary.none" variant="self" text="Du hast noch nichts eingetragen."/>
+    <texts key="summary.none" variant="caregiver" text="Sie haben noch nichts eingetragen."/>
+    <texts key="summary.none" variant="professional" text="Noch nichts eingetragen."/>
     <texts key="summary.resultTitle" variant="self" text="Mein Hilfeplangespräch – Das bin ich"/>
     <texts key="summary.resultTitle" variant="caregiver" text="Hilfeplangespräch – So sehe ich {name}"/>
     <texts key="summary.resultTitle" variant="professional" text="Hilfeplangespräch – Fachliche Sicht"/>

@@ -803,7 +803,7 @@
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" eType="#//CaptureStatus" defaultValueLiteral="open"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="shared" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
-        <details key="documentation" value="Das Häkchen: Thema geht in Akte bzw. Antwort (Fassungen self/caregiver)."/>
+        <details key="documentation" value="Früheres Häkchen „in die Zusammenfassung aufnehmen“. Seit 22.12.2026 ohne Wirkung: jedes Thema geht in Akte bzw. Antwort (gilt als true)."/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="doneAt" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
@@ -977,9 +977,9 @@
         <details key="documentation" value="Symbole der Einschätzungsstufen (z. B. Smileys), in Stufenreihenfolge."/>
       </eAnnotations>
     </eStructuralFeatures>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="onlySharedTopics" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="onlySharedTopics" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
-        <details key="documentation" value="Nur Themen mit Häkchen gehen in Akte bzw. Antwort."/>
+        <details key="documentation" value="Veraltet (seit 22.12.2026 immer false): in allen Fassungen geht alles Eingetragene in Akte bzw. Antwort."/>
       </eAnnotations>
     </eStructuralFeatures>
   </eClassifiers>
