@@ -137,7 +137,7 @@
   <statements xsi:type="facts:Assertion" id="a.wagner.gi" subject="p.wagner" recordedAt="2025-11-03"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
 
   <!-- Beziehungsqualität -->
-  <statements xsi:type="facts:Assertion" id="q.yusuf.schule.stress1" subject="r.yusuf.gesamtschule" valueNumber="3" statedBy="fall-01-lena.xmi#p.yusuf" recordedAt="2025-11-12"><validTime start="2024-09" end="2026-03" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.stress"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.yusuf.schule.stress1" subject="r.yusuf.gesamtschule" valueNumber="2" statedBy="fall-01-lena.xmi#p.yusuf" recordedAt="2025-11-12"><validTime start="2024-09" end="2026-03" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.stress"/></statements>
   <statements xsi:type="facts:Assertion" id="q.yusuf.schule.stress2" subject="r.yusuf.gesamtschule" valueNumber="1" statedBy="fall-01-lena.xmi#p.yusuf" recordedAt="2026-08-03"><validTime start="2026-04" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.stress"/></statements>
   <statements xsi:type="facts:Assertion" id="q.yusuf.schule.st" subject="r.yusuf.gesamtschule" valueNumber="1" recordedAt="2025-11-03"><validTime start="2023-08-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
   <statements xsi:type="facts:Assertion" id="q.yusuf.tsv.st" subject="r.yusuf.tsv" valueNumber="3" recordedAt="2025-11-12"><validTime start="2020-09" end="2025-06" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>

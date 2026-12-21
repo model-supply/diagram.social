@@ -60,10 +60,10 @@
     <concepts id="prop.bodily" notation="bodily" prefLabel="Körperreaktion (SORKC: R physiologisch)" prefLabelEn="Bodily reaction"/>
     <concepts id="prop.behaviour" notation="behaviour" prefLabel="Verhalten (SORKC: R motorisch)" prefLabelEn="Behaviour"/>
     <concepts id="prop.consequence" notation="consequence" prefLabel="Konsequenz (SORKC: C)" prefLabelEn="Consequence"/>
-    <concepts id="prop.hierarchy" notation="hierarchy" prefLabel="Position in der Familienhierarchie (1 = oben)" prefLabelEn="Hierarchy level" valueKind="number" definition="Strukturkarte nach Minuchin; bei Parentifizierung steht ein Kind über einem Elternteil."/>
+    <concepts id="prop.hierarchy" notation="hierarchy" prefLabel="Position in der Familienhierarchie (1 Kindposition – 3 trägt Verantwortung, oben)" prefLabelEn="Hierarchy level (1 child position – 3 top)" valueKind="number" definition="Strukturkarte nach Minuchin, Skala 1–3: höhere Zahl = weiter oben (3 trägt Verantwortung/Entscheidungen, 2 Mitte, 1 Kindposition); bei Parentifizierung steht ein Kind über einem Elternteil."/>
     <concepts id="prop.boundary" notation="boundary" prefLabel="Grenze eines Subsystems (Minuchin)" prefLabelEn="Subsystem boundary" valueKind="concept" valueSystem="cs.val.boundary"/>
-    <concepts id="prop.priority.importance" notation="priority.importance" prefLabel="Wichtigkeit (1 gering – 3 hoch)" prefLabelEn="Importance" valueKind="number" definition="Meist über ein Ziel oder eine Maßnahme (subject = Goal/Action), aus Sicht einer Person (perspective)."/>
-    <concepts id="prop.priority.urgency" notation="priority.urgency" prefLabel="Dringlichkeit (1 gering – 3 hoch)" prefLabelEn="Urgency" valueKind="number"/>
+    <concepts id="prop.priority.importance" notation="priority.importance" prefLabel="Wichtigkeit (1 kaum – 5 sehr wichtig)" prefLabelEn="Importance (1 low – 5 high)" valueKind="number" definition="Skala 1–5. Meist über ein Ziel oder eine Maßnahme (subject = Goal/Action), aus Sicht einer Person (perspective)."/>
+    <concepts id="prop.priority.urgency" notation="priority.urgency" prefLabel="Dringlichkeit (1 hat Zeit – 5 sofort)" prefLabelEn="Urgency (1 low – 5 high)" valueKind="number" definition="Skala 1–5, wie Wichtigkeit je Ziel und Sicht."/>
   </codeSystems>
   <codeSystems id="cs.relquality" title="Beziehungsqualitäten (subject = Beziehung)" version="0.1" uri="http://diagram.social/codes/cs.relquality">
     <concepts id="rq.closeness" notation="closeness" prefLabel="Nähe (1 verbunden, 2 nah, 3 verschmolzen)" prefLabelEn="Closeness" valueKind="number"/>
@@ -74,7 +74,7 @@
     <concepts id="rq.caretaking" notation="caretaking" prefLabel="Fürsorge/Versorgung" prefLabelEn="Caretaking" valueKind="boolean"/>
     <concepts id="rq.focus" notation="focus" prefLabel="Fokussierung" prefLabelEn="Focused on" valueKind="boolean"/>
     <concepts id="rq.strength" notation="strength" prefLabel="Stärke der Verbindung (Ökogramm 1–3)" prefLabelEn="Tie strength" valueKind="number"/>
-    <concepts id="rq.stress" notation="stress" prefLabel="Belastende Verbindung" prefLabelEn="Stressful tie" valueKind="boolean"/>
+    <concepts id="rq.stress" notation="stress" prefLabel="Belastung der Verbindung (0 nicht belastend, 1 etwas, 2 sehr)" prefLabelEn="Stress of the tie (0 none – 2 high)" valueKind="number" definition="Ökogramm, Skala 0–2: 0 = nicht belastend (ausdrücklich verneint), 1 = etwas belastend, 2 = sehr belastend. Jeder Wert über 0 zeichnet die Verbindung als belastend."/>
     <concepts id="rq.flow" notation="flow" prefLabel="Ressourcenfluss (Richtung)" prefLabelEn="Resource flow"/>
     <concepts id="rq.support" notation="support" prefLabel="Unterstützungsart" prefLabelEn="Support type" valueKind="concept" valueSystem="cs.val.support"/>
     <concepts id="rq.activity" notation="activity" prefLabel="Kontaktzustand" prefLabelEn="Activity state" valueKind="concept" valueSystem="cs.val.activity"/>
@@ -152,9 +152,9 @@
     <concepts id="evt.school.start" notation="school.start" prefLabel="Einschulung/Schulbeginn" prefLabelEn="School start"/>
     <concepts id="evt.school.change" notation="school.change" prefLabel="Schulwechsel" prefLabelEn="School change"/>
     <concepts id="evt.school.absence" notation="school.absence" prefLabel="Schulabsentismus" prefLabelEn="School absence"/>
-    <concepts id="evt.illness.onset" notation="illness.onset" prefLabel="Erkrankungsbeginn" prefLabelEn="Illness onset"/>
-    <concepts id="evt.diagnosis" notation="diagnosis" prefLabel="Diagnose" prefLabelEn="Diagnosis"/>
-    <concepts id="evt.hospital" notation="hospital" prefLabel="Klinikaufenthalt" prefLabelEn="Hospital stay"/>
+    <concepts id="evt.illness.onset" notation="illness.onset" prefLabel="Erkrankungsbeginn" prefLabelEn="Illness onset" sensitive="true"/>
+    <concepts id="evt.diagnosis" notation="diagnosis" prefLabel="Diagnose" prefLabelEn="Diagnosis" sensitive="true"/>
+    <concepts id="evt.hospital" notation="hospital" prefLabel="Klinikaufenthalt" prefLabelEn="Hospital stay" sensitive="true"/>
     <concepts id="evt.name.change" notation="name.change" prefLabel="Namensänderung" prefLabelEn="Name change"/>
     <concepts id="evt.transition.social" notation="transition.social" prefLabel="Soziale Transition" prefLabelEn="Social transition" sensitive="true"/>
     <concepts id="evt.transition.legal" notation="transition.legal" prefLabel="Änderung Geschlechtseintrag/Vornamen (SBGG)" prefLabelEn="Legal gender recognition" sensitive="true"/>
@@ -183,8 +183,9 @@
     <concepts id="evt.codelist.change" notation="codelist.change" prefLabel="Änderung einer Codeliste/Kategorie" prefLabelEn="Code list change"/>
     <concepts id="evt.contact.visit" notation="contact.visit" prefLabel="Umgangskontakt" prefLabelEn="Contact visit"/>
     <concepts id="evt.school.measure" notation="school.measure" prefLabel="Schulische Ordnungsmaßnahme/Klassenkonferenz" prefLabelEn="School disciplinary measure"/>
-    <concepts id="evt.disclosure" notation="disclosure" prefLabel="Mitteilung eines früheren Erlebnisses" prefLabelEn="Disclosure"/>
-    <concepts id="evt.therapy.start" notation="therapy.start" prefLabel="Therapiebeginn" prefLabelEn="Start of therapy"/>
+    <concepts id="evt.disclosure" notation="disclosure" prefLabel="Mitteilung eines früheren Erlebnisses" prefLabelEn="Disclosure" sensitive="true"/>
+    <concepts id="evt.therapy.start" notation="therapy.start" prefLabel="Therapiebeginn" prefLabelEn="Start of therapy" sensitive="true"/>
+    <concepts id="evt.other" notation="other" prefLabel="Sonstiges Ereignis" prefLabelEn="Other event" definition="Ereignis ohne passende Art; der Titel sagt, was war."/>
   </codeSystems>
   <codeSystems id="cs.caseKind" title="Fallarten" version="0.1" uri="http://diagram.social/codes/cs.caseKind" jurisdiction="DE">
     <concepts id="case.kind.hze" notation="kind.hze" prefLabel="Hilfe zur Erziehung (§§ 27 ff. SGB VIII)" prefLabelEn="Child and youth welfare support"/>
@@ -437,6 +438,10 @@
     <concepts id="part.reporter" notation="reporter" prefLabel="meldend" prefLabelEn="reporter"/>
     <concepts id="part.declarant" notation="declarant" prefLabel="erklärend" prefLabelEn="declarant"/>
     <concepts id="part.official" notation="official" prefLabel="amtlich" prefLabelEn="official"/>
+    <concepts id="part.affected" notation="affected" prefLabel="betroffen" prefLabelEn="affected"/>
+    <concepts id="part.witness" notation="witness" prefLabel="dabei gewesen (Zeug:in)" prefLabelEn="witness"/>
+    <concepts id="part.supporter" notation="supporter" prefLabel="hat geholfen/begleitet" prefLabelEn="supporter"/>
+    <concepts id="part.initiator" notation="initiator" prefLabel="hat veranlasst" prefLabelEn="initiator"/>
   </codeSystems>
   <codeSystems id="cs.val.effect" title="Wirkungsarten (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.effect">
     <concepts id="effect.triggers" notation="triggers" prefLabel="löst aus" prefLabelEn="triggers"/>

@@ -35,7 +35,7 @@
   <participants id="cp.f4.mia" actor="p.mia" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.main"/></participants>
   <participants id="cp.f4.jana" actor="p.jana" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.custodian"/></participants>
   <participants id="cp.f4.marco" actor="p.marco" recordedAt="2026-03-05" note="Aufenthalt unbekannt, nicht erreichbar"><validTime start="2026-03-05" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.parentNoCustody"/></participants>
-  <participants id="cp.f4.lange" actor="p.lange" onBehalfOf="../gemeinsam/register.xmi#o.kita" recordedAt="2026-03-04"><validTime start="2026-03-04" end="2026-03-12"/><role href="../gemeinsam/codelisten.xmi#role.reporter"/></participants>
+  <participants id="cp.f4.schmidt" actor="p.schmidt" onBehalfOf="../gemeinsam/register.xmi#o.kita" recordedAt="2026-03-04"><validTime start="2026-03-04" end="2026-03-12"/><role href="../gemeinsam/codelisten.xmi#role.reporter"/></participants>
   <participants id="cp.f4.okafor" actor="p.okafor" onBehalfOf="../gemeinsam/register.xmi#o.jugendamt" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.caseManager"/></participants>
   <participants id="cp.f4.hoffmann" actor="fall-01-lena.xmi#p.hoffmann" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><role href="../gemeinsam/codelisten.xmi#role.teamLead"/></participants>
 
@@ -44,7 +44,7 @@
   <subjects xsi:type="facts:Person" id="p.kevin" pseudonym="Partner der Mutter"/>
   <subjects xsi:type="facts:Person" id="p.marco" pseudonym="Vater D (vermutet)"/>
   <subjects xsi:type="facts:Person" id="p.birgit" pseudonym="Großmutter D"/>
-  <subjects xsi:type="facts:Person" id="p.lange" pseudonym="Kita-Fachkraft"/>
+  <subjects xsi:type="facts:Person" id="p.schmidt" pseudonym="Kita-Fachkraft"/>
   <subjects xsi:type="facts:Person" id="p.okafor" pseudonym="ASD-Fachkraft D"/>
   <subjects xsi:type="facts:Person" id="p.oeztuerk" pseudonym="Nachbarin D"/>
   <subjects xsi:type="facts:Group" id="g.f4.haushalt" note="Haushalt Jana K."><kind href="../gemeinsam/codelisten.xmi#group.household"/></subjects>
@@ -75,9 +75,9 @@
   <subjects xsi:type="facts:Relationship" id="r.mia.kita" source="p.mia" target="../gemeinsam/register.xmi#o.kita">
     <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
     <episodes id="ep.mia.kita" recordedAt="2026-03-04"><validTime start="2025-09-01" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.attends"/></episodes></subjects>
-  <subjects xsi:type="facts:Relationship" id="r.lange.mia" source="p.lange" target="p.mia" directed="true">
+  <subjects xsi:type="facts:Relationship" id="r.schmidt.mia" source="p.schmidt" target="p.mia" directed="true">
     <family href="../gemeinsam/codelisten.xmi#relf.professional"/>
-    <episodes id="ep.lange.mia" recordedAt="2026-03-04"><validTime start="2025-09-01" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.carer"/></episodes></subjects>
+    <episodes id="ep.schmidt.mia" recordedAt="2026-03-04"><validTime start="2025-09-01" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.professional.carer"/></episodes></subjects>
   <subjects xsi:type="facts:Relationship" id="r.mia.kinderarzt" source="p.mia" target="../gemeinsam/register.xmi#o.kinderarzt">
     <family href="../gemeinsam/codelisten.xmi#relf.institutional"/>
     <episodes id="ep.mia.kinderarzt" recordedAt="2026-03-05"><validTime start="2024-08" precision="month" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.institutional.client"/></episodes></subjects>
@@ -91,7 +91,7 @@
     <family href="../gemeinsam/codelisten.xmi#relf.neighbour"/>
     <episodes id="ep.jana.oeztuerk" recordedAt="2026-04-20"><validTime start="2025-01" precision="month" endState="ongoing"/><type href="../gemeinsam/codelisten.xmi#rel.neighbour"/></episodes></subjects>
 
-  <sources id="src.f4.meldung" kind="thirdPartyReport" title="Meldung der Kita nach § 8a Abs. 4 SGB VIII" date="2026-03-04" author="p.lange"/>
+  <sources id="src.f4.meldung" kind="thirdPartyReport" title="Meldung der Kita nach § 8a Abs. 4 SGB VIII" date="2026-03-04" author="p.schmidt"/>
   <sources id="src.f4.arzt" kind="document" title="Kinderärztliche Stellungnahme" date="2026-03-05" author="../gemeinsam/register.xmi#o.kinderarzt"/>
   <sources id="src.f4.polizei" kind="document" title="Mitteilung der Polizei über Einsatz wegen häuslicher Gewalt" date="2026-03-20" author="../gemeinsam/register.xmi#o.polizei"/>
   <sources id="src.f4.hausbesuch" kind="observation" title="Hausbesuch" date="2026-03-05" author="p.okafor"/>
@@ -123,7 +123,7 @@
     <participants actor="../gemeinsam/register.xmi#o.polizei"><role href="../gemeinsam/codelisten.xmi#part.official"/></participants></statements>
   <statements xsi:type="facts:Event" id="e.f4.meldung" title="Meldung der Kita (§ 8a Abs. 4)" scope="institutional" recordedAt="2026-03-04" source="src.f4.meldung">
     <validTime start="2026-03-04"/><type href="../gemeinsam/codelisten.xmi#evt.report8a"/>
-    <participants actor="p.lange"><role href="../gemeinsam/codelisten.xmi#part.reporter"/></participants>
+    <participants actor="p.schmidt"><role href="../gemeinsam/codelisten.xmi#part.reporter"/></participants>
     <participants actor="p.mia"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
   <statements xsi:type="facts:Event" id="e.f4.auszug" title="Kevin zieht aus (Schutzvereinbarung)" recordedAt="2026-03-23"><validTime start="2026-03-23"/><type href="../gemeinsam/codelisten.xmi#evt.move"/>
     <participants actor="p.kevin"><role href="../gemeinsam/codelisten.xmi#part.principal"/></participants></statements>
@@ -133,10 +133,10 @@
   <statements xsi:type="facts:Assertion" id="a.mia.fn" subject="p.mia" value="Kowalski" recordedAt="2026-03-04"><validTime start="2024-08-03" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
   <statements xsi:type="facts:Assertion" id="a.mia.gi" subject="p.mia" recordedAt="2026-03-04"><validTime start="2024-08-03" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
   <statements xsi:type="facts:Assertion" id="a.mia.sorge" subject="p.mia" recordedAt="2026-03-04" note="Alleinige Sorge der Mutter (nicht verheiratet, keine Sorgeerklärung)"><validTime start="2024-08-03" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.custody"/><valueConcept href="../gemeinsam/codelisten.xmi#custody.sole"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.mia.haematom" subject="p.mia" value="griffförmige Hämatome am linken Oberarm" statedBy="p.lange" perspective="p.lange" sensitivity="specialCategory" recordedAt="2026-03-04" source="src.f4.meldung">
+  <statements xsi:type="facts:Assertion" id="a.mia.haematom" subject="p.mia" value="griffförmige Hämatome am linken Oberarm" statedBy="p.schmidt" perspective="p.schmidt" sensitivity="specialCategory" recordedAt="2026-03-04" source="src.f4.meldung">
     <validTime start="2026-03-03"/><property href="../gemeinsam/codelisten.xmi#prop.health.condition"/></statements>
   <statements xsi:type="facts:Assertion" id="a.mia.erkl.kita" subject="p.mia" value="Verdacht: Verletzung durch festes Zupacken eines Erwachsenen" certainty="hypothesis" status="disputed"
-      statedBy="p.lange" perspective="p.lange" recordedAt="2026-03-04" source="src.f4.meldung">
+      statedBy="p.schmidt" perspective="p.schmidt" recordedAt="2026-03-04" source="src.f4.meldung">
     <validTime start="2026-03-03"/><property href="../gemeinsam/codelisten.xmi#prop.cp.danger"/></statements>
   <statements xsi:type="facts:Assertion" id="a.mia.erkl.mutter" subject="p.mia" value="„Sie ist vom Klettergerüst gefallen, ich habe sie am Arm aufgefangen.“" negated="true"
       statedBy="p.jana" perspective="p.jana" recordedAt="2026-03-05" source="src.f4.hausbesuch">
@@ -146,8 +146,8 @@
     <validTime start="2026-03-03"/><property href="../gemeinsam/codelisten.xmi#prop.cp.danger"/></statements>
   <statements xsi:type="facts:Assertion" id="a.mia.entwicklung" subject="p.mia" value="altersgerecht entwickelt, Vorsorge U7 wahrgenommen" statedBy="../gemeinsam/register.xmi#o.kinderarzt" recordedAt="2026-03-05" source="src.f4.arzt">
     <validTime start="2026-03-05"/><property href="../gemeinsam/codelisten.xmi#prop.protective.factor"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.mia.emo.angst" subject="p.mia" value="schreckhaft bei lauten Stimmen, klammert beim Abholen" statedBy="p.lange" recordedAt="2026-03-04"><validTime start="2026-01" end="2026-05" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.fear"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.mia.emo.freude" subject="p.mia" value="spielt fröhlich, sucht Kontakt" statedBy="p.lange" recordedAt="2026-07-15"><validTime start="2026-06" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.joy"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.mia.emo.angst" subject="p.mia" value="schreckhaft bei lauten Stimmen, klammert beim Abholen" statedBy="p.schmidt" recordedAt="2026-03-04"><validTime start="2026-01" end="2026-05" precision="month"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.fear"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.mia.emo.freude" subject="p.mia" value="spielt fröhlich, sucht Kontakt" statedBy="p.schmidt" recordedAt="2026-07-15"><validTime start="2026-06" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.emotion"/><valueConcept href="../gemeinsam/codelisten.xmi#emo.joy"/></statements>
 
   <!-- Signs of Safety: Gefahren (danger), Sorgen (worry), was gut läuft (working) – mit Perspektive und Wissensstand -->
   <statements xsi:type="facts:Assertion" id="sos.d2" subject="p.mia" value="Am 01.03.2026 hat Kevin Jana in Mias Beisein gestoßen und geschlagen; die Polizei wurde gerufen." perspective="p.okafor" statedBy="p.okafor" recordedAt="2026-03-20" source="src.f4.polizei">
@@ -181,7 +181,7 @@
     <validTime start="2026-03-25" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.residence"/></statements>
   <statements xsi:type="facts:Assertion" id="a.jana.beruf" subject="p.jana" value="Elternzeit, vorher Verkäuferin" recordedAt="2026-03-05"><validTime start="2024-08" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.occupation"/></statements>
   <statements xsi:type="facts:Assertion" id="a.jana.belastung" subject="p.jana" value="Überforderung als junge alleinerziehende Mutter, Schulden" statedBy="p.jana" recordedAt="2026-03-05" source="src.f4.hausbesuch"><validTime start="2025" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.burden"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.jana.staerke" subject="p.jana" value="liebevoll und zugewandt im Umgang mit Mia" statedBy="p.lange" recordedAt="2026-03-04"><validTime start="2025-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.strength"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.jana.staerke" subject="p.jana" value="liebevoll und zugewandt im Umgang mit Mia" statedBy="p.schmidt" recordedAt="2026-03-04"><validTime start="2025-09" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.strength"/></statements>
   <statements xsi:type="facts:Assertion" id="a.kevin.vn" subject="p.kevin" value="Kevin" recordedAt="2026-03-05"><validTime start="2001" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
   <statements xsi:type="facts:Assertion" id="a.kevin.fn" subject="p.kevin" value="Lorenz" recordedAt="2026-03-05"><validTime start="2001" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
   <statements xsi:type="facts:Assertion" id="a.kevin.gi" subject="p.kevin" recordedAt="2026-03-05"><validTime start="2001" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
@@ -191,15 +191,15 @@
   <statements xsi:type="facts:Assertion" id="a.birgit.vn" subject="p.birgit" value="Birgit" recordedAt="2026-03-05"><validTime start="1980" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.given"/></statements>
   <statements xsi:type="facts:Assertion" id="a.birgit.fn" subject="p.birgit" value="Kowalski" recordedAt="2026-03-05"><validTime start="1980" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.family"/></statements>
   <statements xsi:type="facts:Assertion" id="a.birgit.gi" subject="p.birgit" recordedAt="2026-03-05"><validTime start="1980" precision="year" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.lange.n" subject="p.lange" value="Frau Lange (Bezugserzieherin)" recordedAt="2026-03-04"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.lange.gi" subject="p.lange" recordedAt="2026-03-04"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.schmidt.n" subject="p.schmidt" value="Frau Schmidt (Bezugserzieherin)" recordedAt="2026-03-04"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.schmidt.gi" subject="p.schmidt" recordedAt="2026-03-04"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
   <statements xsi:type="facts:Assertion" id="a.okafor.n" subject="p.okafor" value="Daniel Okafor" recordedAt="2026-03-04"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
   <statements xsi:type="facts:Assertion" id="a.okafor.gi" subject="p.okafor" recordedAt="2026-03-04"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.male"/></statements>
   <statements xsi:type="facts:Assertion" id="a.oeztuerk.n" subject="p.oeztuerk" value="Frau Öztürk" recordedAt="2026-04-20"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.name.used"/></statements>
   <statements xsi:type="facts:Assertion" id="a.oeztuerk.gi" subject="p.oeztuerk" recordedAt="2026-04-20"><validTime startState="unknown" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.gender.identity"/><valueConcept href="../gemeinsam/codelisten.xmi#gender.female"/></statements>
 
   <!-- ================================================================ Beziehungsqualität -->
-  <statements xsi:type="facts:Assertion" id="q.jana.mia.nah" subject="r.jana.mia" valueNumber="2" statedBy="p.lange" recordedAt="2026-03-04"><validTime start="2024-08-03" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.closeness"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.jana.mia.nah" subject="r.jana.mia" valueNumber="2" statedBy="p.schmidt" recordedAt="2026-03-04"><validTime start="2024-08-03" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.closeness"/></statements>
   <statements xsi:type="facts:Assertion" id="q.jana.kevin.konflikt" subject="r.jana.kevin" valueNumber="3" recordedAt="2026-03-20" source="src.f4.polizei"><validTime start="2026-01" end="2026-03-23" precision="month"/><property href="../gemeinsam/codelisten.xmi#rq.hostility"/></statements>
   <statements xsi:type="facts:Assertion" id="q.jana.kevin.gewalt" subject="r.jana.kevin" valueSubject="p.kevin" recordedAt="2026-03-20" source="src.f4.polizei"><validTime start="2026-03-01"/><property href="../gemeinsam/codelisten.xmi#rq.abuse"/><valueConcept href="../gemeinsam/codelisten.xmi#abuse.physical"/></statements>
   <statements xsi:type="facts:Assertion" id="q.kevin.mia.miterlebt" subject="r.kevin.mia" valueSubject="p.kevin" recordedAt="2026-03-20" source="src.f4.polizei"><validTime start="2026-03-01"/><property href="../gemeinsam/codelisten.xmi#rq.abuse"/><valueConcept href="../gemeinsam/codelisten.xmi#abuse.domestic"/></statements>
@@ -209,7 +209,7 @@
   <statements xsi:type="facts:Assertion" id="q.mia.birgit.nah" subject="r.mia.birgit" valueNumber="2" recordedAt="2026-03-21"><validTime start="2024-08-03" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.closeness"/></statements>
   <statements xsi:type="facts:Assertion" id="q.mia.birgit.halt" subject="r.mia.birgit" recordedAt="2026-03-21"><validTime start="2026-03-21" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.practical"/></statements>
   <statements xsi:type="facts:Assertion" id="q.mia.kita.st" subject="r.mia.kita" valueNumber="3" recordedAt="2026-03-04"><validTime start="2025-09-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
-  <statements xsi:type="facts:Assertion" id="q.lange.mia.halt" subject="r.lange.mia" recordedAt="2026-03-04"><validTime start="2025-09-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.emotional"/></statements>
+  <statements xsi:type="facts:Assertion" id="q.schmidt.mia.halt" subject="r.schmidt.mia" recordedAt="2026-03-04"><validTime start="2025-09-01" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.emotional"/></statements>
   <statements xsi:type="facts:Assertion" id="q.mia.arzt.st" subject="r.mia.kinderarzt" valueNumber="2" recordedAt="2026-03-05"><validTime start="2024-08" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.strength"/></statements>
   <statements xsi:type="facts:Assertion" id="q.okafor.jana.stress" subject="r.okafor.jana" valueNumber="2" statedBy="p.jana" perspective="p.jana" recordedAt="2026-03-21"><validTime start="2026-03-04" end="2026-04-30"/><property href="../gemeinsam/codelisten.xmi#rq.stress"/></statements>
   <statements xsi:type="facts:Assertion" id="q.okafor.jana.halt" subject="r.okafor.jana" recordedAt="2026-06-03"><validTime start="2026-05" precision="month" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#rq.support"/><valueConcept href="../gemeinsam/codelisten.xmi#support.informational"/></statements>
@@ -222,12 +222,12 @@
   <statements xsi:type="facts:Membership" id="m.f4.kevin" member="p.kevin" group="g.f4.haushalt" recordedAt="2026-03-05"><validTime start="2025-06" end="2026-03-23" precision="month"/></statements>
   <statements xsi:type="facts:Membership" id="m.f4.netz.jana" member="p.jana" group="g.f4.netz" recordedAt="2026-03-21"><validTime start="2026-03-21" endState="ongoing"/></statements>
   <statements xsi:type="facts:Membership" id="m.f4.netz.birgit" member="p.birgit" group="g.f4.netz" recordedAt="2026-03-21"><validTime start="2026-03-21" endState="ongoing"/></statements>
-  <statements xsi:type="facts:Membership" id="m.f4.netz.lange" member="p.lange" group="g.f4.netz" onBehalfOf="../gemeinsam/register.xmi#o.kita" recordedAt="2026-03-21"><validTime start="2026-03-21" endState="ongoing"/></statements>
+  <statements xsi:type="facts:Membership" id="m.f4.netz.schmidt" member="p.schmidt" group="g.f4.netz" onBehalfOf="../gemeinsam/register.xmi#o.kita" recordedAt="2026-03-21"><validTime start="2026-03-21" endState="ongoing"/></statements>
   <statements xsi:type="facts:Membership" id="m.f4.netz.oeztuerk" member="p.oeztuerk" group="g.f4.netz" recordedAt="2026-04-20"><validTime start="2026-04-20" endState="ongoing"/></statements>
   <!-- Kontaktdaten (fiktiv: Domains *.example, Vorwahl 000 – nicht erreichbar); zeitlich gültig wie alle Angaben -->
-  <statements xsi:type="facts:Assertion" id="a.lange.mail" subject="p.lange" value="lange@kita-regenbogen.example" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.lange.tel" subject="p.lange" value="+49 000 6543 2" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
-  <statements xsi:type="facts:Assertion" id="a.lange.erreichbar" subject="p.lange" value="Kita 7–16 Uhr" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.availability"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.schmidt.mail" subject="p.schmidt" value="schmidt@kita-regenbogen.example" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.schmidt.tel" subject="p.schmidt" value="+49 000 6543 2" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
+  <statements xsi:type="facts:Assertion" id="a.schmidt.erreichbar" subject="p.schmidt" value="Kita 7–16 Uhr" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.availability"/></statements>
   <statements xsi:type="facts:Assertion" id="a.okafor.mail" subject="p.okafor" value="d.okafor@jugendamt-musterstadt.example" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.email"/></statements>
   <statements xsi:type="facts:Assertion" id="a.okafor.tel" subject="p.okafor" value="+49 000 4711-252" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.phone"/></statements>
   <statements xsi:type="facts:Assertion" id="a.okafor.mobil" subject="p.okafor" value="+49 000 1555 0852" recordedAt="2026-03-04"><validTime start="2026-03-04" endState="ongoing"/><property href="../gemeinsam/codelisten.xmi#prop.contact.mobile"/></statements>
