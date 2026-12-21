@@ -1090,6 +1090,7 @@
   <sources id="src.f5.soz1" kind="instrument" title="Soziometrische Befragung Klasse 6b (anonymisiert ausgewertet)" date="2025-10-06" author="p.engel"/>
   <sources id="src.f5.soz2" kind="instrument" title="Soziometrische Befragung Klasse 6b, Wiederholung" date="2026-06-15" author="p.engel"/>
   <sources id="src.f5.hpg5" kind="conversation" title="Hilfeplangespräch 5 (Prioritätenabfrage mit Punkten)" date="2026-05-05" author="p.albers"/>
+  <sources id="src.f5.initial" kind="conversation" title="Aufnahmegespräche mit Sabine, Noah und der Pflegefamilie (Initialbefüllung)" date="2023-05-02" author="p.lorenz"/>
 
   <!-- ================================================================ Identität: „Omi“ aus der Netzwerkkarte ist Erika (Dublette zusammengeführt, nichts kopiert) -->
   <identityLinks id="same.f5.omi" refs="p.erika p.omi" kind="same" certainty="confirmed" decidedBy="p.albers" decidedAt="2026-05-13"/>
@@ -1398,7 +1399,7 @@
     <statusHistory><validTime start="2023-06-14" end="2026-11-09"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory>
     <statusHistory note="Lebensbereiche Sicherheit 9 (selbst)"><validTime start="2026-11-10" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.achieved"/></statusHistory>
   </goals>
-  <goals id="goal.f5.therapie" title="Noah nimmt regelmäßig an einer Traumatherapie teil" subject="p.noah" parent="goal.f5.sicher" recordedAt="2023-12-06">
+  <goals id="goal.f5.therapie" title="Noah nimmt regelmäßig an einer Traumatherapie teil" subject="p.noah" parent="goal.f5.sicher" recordedAt="2023-12-06" sensitivity="specialCategory">
     <validTime start="2023-12-06" endState="ongoing"/><level href="../gemeinsam/codelisten.xmi#goalLevel.handlung"/><due start="2024-03-31"/>
     <statusHistory><validTime start="2023-12-06" end="2024-02-04"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory>
     <statusHistory><validTime start="2024-02-05" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.achieved"/></statusHistory>
@@ -1419,7 +1420,7 @@
     <statusHistory note="zwei Absagen, ein Abbruch"><validTime start="2026-05-05" end="2026-11-09"/><status href="../gemeinsam/codelisten.xmi#goal.partly"/></statusHistory>
     <statusHistory note="alle Besuche seit Juli fanden statt"><validTime start="2026-11-10" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.achieved"/></statusHistory>
   </goals>
-  <goals id="goal.f5.abstinenz" title="Die Mutter weist ihre Abstinenz nach (Laborwerte)" subject="p.sabine" parent="goal.f5.umgang" recordedAt="2026-05-05">
+  <goals id="goal.f5.abstinenz" title="Die Mutter weist ihre Abstinenz nach (Laborwerte)" subject="p.sabine" parent="goal.f5.umgang" recordedAt="2026-05-05" sensitivity="specialCategory">
     <validTime start="2026-05-05" endState="ongoing"/><level href="../gemeinsam/codelisten.xmi#goalLevel.handlung"/><due start="2026-08-31"/>
     <statusHistory><validTime start="2026-05-05" end="2026-06-09"/><status href="../gemeinsam/codelisten.xmi#goal.active"/></statusHistory>
     <statusHistory><validTime start="2026-06-10" endState="ongoing"/><status href="../gemeinsam/codelisten.xmi#goal.achieved"/></statusHistory>
@@ -1580,6 +1581,9 @@
   <scheduled id="sa.f5.lb7" item="../gemeinsam/vorgaben.xmi#qh3.lebensbereiche" protocolVersion="3" status="planned" owner="p.albers">
     <due start="2027-04-12" end="2027-05-10"/><statusHistory status="planned" at="2026-11-04"/>
   </scheduled>
+  <scheduled id="sa.f5.nwk4" item="../gemeinsam/vorgaben.xmi#qh3.netzwerkkarte" protocolVersion="3" status="planned" owner="p.albers" note="Netzwerkkarte vor HPG 7 – erledigt über den Erfassungsauftrag „Vorbereitung HPG 7“">
+    <due start="2026-11-10" end="2027-04-11"/><statusHistory status="planned" at="2026-11-10" by="p.albers"/>
+  </scheduled>
   <instances id="ai.f5.geno1" kind="diagram" title="Genogramm bei Aufnahme" scheduled="sa.f5.geno" view="v.f5.geno" asOf="2023-06-07" knownAsOf="2023-06-07" createdAt="2023-06-07" createdBy="p.lorenz" status="final" profileRef="P-CORE@0.1"/>
   <instances id="ai.f5.oeko1" kind="diagram" title="Ökogramm bei Aufnahme" scheduled="sa.f5.oeko1" view="v.f5.oeko" asOf="2023-06-09" knownAsOf="2023-06-09" createdAt="2023-06-09" createdBy="p.lorenz" status="final" profileRef="P-CORE@0.1"/>
   <instances id="ai.f5.nwk1" kind="diagram" title="Netzwerkkarte mit Noah (1)" view="v.f5.nwk" asOf="2023-06-07" knownAsOf="2023-06-07" createdAt="2023-06-07" createdBy="p.lorenz" status="final" profileRef="P-CORE@0.1"/>
@@ -1612,4 +1616,1154 @@
   <instances id="ai.f5.bed" kind="diagram" title="Bedingungsmodell (Fallbesprechung)" view="v.f5.bed" asOf="2026-01-20" knownAsOf="2026-01-20" createdAt="2026-01-20" createdBy="p.kaya" status="final" profileRef="P-CORE@0.1"/>
   <instances id="ai.f5.soz1" kind="diagram" title="Soziogramm 6b (1)" view="v.f5.soz" asOf="2025-10-06" knownAsOf="2025-10-06" createdAt="2025-10-06" createdBy="p.engel" status="final" profileRef="P-CORE@0.1"/>
   <instances id="ai.f5.soz2" kind="diagram" title="Soziogramm 6b (2)" view="v.f5.soz" asOf="2026-06-15" knownAsOf="2026-06-15" createdAt="2026-06-15" createdBy="p.engel" status="final" previous="ai.f5.soz1" profileRef="P-CORE@0.1"/>
+
+  <!-- ================================================================ Erfassung: Initialbefüllung bei Aufnahme (2023, erledigt; vor dem Leitfaden – Schritte ohne Thema) -->
+  <captureOrders id="auftrag.f5.initial" title="Initialbefüllung" purpose="initial" asOf="2023-05-02" statedAt="2023-06-14" subject="p.noah" recordedBy="p.lorenz" respondent="p.lorenz" source="src.f5.initial" variant="professional" audience="internal" status="done" createdAt="2023-05-02" createdBy="p.lorenz" fulfils="sa.f5.geno sa.f5.oeko1 sa.f5.lb1 sa.f5.hp1">
+    <steps id="auftrag.f5.initial.familie" kind="genogram" title="Familie (Genogramm)" status="done" doneAt="2023-06-07"><statusHistory status="done" at="2023-06-07" by="p.lorenz"/></steps>
+    <steps id="auftrag.f5.initial.helfer" kind="ecomap" title="Helfersystem (Ökogramm)" status="done" doneAt="2023-06-09"><statusHistory status="done" at="2023-06-09" by="p.lorenz"/></steps>
+    <steps id="auftrag.f5.initial.netzwerk" kind="networkMap" title="Netzwerkkarte mit Noah" status="done" doneAt="2023-06-07" respondent="p.noah" source="src.f5.nwk1" option="empty"><statusHistory status="done" at="2023-06-07" by="p.lorenz"/></steps>
+    <steps id="auftrag.f5.initial.lb" kind="instrument" title="Lebensbereiche (Einschätzung bei Aufnahme)" status="done" doneAt="2023-06-07"><instrument href="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v1"/><statusHistory status="done" at="2023-06-07" by="p.lorenz"/></steps>
+    <steps id="auftrag.f5.initial.ziele" kind="goals" title="Ziele im Hilfeplan" status="done" doneAt="2023-06-14" forSubjects="p.noah"><statusHistory status="done" at="2023-06-14" by="p.lorenz"/></steps>
+    <statusHistory status="open" at="2023-05-02" by="p.lorenz" reason="angelegt"/>
+    <statusHistory status="inProgress" at="2023-06-07" by="p.lorenz"/>
+    <statusHistory status="done" at="2023-06-14" by="p.lorenz" reason="Hilfeplan aufgestellt"/>
+  </captureOrders>
+
+  <!-- BEGIN gen-beispiele.mjs: Erfassung „Vorbereitung HPG 7“ (nicht von Hand ändern) -->
+  <statements xsi:type="facts:Assertion" id="q.sabine.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.sabine.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.sabine.noah" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.sabine.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.sabine.noah" subject="r.sabine.noah" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.sabine.noah.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.sabine.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.sabine.noah" valueNumber="1.15">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.sabine.noah.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.sabine.noah" subject="r.sabine.noah" valueNumber="1.15">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.tobias.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.tobias.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.tobias.noah" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.tobias.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.tobias.noah" subject="r.tobias.noah" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.tobias.noah.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.tobias.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.tobias.noah" valueNumber="1.85">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.tobias.noah.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.tobias.noah" subject="r.tobias.noah" valueNumber="1.85">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.lia.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.lia" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.lia" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.lia.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.lia" subject="r.noah.lia" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.werner.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.werner" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.werner" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.werner.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.werner" subject="r.noah.werner" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.werner.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.noah.werner" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.werner" valueNumber="1.5">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.werner.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.noah.werner" subject="r.noah.werner" valueNumber="1.5">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.omi.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.omi" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.omi" valueNumber="1">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.omi.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.omi" subject="r.noah.omi" valueNumber="1">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.omi.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.noah.omi" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.omi" valueNumber="0.9">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.omi.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.noah.omi" subject="r.noah.omi" valueNumber="0.9">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.claudia.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.claudia.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.claudia.noah" valueNumber="1">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.claudia.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.claudia.noah" subject="r.claudia.noah" valueNumber="1">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.claudia.noah.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.claudia.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.claudia.noah" valueNumber="0.4">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.claudia.noah.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.claudia.noah" subject="r.claudia.noah" valueNumber="0.4">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.ines.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.ines.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.ines.noah" valueNumber="1">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.ines.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.ines.noah" subject="r.ines.noah" valueNumber="1">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.ines.noah.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.ines.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.ines.noah" valueNumber="0.7">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.ines.noah.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.ines.noah" subject="r.ines.noah" valueNumber="0.7">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.ben.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.ben" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.ben" valueNumber="1">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.ben.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.ben" subject="r.noah.ben" valueNumber="1">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.ben.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.noah.ben" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.ben" valueNumber="0.55">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.ben.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.noah.ben" subject="r.noah.ben" valueNumber="0.55">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.bruno.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.bruno" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.bruno" valueNumber="1">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.bruno.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.bruno" subject="r.noah.bruno" valueNumber="1">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.bruno.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.noah.bruno" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.bruno" valueNumber="0.2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.bruno.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.noah.bruno" subject="r.noah.bruno" valueNumber="0.2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.mo.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.mo" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.mo" valueNumber="1">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.mo.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.mo" subject="r.noah.mo" valueNumber="1">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.albers.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.albers.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.albers.noah" valueNumber="3">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.albers.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.albers.noah" subject="r.albers.noah" valueNumber="3">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.albers.noah.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.albers.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.albers.noah" valueNumber="2.3">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.albers.noah.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.albers.noah" subject="r.albers.noah" valueNumber="2.3">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kaya.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.kaya.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.kaya.noah" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kaya.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.kaya.noah" subject="r.kaya.noah" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kaya.noah.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.kaya.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.kaya.noah" valueNumber="1.3">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kaya.noah.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.kaya.noah" subject="r.kaya.noah" valueNumber="1.3">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.engel.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.engel.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.engel.noah" valueNumber="3">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.engel.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.engel.noah" subject="r.engel.noah" valueNumber="3">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.engel.noah.radius-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.lage.engel.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.engel.noah" valueNumber="2.75">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.engel.noah.radius-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.lage.engel.noah" subject="r.engel.noah" valueNumber="2.75">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.radius"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.tsv.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.tsv" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.tsv" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.tsv.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.tsv" subject="r.noah.tsv" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.jz.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.noah.jz" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.noah.jz" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.noah.jz.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.noah.jz" subject="r.noah.jz" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kl.emil.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.kl.emil.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.kl.emil.noah" valueNumber="2">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kl.emil.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.kl.emil.noah" subject="r.kl.emil.noah" valueNumber="2">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kl.jonas.noah.importance-bis" note="endet mit Beginn der Erhebung vom 17.12.2026" recordedAt="2026-12-17" supersedes="q.f5.nwk3.kl.jonas.noah" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk3" subject="r.kl.jonas.noah" valueNumber="3">
+    <validTime start="2026-05-12" end="2026-12-16"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.kl.jonas.noah.importance-vorlage" note="aus der Erhebung vom 12.05.2026 übernommen – noch nicht neu besprochen" recordedAt="2026-12-17" perspective="p.noah" statedBy="p.noah" source="src.f5.nwk4" derived="true" derivedFrom="q.f5.nwk3.kl.jonas.noah" subject="r.kl.jonas.noah" valueNumber="3">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.importance"/>
+  </statements>
+  <statements xsi:type="facts:Assertion" id="q.f5.petersen.bereich.albers" note="vorläufig von Herrn Albers eingeordnet (Schulsozialarbeit) – Noahs Sicht kommt mit der Antwort" recordedAt="2026-12-17T15:00" recordedBy="p.albers" statedAt="2026-12-17" perspective="p.noah" statedBy="p.albers" source="src.f5.nwk4" captureStep="auftrag.f5.hpg7.kontakte" subject="r.petersen.noah">
+    <validTime start="2026-12-17" endState="ongoing"/>
+    <property href="../gemeinsam/codelisten.xmi#rq.sector"/>
+    <valueConcept href="../gemeinsam/codelisten.xmi#nws.professional"/>
+  </statements>
+  <sources id="src.f5.hpg7" kind="selfReport" title="Erfassung „Vorbereitung HPG 7“" date="2026-12-17" author="p.albers" respondent="p.noah"/>
+  <sources id="src.f5.nwk4" kind="instrument" title="Netzwerkkarte mit Noah (Vorbereitung HPG 7)" date="2026-12-17" author="p.albers" respondent="p.noah" method="networkMap"/>
+  <captureOrders id="auftrag.f5.hpg7" title="Vorbereitung HPG 7" purpose="meetingPrep" asOf="2026-12-17" statedAt="2026-12-17" subject="p.noah" recordedBy="p.albers" respondent="p.noah" source="src.f5.hpg7" variant="self" audience="family" status="open" createdAt="2026-12-17" createdBy="p.albers" fulfils="sa.f5.nwk4" exportedAt="2026-12-17T10:30" exportHash="3c30fa9d802673e12f24d2a7cf827040160aff74dec855f88f29bdcdc168f0eb">
+    <guide href="../gemeinsam/leitfaeden.xmi#lf.hpg.v1"/>
+    <steps id="auftrag.f5.hpg7.kontakte" kind="networkMap" title="Soziale Kontakte" option="template" source="src.f5.nwk4" status="open">
+      <topic href="../gemeinsam/leitfaeden.xmi#th.kontakte"/>
+    </steps>
+    <steps id="auftrag.f5.hpg7.sechsmonate" kind="goals" title="Meine Ziele" forSubjects="p.noah" status="open">
+      <topic href="../gemeinsam/leitfaeden.xmi#th.sechsMonate"/>
+    </steps>
+    <steps id="auftrag.f5.hpg7.sechsmonate-sabine" kind="goals" title="Ziele für Sabine" respondent="p.sabine" forSubjects="p.sabine" status="open">
+      <topic href="../gemeinsam/leitfaeden.xmi#th.sechsMonate"/>
+    </steps>
+    <steps id="auftrag.f5.hpg7.sechsmonate-2" kind="goals" title="Ziele für Noah – Sicht von Claudia" respondent="p.claudia" forSubjects="p.noah" status="open">
+      <topic href="../gemeinsam/leitfaeden.xmi#th.sechsMonate"/>
+    </steps>
+    <steps id="auftrag.f5.hpg7.instrument" kind="instrument" title="Lebensbereiche – Fremdeinschätzung durch Claudia" respondent="p.claudia" status="open">
+      <instrument href="../gemeinsam/instrumente.xmi#inst.lebensbereiche.v2"/>
+    </steps>
+    <steps id="auftrag.f5.hpg7.note" kind="note" title="Notiz zur Vorbereitung" status="open"/>
+    <statusHistory status="open" at="2026-12-17" by="p.albers" reason="angelegt"/>
+    <statusHistory status="open" at="2026-12-17T10:00" by="p.albers" reason="Paket herausgegeben (Noah (Link), link)"/>
+    <statusHistory status="open" at="2026-12-17T10:30" by="p.albers" reason="Paket herausgegeben (Pflegefamilie Roth (Datei), datei)"/>
+    <packages id="pa.f5.hpg7.noah" role="issued" audience="family" recipient="p.noah" recipientLabel="Noah (Link)" channel="link" legalGround="consent" legalBasisText="Einwilligung von Noah; Zustimmung der Ergänzungspflegerin vom 10.12.2026 (Beispiel)" issuedAt="2026-12-17T10:00" issuedBy="p.albers" expiresAt="2026-12-31" steps="auftrag.f5.hpg7.kontakte auftrag.f5.hpg7.sechsmonate" exportHash="995cc817af2d34731244280da568108acd52c92c001f0851279fb183ed1888dd" sourceHash="98a19ba3a4b797fc7b16ba4db46edf72cd43997b246f364c0e98844703892628" hashAlgorithm="SHA-256" appVersion="diagram.social 2026-12" formatVersion="1" allowedOps="akteur aussage quelle notiz erhebung beziehung ziel zielStatus auftragStatus" content="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!--
+  Erfassungspaket (Auszug zum Ausfüllen) – erzeugt mit diagram.social 2026-12 am 2026-12-17T10:00.
+  Enthält nur, was die Schritte brauchen; IDs sind undurchsichtig. Ausfüllbar bis 2026-12-31.
+--&gt;
+&lt;casefile:Case xmlns:xmi=&quot;http://www.omg.org/XMI&quot; xmi:version=&quot;2.0&quot; xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot; xmlns:casefile=&quot;http://diagram.social/model/casefile/0.1&quot; xmlns:facts=&quot;http://diagram.social/model/facts/0.1&quot; xmlns:time=&quot;http://diagram.social/model/time/0.1&quot; id=&quot;xrzo3uf5h6&quot; title=&quot;Erfassungspaket&quot; mainPerson=&quot;xaoz6vbwr9&quot;&gt;
+  &lt;kind href=&quot;../gemeinsam/codelisten.xmi#case.kind.package&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xaoz6vbwr9&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xb0xnsprci&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xfst75x7my&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xelqstdmgn&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xxqlhr2773&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xn2zk7cb17&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;x68f9q8h3y&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xmlx7p7ndr&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xe3afp2t51&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xxbuo2lfe2&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xsz9xph6kb&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xqon9ttxbt&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xp6iwrktzt&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xkgpa7hhfd&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xnocz0kj5a&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xk77tr4i41&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xy6i3udg54&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xdrwcupiiv&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xi8md2np5n&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xxzlu1fy4q&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xvhzjx2wdb&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:OtherActor&quot; id=&quot;xrh97kf7to&quot;&gt;
+    &lt;kind href=&quot;../gemeinsam/codelisten.xmi#other.pet&quot;/&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Organisation&quot; id=&quot;xy8upnobr1&quot;&gt;
+    &lt;kind href=&quot;../gemeinsam/codelisten.xmi#org.school&quot;/&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Organisation&quot; id=&quot;xyboek0b61&quot;&gt;
+    &lt;kind href=&quot;../gemeinsam/codelisten.xmi#org.club&quot;/&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Organisation&quot; id=&quot;xrgrl6kd67&quot;&gt;
+    &lt;kind href=&quot;../gemeinsam/codelisten.xmi#org.provider&quot;/&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Organisation&quot; id=&quot;xrhdeaj5qh&quot;&gt;
+    &lt;kind href=&quot;../gemeinsam/codelisten.xmi#org.youthOffice&quot;/&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x9fui15x79&quot; source=&quot;xb0xnsprci&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.parent&quot;/&gt;
+    &lt;episodes id=&quot;x2q8wpfgaa&quot;&gt;
+      &lt;validTime start=&quot;2014-05-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.parent.biological&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xzu7dhe502&quot; source=&quot;xfst75x7my&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.parent&quot;/&gt;
+    &lt;episodes id=&quot;xwx4t9audh&quot;&gt;
+      &lt;validTime start=&quot;2014-05-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.parent.biological&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x5bw3j9w9y&quot; source=&quot;xelqstdmgn&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.parent&quot;/&gt;
+    &lt;episodes id=&quot;xvqszlor8s&quot;&gt;
+      &lt;validTime start=&quot;2019-06-15&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.parent.step&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xhw6ti7a68&quot; source=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.kin&quot;/&gt;
+    &lt;episodes id=&quot;xrimpw2pwu&quot; statedBy=&quot;xaoz6vbwr9&quot;&gt;
+      &lt;validTime start=&quot;2025-10-19&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.kin.grandparent&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xrjqxbii1m&quot; source=&quot;xn2zk7cb17&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.parent&quot;/&gt;
+    &lt;episodes id=&quot;xpvtyhaftg&quot;&gt;
+      &lt;validTime start=&quot;2023-05-02&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.parent.foster&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xhuds4rjzd&quot; source=&quot;x68f9q8h3y&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.parent&quot;/&gt;
+    &lt;episodes id=&quot;xdsxpi4evy&quot;&gt;
+      &lt;validTime start=&quot;2023-05-02&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.parent.foster&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xnzwtuua9m&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xmlx7p7ndr&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.sibling&quot;/&gt;
+    &lt;episodes id=&quot;xnftqto18k&quot;&gt;
+      &lt;validTime start=&quot;2023-05-02&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.sibling.foster&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xccjyfwl1w&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xrh97kf7to&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.pet&quot;/&gt;
+    &lt;episodes id=&quot;xispa03cmn&quot;&gt;
+      &lt;validTime start=&quot;2023-05-02&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.pet.owner&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x909qs7zsl&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xe3afp2t51&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.friend&quot;/&gt;
+    &lt;episodes id=&quot;x5tjlj9vv2&quot; statedBy=&quot;xaoz6vbwr9&quot;&gt;
+      &lt;validTime start=&quot;2023-09&quot; endState=&quot;ongoing&quot; precision=&quot;month&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.friend&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x0gyc5gw05&quot; source=&quot;xxbuo2lfe2&quot; target=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.kin&quot;/&gt;
+    &lt;episodes id=&quot;xnqsg3ojpc&quot; statedBy=&quot;xb0xnsprci&quot;&gt;
+      &lt;validTime start=&quot;2026-08-15&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.kin.parentpartner&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xj598p6jj1&quot; source=&quot;xsz9xph6kb&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.professional&quot;/&gt;
+    &lt;episodes id=&quot;x6b8q5fkv5&quot;&gt;
+      &lt;validTime start=&quot;2026-09-21&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.professional.schoolsocialwork&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xjxohftfab&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xqon9ttxbt&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.friend&quot;/&gt;
+    &lt;episodes id=&quot;x905zqayd1&quot; statedBy=&quot;xaoz6vbwr9&quot;&gt;
+      &lt;validTime start=&quot;2026-07&quot; endState=&quot;ongoing&quot; precision=&quot;month&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.friend.online&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xgdlnxo7ig&quot; source=&quot;xp6iwrktzt&quot; target=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.neighbour&quot;/&gt;
+    &lt;episodes id=&quot;xre9ckjmcp&quot; statedBy=&quot;xn2zk7cb17&quot;&gt;
+      &lt;validTime start=&quot;2026-06&quot; endState=&quot;ongoing&quot; precision=&quot;month&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.neighbour&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xhccdratvo&quot; source=&quot;xkgpa7hhfd&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.professional&quot;/&gt;
+    &lt;episodes id=&quot;x7253we832&quot;&gt;
+      &lt;validTime start=&quot;2024-07-01&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.professional.caseworker&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x0p5dhwqza&quot; source=&quot;xnocz0kj5a&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.professional&quot;/&gt;
+    &lt;episodes id=&quot;xau5y6bfri&quot;&gt;
+      &lt;validTime start=&quot;2024-08-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.professional.teacher&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xfu3203i81&quot; source=&quot;xk77tr4i41&quot; target=&quot;xaoz6vbwr9&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.professional&quot;/&gt;
+    &lt;episodes id=&quot;xjfwr1zisl&quot;&gt;
+      &lt;validTime start=&quot;2023-06-20&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.professional.guardian&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xqr7ia15zw&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xy8upnobr1&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.institutional&quot;/&gt;
+    &lt;episodes id=&quot;xnkxpli8uu&quot;&gt;
+      &lt;validTime start=&quot;2024-08-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.institutional.attends&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xdi8loxlfq&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xyboek0b61&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.institutional&quot;/&gt;
+    &lt;episodes id=&quot;x0ro4vd7xk&quot;&gt;
+      &lt;validTime start=&quot;2023-09&quot; endState=&quot;ongoing&quot; precision=&quot;month&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.institutional.member&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xjg96ny15n&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xrgrl6kd67&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.institutional&quot;/&gt;
+    &lt;episodes id=&quot;xzo5vgt7ch&quot;&gt;
+      &lt;validTime start=&quot;2025-03&quot; endState=&quot;ongoing&quot; precision=&quot;month&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.institutional.member&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x4ybgk86q4&quot; source=&quot;xaoz6vbwr9&quot; target=&quot;xrhdeaj5qh&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.institutional&quot;/&gt;
+    &lt;episodes id=&quot;xap5pcwdvr&quot;&gt;
+      &lt;validTime start=&quot;2023-02-14&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.institutional.client&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x6qti0zect&quot; source=&quot;xy6i3udg54&quot; target=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.peer&quot;/&gt;
+    &lt;episodes id=&quot;xibhchj21j&quot;&gt;
+      &lt;validTime start=&quot;2024-08-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.peer.classmate&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;x35btaxwan&quot; source=&quot;xdrwcupiiv&quot; target=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.peer&quot;/&gt;
+    &lt;episodes id=&quot;xcv4705ndk&quot;&gt;
+      &lt;validTime start=&quot;2024-08-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.peer.classmate&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xyfwa3hwlj&quot; source=&quot;xi8md2np5n&quot; target=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.peer&quot;/&gt;
+    &lt;episodes id=&quot;xkuwt270op&quot;&gt;
+      &lt;validTime start=&quot;2024-08-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.peer.classmate&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xkp3w42cab&quot; source=&quot;xxzlu1fy4q&quot; target=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.peer&quot;/&gt;
+    &lt;episodes id=&quot;xk2fhlmk3k&quot;&gt;
+      &lt;validTime start=&quot;2024-08-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.peer.classmate&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xebjwj27nn&quot; source=&quot;xvhzjx2wdb&quot; target=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.peer&quot;/&gt;
+    &lt;episodes id=&quot;xvags3uclz&quot;&gt;
+      &lt;validTime start=&quot;2024-08-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.peer.classmate&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xcempqwxma&quot; subject=&quot;xaoz6vbwr9&quot; value=&quot;Noah&quot;&gt;
+    &lt;validTime start=&quot;2014-05-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x3d5db9ssx&quot; subject=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;validTime start=&quot;2014-05-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xh36hcw3yj&quot; subject=&quot;xb0xnsprci&quot; value=&quot;Sabine&quot;&gt;
+    &lt;validTime start=&quot;1990-03-03&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x08qy9x28u&quot; subject=&quot;xb0xnsprci&quot;&gt;
+    &lt;validTime start=&quot;1990-03-03&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xdx6esocwt&quot; subject=&quot;xfst75x7my&quot; value=&quot;Tobias&quot;&gt;
+    &lt;validTime start=&quot;1988-11-20&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xsbu9oj9gg&quot; subject=&quot;xfst75x7my&quot;&gt;
+    &lt;validTime start=&quot;1988-11-20&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xrx1xciegz&quot; subject=&quot;xelqstdmgn&quot; value=&quot;Nina&quot;&gt;
+    &lt;validTime start=&quot;1991-01-30&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xm9m0y6y2p&quot; subject=&quot;xelqstdmgn&quot;&gt;
+    &lt;validTime start=&quot;1991-01-30&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x4h2ovwuot&quot; subject=&quot;xxqlhr2773&quot; value=&quot;Erika&quot;&gt;
+    &lt;validTime start=&quot;1962-07-09&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x68tekwql3&quot; subject=&quot;xxqlhr2773&quot;&gt;
+    &lt;validTime start=&quot;1962-07-09&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xoqd6sllm5&quot; subject=&quot;xn2zk7cb17&quot; value=&quot;Claudia&quot;&gt;
+    &lt;validTime start=&quot;1978-02-11&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xzirfhxh0q&quot; subject=&quot;xn2zk7cb17&quot;&gt;
+    &lt;validTime start=&quot;1978-02-11&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x1i0pbg6jw&quot; subject=&quot;x68f9q8h3y&quot; value=&quot;Ines&quot;&gt;
+    &lt;validTime start=&quot;1981-08-24&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xjkjybub85&quot; subject=&quot;x68f9q8h3y&quot;&gt;
+    &lt;validTime start=&quot;1981-08-24&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xzd8gqzczx&quot; subject=&quot;xmlx7p7ndr&quot; value=&quot;Ben&quot;&gt;
+    &lt;validTime start=&quot;2012-09-01&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xncd05chjt&quot; subject=&quot;xmlx7p7ndr&quot;&gt;
+    &lt;validTime start=&quot;2012-09-01&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xy8ul0cpcj&quot; subject=&quot;xrh97kf7to&quot; value=&quot;Bruno&quot;&gt;
+    &lt;validTime start=&quot;2019-08&quot; endState=&quot;ongoing&quot; precision=&quot;month&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.used&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xwtxb1j9rb&quot; subject=&quot;xe3afp2t51&quot; value=&quot;Mo&quot;&gt;
+    &lt;validTime start=&quot;2014&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x6vqnixo1i&quot; subject=&quot;xe3afp2t51&quot;&gt;
+    &lt;validTime start=&quot;2014&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x2cea06xmj&quot; subject=&quot;xxbuo2lfe2&quot; value=&quot;Marco&quot;&gt;
+    &lt;validTime start=&quot;1987&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x4z2vccpq6&quot; subject=&quot;xxbuo2lfe2&quot;&gt;
+    &lt;validTime start=&quot;1987&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xop43kdk0l&quot; subject=&quot;xsz9xph6kb&quot; value=&quot;Frau Petersen&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xpdvaddfs4&quot; subject=&quot;xsz9xph6kb&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xmi1d0sqzz&quot; subject=&quot;xqon9ttxbt&quot; value=&quot;Kai&quot;&gt;
+    &lt;validTime start=&quot;2013&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xxer87f0pg&quot; subject=&quot;xqon9ttxbt&quot;&gt;
+    &lt;validTime start=&quot;2013&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x2aod7uf0p&quot; subject=&quot;xp6iwrktzt&quot; value=&quot;Herr Brandt&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xuk7nmyj5u&quot; subject=&quot;xp6iwrktzt&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x5qx5dcqo7&quot; subject=&quot;xkgpa7hhfd&quot; value=&quot;Jonas&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xazr6r1o94&quot; subject=&quot;xkgpa7hhfd&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x5l43onn2j&quot; subject=&quot;xnocz0kj5a&quot; value=&quot;Frau Engel&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xy0z1b6bit&quot; subject=&quot;xnocz0kj5a&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xp84wxxbgv&quot; subject=&quot;xk77tr4i41&quot; value=&quot;Frau Winter&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xofalsgpeo&quot; subject=&quot;xk77tr4i41&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xj2l6drllm&quot; subject=&quot;xy8upnobr1&quot; value=&quot;Gesamtschule Nord&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.used&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xj5z8kjlw6&quot; subject=&quot;xyboek0b61&quot; value=&quot;TSV Musterstadt&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.used&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xqdxzqbdf6&quot; subject=&quot;xrgrl6kd67&quot; value=&quot;Jugendzentrum „Kiste“&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.used&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xmt3l7o5jm&quot; subject=&quot;xrhdeaj5qh&quot; value=&quot;Jugendamt Musterstadt&quot;&gt;
+    &lt;validTime start=&quot;1991&quot; endState=&quot;ongoing&quot; precision=&quot;year&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.used&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x7fsycx3t4&quot; subject=&quot;xy6i3udg54&quot; value=&quot;Emil&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xtrf1np4j4&quot; subject=&quot;xy6i3udg54&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xn5xg6toaa&quot; subject=&quot;xdrwcupiiv&quot; value=&quot;Finn&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xi62eiex12&quot; subject=&quot;xdrwcupiiv&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xln1qtm5iv&quot; subject=&quot;xi8md2np5n&quot; value=&quot;Jonah&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xqb34gsaae&quot; subject=&quot;xi8md2np5n&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x62nsd4qrs&quot; subject=&quot;xxzlu1fy4q&quot; value=&quot;Leon&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xobosvzn7f&quot; subject=&quot;xxzlu1fy4q&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x6gqa40mxd&quot; subject=&quot;xvhzjx2wdb&quot; value=&quot;Tim&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x15zlxq6ko&quot; subject=&quot;xvhzjx2wdb&quot;&gt;
+    &lt;validTime startState=&quot;unknown&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xz5x7lqw13&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;x9fui15x79&quot; valueNumber=&quot;2&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xx8roi9q13&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;x9fui15x79&quot; valueNumber=&quot;1.15&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xxfnhy28ei&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xzu7dhe502&quot; valueNumber=&quot;2&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xt7tsmuw3e&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xzu7dhe502&quot; valueNumber=&quot;1.85&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xxz7dda6d9&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xhw6ti7a68&quot; valueNumber=&quot;1&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xbb1a7lkip&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xhw6ti7a68&quot; valueNumber=&quot;0.9&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xgtf811jtm&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xrjqxbii1m&quot; valueNumber=&quot;1&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xewfutducu&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xrjqxbii1m&quot; valueNumber=&quot;0.4&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x2xtrlxfsd&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xhuds4rjzd&quot; valueNumber=&quot;1&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xpqvzdiia9&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xhuds4rjzd&quot; valueNumber=&quot;0.7&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xfr0cxkzqs&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xnzwtuua9m&quot; valueNumber=&quot;1&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xncv9umr1s&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xnzwtuua9m&quot; valueNumber=&quot;0.55&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xje66qlfye&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xccjyfwl1w&quot; valueNumber=&quot;1&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xc3kmpvwvu&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xccjyfwl1w&quot; valueNumber=&quot;0.2&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xjrxeyxg3q&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;x909qs7zsl&quot; valueNumber=&quot;1&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x4kr3fn0i6&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xhccdratvo&quot; valueNumber=&quot;3&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xrj07r7syn&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xhccdratvo&quot; valueNumber=&quot;2.3&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x8yx6uycwf&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;x0p5dhwqza&quot; valueNumber=&quot;3&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xcb34cpzfr&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;x0p5dhwqza&quot; valueNumber=&quot;2.75&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.radius&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x4h9nucg8f&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xdi8loxlfq&quot; valueNumber=&quot;2&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xh8gwabbe5&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xjg96ny15n&quot; valueNumber=&quot;2&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xob74e7kxr&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;x6qti0zect&quot; valueNumber=&quot;2&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x510k4r48f&quot; perspective=&quot;xaoz6vbwr9&quot; statedBy=&quot;xaoz6vbwr9&quot; source=&quot;xx2sb6nhlg&quot; derived=&quot;true&quot; subject=&quot;xyfwa3hwlj&quot; valueNumber=&quot;3&quot;&gt;
+    &lt;validTime start=&quot;2026-12-17&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#rq.importance&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Event&quot; id=&quot;x8veqbqs0w&quot;&gt;
+    &lt;validTime start=&quot;2014&quot; precision=&quot;year&quot;/&gt;
+    &lt;type href=&quot;../gemeinsam/codelisten.xmi#evt.birth&quot;/&gt;
+    &lt;participants actor=&quot;xaoz6vbwr9&quot;&gt;
+      &lt;role href=&quot;../gemeinsam/codelisten.xmi#part.principal&quot;/&gt;
+    &lt;/participants&gt;
+  &lt;/statements&gt;
+  &lt;sources id=&quot;xtb3o5v3hn&quot; kind=&quot;selfReport&quot; title=&quot;Erfassung „Vorbereitung HPG 7“&quot; date=&quot;2026-12-17&quot; respondent=&quot;xaoz6vbwr9&quot;/&gt;
+  &lt;sources id=&quot;xx2sb6nhlg&quot; kind=&quot;instrument&quot; title=&quot;Netzwerkkarte mit Noah (Vorbereitung HPG 7)&quot; date=&quot;2026-12-17&quot; respondent=&quot;xaoz6vbwr9&quot; method=&quot;networkMap&quot;/&gt;
+  &lt;goals id=&quot;xngh8k28aa&quot; title=&quot;Noah hat wieder Kontakt zu seiner Oma&quot;&gt;
+    &lt;validTime start=&quot;2025-05-21&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;due start=&quot;2025-11-30&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2025-10-19&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.achieved&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;goals id=&quot;xvgmd5rngr&quot; title=&quot;Noah besucht Papa monatlich und lernt seine Halbschwester kennen&quot; subject=&quot;xzu7dhe502&quot;&gt;
+    &lt;validTime start=&quot;2024-06-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2025-05-21&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.partly&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;goals id=&quot;xhbyuma033&quot; title=&quot;Noah stoppt seine Wut, bevor etwas kaputtgeht (Pause-Karte)&quot; subject=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;validTime start=&quot;2025-11-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;due start=&quot;2026-05-05&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2026-05-05&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.achieved&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;goals id=&quot;xk6cjpe0f3&quot; title=&quot;Noah hat mindestens einen festen Freund in der Klasse&quot; subject=&quot;xaoz6vbwr9&quot;&gt;
+    &lt;validTime start=&quot;2025-11-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;due start=&quot;2026-07-15&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2026-06-15&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.achieved&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;captureOrders id=&quot;xqakbzkb2k&quot; title=&quot;Vorbereitung HPG 7&quot; purpose=&quot;meetingPrep&quot; asOf=&quot;2026-12-17&quot; subject=&quot;xaoz6vbwr9&quot; respondent=&quot;xaoz6vbwr9&quot; source=&quot;xtb3o5v3hn&quot; variant=&quot;self&quot; audience=&quot;family&quot; status=&quot;open&quot;&gt;
+    &lt;guide href=&quot;../gemeinsam/leitfaeden.xmi#lf.hpg.v1&quot;/&gt;
+    &lt;steps id=&quot;xcq8agkxh5&quot; kind=&quot;networkMap&quot; title=&quot;Soziale Kontakte&quot; option=&quot;template&quot; source=&quot;xx2sb6nhlg&quot; status=&quot;open&quot;&gt;
+      &lt;topic href=&quot;../gemeinsam/leitfaeden.xmi#th.kontakte&quot;/&gt;
+    &lt;/steps&gt;
+    &lt;steps id=&quot;xpcas8f8dy&quot; kind=&quot;goals&quot; title=&quot;Meine Ziele&quot; forSubjects=&quot;xaoz6vbwr9&quot; status=&quot;open&quot;&gt;
+      &lt;topic href=&quot;../gemeinsam/leitfaeden.xmi#th.sechsMonate&quot;/&gt;
+    &lt;/steps&gt;
+    &lt;packages id=&quot;xhvx1usd4d&quot; role=&quot;manifest&quot; audience=&quot;family&quot; recipientLabel=&quot;Herrn Albers&quot; channel=&quot;link&quot; issuedAt=&quot;2026-12-17T10:00&quot; expiresAt=&quot;2026-12-31&quot; steps=&quot;xcq8agkxh5 xpcas8f8dy&quot; scope=&quot;&quot; sourceHash=&quot;98a19ba3a4b797fc7b16ba4db46edf72cd43997b246f364c0e98844703892628&quot; hashAlgorithm=&quot;SHA-256&quot; appVersion=&quot;diagram.social 2026-12&quot; formatVersion=&quot;1&quot; allowedOps=&quot;akteur aussage quelle notiz erhebung beziehung ziel zielStatus auftragStatus&quot;/&gt;
+  &lt;/captureOrders&gt;
+&lt;/casefile:Case&gt;
+">
+      <scope>Schritte: Soziale Kontakte, Meine Ziele</scope>
+      <scope>Personen: Noah, Sabine, Tobias, Nina, Erika, Claudia, Ines, Ben, Bruno, Mo, Marco, Frau Petersen, Kai, Herr Brandt, Jonas, Frau Engel, Frau Winter, Gesamtschule Nord, TSV Musterstadt, Jugendzentrum „Kiste“, Jugendamt Musterstadt, Emil, Finn, Jonah, Leon, Tim</scope>
+      <scope>Beziehungen: 25</scope>
+      <scope>Einordnungen (Vorlage): 23</scope>
+      <scope>Ziele: 4</scope>
+      <scope>gekappte Verweise: Relationship.target, Episode.source, Goal.subject, Goal.parent</scope>
+      <exportMap element="fall05" exportId="xrzo3uf5h6"/>
+      <exportMap element="p.noah" exportId="xaoz6vbwr9"/>
+      <exportMap element="p.sabine" exportId="xb0xnsprci"/>
+      <exportMap element="p.tobias" exportId="xfst75x7my"/>
+      <exportMap element="p.nina" exportId="xelqstdmgn"/>
+      <exportMap element="p.erika" exportId="xxqlhr2773"/>
+      <exportMap element="p.claudia" exportId="xn2zk7cb17"/>
+      <exportMap element="p.ines" exportId="x68f9q8h3y"/>
+      <exportMap element="p.ben" exportId="xmlx7p7ndr"/>
+      <exportMap element="p.mo" exportId="xe3afp2t51"/>
+      <exportMap element="p.f5.marco" exportId="xxbuo2lfe2"/>
+      <exportMap element="p.f5.petersen" exportId="xsz9xph6kb"/>
+      <exportMap element="p.f5.kai" exportId="xqon9ttxbt"/>
+      <exportMap element="p.f5.brandt" exportId="xp6iwrktzt"/>
+      <exportMap element="p.albers" exportId="xkgpa7hhfd"/>
+      <exportMap element="p.engel" exportId="xnocz0kj5a"/>
+      <exportMap element="p.winter" exportId="xk77tr4i41"/>
+      <exportMap element="p.k.emil" exportId="xy6i3udg54"/>
+      <exportMap element="p.k.finn" exportId="xdrwcupiiv"/>
+      <exportMap element="p.k.jonas" exportId="xi8md2np5n"/>
+      <exportMap element="p.k.leon" exportId="xxzlu1fy4q"/>
+      <exportMap element="p.k.tim" exportId="xvhzjx2wdb"/>
+      <exportMap element="a.bruno" exportId="xrh97kf7to"/>
+      <exportMap exportId="xy8upnobr1">
+        <element xsi:type="facts:Organisation" href="../gemeinsam/register.xmi#o.gesamtschule"/>
+      </exportMap>
+      <exportMap exportId="xyboek0b61">
+        <element xsi:type="facts:Organisation" href="../gemeinsam/register.xmi#o.sportverein"/>
+      </exportMap>
+      <exportMap exportId="xrgrl6kd67">
+        <element xsi:type="facts:Organisation" href="../gemeinsam/register.xmi#o.jugendzentrum"/>
+      </exportMap>
+      <exportMap exportId="xrhdeaj5qh">
+        <element xsi:type="facts:Organisation" href="../gemeinsam/register.xmi#o.jugendamt"/>
+      </exportMap>
+      <exportMap element="r.sabine.noah" exportId="x9fui15x79"/>
+      <exportMap element="ep.sabine.noah" exportId="x2q8wpfgaa"/>
+      <exportMap element="r.tobias.noah" exportId="xzu7dhe502"/>
+      <exportMap element="ep.tobias.noah" exportId="xwx4t9audh"/>
+      <exportMap element="r.nina.noah" exportId="x5bw3j9w9y"/>
+      <exportMap element="ep.nina.noah" exportId="xvqszlor8s"/>
+      <exportMap element="r.noah.omi" exportId="xhw6ti7a68"/>
+      <exportMap element="ep.noah.omi" exportId="xrimpw2pwu"/>
+      <exportMap element="r.claudia.noah" exportId="xrjqxbii1m"/>
+      <exportMap element="ep.claudia.noah" exportId="xpvtyhaftg"/>
+      <exportMap element="r.ines.noah" exportId="xhuds4rjzd"/>
+      <exportMap element="ep.ines.noah" exportId="xdsxpi4evy"/>
+      <exportMap element="r.noah.ben" exportId="xnzwtuua9m"/>
+      <exportMap element="ep.noah.ben" exportId="xnftqto18k"/>
+      <exportMap element="r.noah.bruno" exportId="xccjyfwl1w"/>
+      <exportMap element="ep.noah.bruno" exportId="xispa03cmn"/>
+      <exportMap element="r.noah.mo" exportId="x909qs7zsl"/>
+      <exportMap element="ep.noah.mo" exportId="x5tjlj9vv2"/>
+      <exportMap element="r.marco.noah" exportId="x0gyc5gw05"/>
+      <exportMap element="ep.marco.noah" exportId="xnqsg3ojpc"/>
+      <exportMap element="r.petersen.noah" exportId="xj598p6jj1"/>
+      <exportMap element="ep.petersen.noah" exportId="x6b8q5fkv5"/>
+      <exportMap element="r.noah.kai" exportId="xjxohftfab"/>
+      <exportMap element="ep.noah.kai" exportId="x905zqayd1"/>
+      <exportMap element="r.brandt.noah" exportId="xgdlnxo7ig"/>
+      <exportMap element="ep.brandt.noah" exportId="xre9ckjmcp"/>
+      <exportMap element="r.albers.noah" exportId="xhccdratvo"/>
+      <exportMap element="ep.albers.noah" exportId="x7253we832"/>
+      <exportMap element="r.engel.noah" exportId="x0p5dhwqza"/>
+      <exportMap element="ep.engel.noah" exportId="xau5y6bfri"/>
+      <exportMap element="r.winter.noah" exportId="xfu3203i81"/>
+      <exportMap element="ep.winter.noah" exportId="xjfwr1zisl"/>
+      <exportMap element="r.noah.gesamtschule" exportId="xqr7ia15zw"/>
+      <exportMap element="ep.noah.gesamtschule" exportId="xnkxpli8uu"/>
+      <exportMap element="r.noah.tsv" exportId="xdi8loxlfq"/>
+      <exportMap element="ep.noah.tsv" exportId="x0ro4vd7xk"/>
+      <exportMap element="r.noah.jz" exportId="xjg96ny15n"/>
+      <exportMap element="ep.noah.jz" exportId="xzo5vgt7ch"/>
+      <exportMap element="r.noah.jugendamt" exportId="x4ybgk86q4"/>
+      <exportMap element="ep.noah.jugendamt" exportId="xap5pcwdvr"/>
+      <exportMap element="r.kl.emil.noah" exportId="x6qti0zect"/>
+      <exportMap element="ep.kl.emil.noah" exportId="xibhchj21j"/>
+      <exportMap element="r.kl.finn.noah" exportId="x35btaxwan"/>
+      <exportMap element="ep.kl.finn.noah" exportId="xcv4705ndk"/>
+      <exportMap element="r.kl.jonas.noah" exportId="xyfwa3hwlj"/>
+      <exportMap element="ep.kl.jonas.noah" exportId="xkuwt270op"/>
+      <exportMap element="r.kl.leon.noah" exportId="xkp3w42cab"/>
+      <exportMap element="ep.kl.leon.noah" exportId="xk2fhlmk3k"/>
+      <exportMap element="r.kl.tim.noah" exportId="xebjwj27nn"/>
+      <exportMap element="ep.kl.tim.noah" exportId="xvags3uclz"/>
+      <exportMap element="src.f5.hpg7" exportId="xtb3o5v3hn"/>
+      <exportMap element="src.f5.nwk4" exportId="xx2sb6nhlg"/>
+      <exportMap element="a.noah.vn" exportId="xcempqwxma"/>
+      <exportMap element="a.noah.gi" exportId="x3d5db9ssx"/>
+      <exportMap element="a.sabine.vn" exportId="xh36hcw3yj"/>
+      <exportMap element="a.sabine.gi" exportId="x08qy9x28u"/>
+      <exportMap element="a.tobias.vn" exportId="xdx6esocwt"/>
+      <exportMap element="a.tobias.gi" exportId="xsbu9oj9gg"/>
+      <exportMap element="a.nina.vn" exportId="xrx1xciegz"/>
+      <exportMap element="a.nina.gi" exportId="xm9m0y6y2p"/>
+      <exportMap element="a.erika.vn" exportId="x4h2ovwuot"/>
+      <exportMap element="a.erika.gi" exportId="x68tekwql3"/>
+      <exportMap element="a.claudia.vn" exportId="xoqd6sllm5"/>
+      <exportMap element="a.claudia.gi" exportId="xzirfhxh0q"/>
+      <exportMap element="a.ines.vn" exportId="x1i0pbg6jw"/>
+      <exportMap element="a.ines.gi" exportId="xjkjybub85"/>
+      <exportMap element="a.ben.vn" exportId="xzd8gqzczx"/>
+      <exportMap element="a.ben.gi" exportId="xncd05chjt"/>
+      <exportMap element="a.bruno.name" exportId="xy8ul0cpcj"/>
+      <exportMap element="a.mo.vn" exportId="xwtxb1j9rb"/>
+      <exportMap element="a.mo.gi" exportId="x6vqnixo1i"/>
+      <exportMap element="a.f5.marco.vn" exportId="x2cea06xmj"/>
+      <exportMap element="a.f5.marco.gi" exportId="x4z2vccpq6"/>
+      <exportMap element="a.f5.petersen.vn" exportId="xop43kdk0l"/>
+      <exportMap element="a.f5.petersen.gi" exportId="xpdvaddfs4"/>
+      <exportMap element="a.f5.kai.vn" exportId="xmi1d0sqzz"/>
+      <exportMap element="a.f5.kai.gi" exportId="xxer87f0pg"/>
+      <exportMap element="a.f5.brandt.vn" exportId="x2aod7uf0p"/>
+      <exportMap element="a.f5.brandt.gi" exportId="xuk7nmyj5u"/>
+      <exportMap element="a.albers.vn" exportId="x5qx5dcqo7"/>
+      <exportMap element="a.albers.gi" exportId="xazr6r1o94"/>
+      <exportMap element="a.engel.vn" exportId="x5l43onn2j"/>
+      <exportMap element="a.engel.gi" exportId="xy0z1b6bit"/>
+      <exportMap element="a.winter.vn" exportId="xp84wxxbgv"/>
+      <exportMap element="a.winter.gi" exportId="xofalsgpeo"/>
+      <exportMap exportId="xj2l6drllm">
+        <element xsi:type="facts:Assertion" href="../gemeinsam/register.xmi#a.o.gesamtschule.name"/>
+      </exportMap>
+      <exportMap exportId="xj5z8kjlw6">
+        <element xsi:type="facts:Assertion" href="../gemeinsam/register.xmi#a.o.sportverein.name"/>
+      </exportMap>
+      <exportMap exportId="xqdxzqbdf6">
+        <element xsi:type="facts:Assertion" href="../gemeinsam/register.xmi#a.o.jz.name"/>
+      </exportMap>
+      <exportMap exportId="xmt3l7o5jm">
+        <element xsi:type="facts:Assertion" href="../gemeinsam/register.xmi#a.o.jugendamt.name"/>
+      </exportMap>
+      <exportMap element="a.k.emil.vn" exportId="x7fsycx3t4"/>
+      <exportMap element="a.k.emil.gi" exportId="xtrf1np4j4"/>
+      <exportMap element="a.k.finn.vn" exportId="xn5xg6toaa"/>
+      <exportMap element="a.k.finn.gi" exportId="xi62eiex12"/>
+      <exportMap element="a.k.jonas.vn" exportId="xln1qtm5iv"/>
+      <exportMap element="a.k.jonas.gi" exportId="xqb34gsaae"/>
+      <exportMap element="a.k.leon.vn" exportId="x62nsd4qrs"/>
+      <exportMap element="a.k.leon.gi" exportId="xobosvzn7f"/>
+      <exportMap element="a.k.tim.vn" exportId="x6gqa40mxd"/>
+      <exportMap element="a.k.tim.gi" exportId="x15zlxq6ko"/>
+      <exportMap element="q.sabine.noah.importance-vorlage" exportId="xz5x7lqw13"/>
+      <exportMap element="q.sabine.noah.radius-vorlage" exportId="xx8roi9q13"/>
+      <exportMap element="q.tobias.noah.importance-vorlage" exportId="xxfnhy28ei"/>
+      <exportMap element="q.tobias.noah.radius-vorlage" exportId="xt7tsmuw3e"/>
+      <exportMap element="q.noah.omi.importance-vorlage" exportId="xxz7dda6d9"/>
+      <exportMap element="q.noah.omi.radius-vorlage" exportId="xbb1a7lkip"/>
+      <exportMap element="q.claudia.noah.importance-vorlage" exportId="xgtf811jtm"/>
+      <exportMap element="q.claudia.noah.radius-vorlage" exportId="xewfutducu"/>
+      <exportMap element="q.ines.noah.importance-vorlage" exportId="x2xtrlxfsd"/>
+      <exportMap element="q.ines.noah.radius-vorlage" exportId="xpqvzdiia9"/>
+      <exportMap element="q.noah.ben.importance-vorlage" exportId="xfr0cxkzqs"/>
+      <exportMap element="q.noah.ben.radius-vorlage" exportId="xncv9umr1s"/>
+      <exportMap element="q.noah.bruno.importance-vorlage" exportId="xje66qlfye"/>
+      <exportMap element="q.noah.bruno.radius-vorlage" exportId="xc3kmpvwvu"/>
+      <exportMap element="q.noah.mo.importance-vorlage" exportId="xjrxeyxg3q"/>
+      <exportMap element="q.albers.noah.importance-vorlage" exportId="x4kr3fn0i6"/>
+      <exportMap element="q.albers.noah.radius-vorlage" exportId="xrj07r7syn"/>
+      <exportMap element="q.engel.noah.importance-vorlage" exportId="x8yx6uycwf"/>
+      <exportMap element="q.engel.noah.radius-vorlage" exportId="xcb34cpzfr"/>
+      <exportMap element="q.noah.tsv.importance-vorlage" exportId="x4h9nucg8f"/>
+      <exportMap element="q.noah.jz.importance-vorlage" exportId="xh8gwabbe5"/>
+      <exportMap element="q.kl.emil.noah.importance-vorlage" exportId="xob74e7kxr"/>
+      <exportMap element="q.kl.jonas.noah.importance-vorlage" exportId="x510k4r48f"/>
+      <exportMap element="goal.f5.oma" exportId="xngh8k28aa"/>
+      <exportMap element="goal.f5.papa" exportId="xvgmd5rngr"/>
+      <exportMap element="goal.f5.wut" exportId="xhbyuma033"/>
+      <exportMap element="goal.f5.freunde" exportId="xk6cjpe0f3"/>
+      <exportMap element="auftrag.f5.hpg7" exportId="xqakbzkb2k"/>
+      <exportMap element="auftrag.f5.hpg7.kontakte" exportId="xcq8agkxh5"/>
+      <exportMap element="auftrag.f5.hpg7.sechsmonate" exportId="xpcas8f8dy"/>
+      <exportMap element="e.geb.noah" exportId="x8veqbqs0w"/>
+    </packages>
+    <packages id="pa.f5.hpg7.roth" role="issued" audience="family" recipient="p.claudia" recipientLabel="Pflegefamilie Roth (Datei)" channel="file" legalGround="transferAuthority" legalBasisText="§ 64 Abs. 1 SGB VIII – Hilfeplanung (§ 36), Beteiligung der Pflegeperson (Beispiel)" issuedAt="2026-12-17T10:30" issuedBy="p.albers" expiresAt="2026-12-31" steps="auftrag.f5.hpg7.sechsmonate-2 auftrag.f5.hpg7.instrument" exportHash="3c30fa9d802673e12f24d2a7cf827040160aff74dec855f88f29bdcdc168f0eb" sourceHash="bdd6275fa378caf4f908eb31b6bc37606cca2f23cc8c2d2fd0de205512018563" hashAlgorithm="SHA-256" appVersion="diagram.social 2026-12" formatVersion="1" allowedOps="aussage notiz erhebung ziel zielStatus auftragStatus" content="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!--
+  Erfassungspaket (Auszug zum Ausfüllen) – erzeugt mit diagram.social 2026-12 am 2026-12-17T10:30.
+  Enthält nur, was die Schritte brauchen; IDs sind undurchsichtig. Ausfüllbar bis 2026-12-31.
+--&gt;
+&lt;casefile:Case xmlns:xmi=&quot;http://www.omg.org/XMI&quot; xmi:version=&quot;2.0&quot; xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot; xmlns:casefile=&quot;http://diagram.social/model/casefile/0.1&quot; xmlns:facts=&quot;http://diagram.social/model/facts/0.1&quot; xmlns:time=&quot;http://diagram.social/model/time/0.1&quot; id=&quot;xcyzf8fyqn&quot; title=&quot;Erfassungspaket&quot; mainPerson=&quot;x5nyhzgquv&quot;&gt;
+  &lt;kind href=&quot;../gemeinsam/codelisten.xmi#case.kind.package&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;x5nyhzgquv&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;xt862u80hq&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Person&quot; id=&quot;x90ljyh8lg&quot;/&gt;
+  &lt;subjects xsi:type=&quot;facts:Relationship&quot; id=&quot;xbvymetsmn&quot; source=&quot;x90ljyh8lg&quot; target=&quot;x5nyhzgquv&quot; directed=&quot;true&quot;&gt;
+    &lt;family href=&quot;../gemeinsam/codelisten.xmi#relf.parent&quot;/&gt;
+    &lt;episodes id=&quot;x0g4fhomju&quot;&gt;
+      &lt;validTime start=&quot;2014-05-12&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;type href=&quot;../gemeinsam/codelisten.xmi#rel.parent.biological&quot;/&gt;
+    &lt;/episodes&gt;
+  &lt;/subjects&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xa606c95o7&quot; subject=&quot;x5nyhzgquv&quot; value=&quot;Noah&quot;&gt;
+    &lt;validTime start=&quot;2014-05-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xg51c47ckz&quot; subject=&quot;x5nyhzgquv&quot;&gt;
+    &lt;validTime start=&quot;2014-05-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xffg4zpcl3&quot; subject=&quot;xt862u80hq&quot; value=&quot;Claudia&quot;&gt;
+    &lt;validTime start=&quot;1978-02-11&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xb53x61jfk&quot; subject=&quot;xt862u80hq&quot;&gt;
+    &lt;validTime start=&quot;1978-02-11&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.female&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;x50sl0dyoj&quot; subject=&quot;x90ljyh8lg&quot; value=&quot;Tobias&quot;&gt;
+    &lt;validTime start=&quot;1988-11-20&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.name.given&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Assertion&quot; id=&quot;xx4rbo0bg6&quot; subject=&quot;x90ljyh8lg&quot;&gt;
+    &lt;validTime start=&quot;1988-11-20&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;property href=&quot;../gemeinsam/codelisten.xmi#prop.gender.identity&quot;/&gt;
+    &lt;valueConcept href=&quot;../gemeinsam/codelisten.xmi#gender.male&quot;/&gt;
+  &lt;/statements&gt;
+  &lt;statements xsi:type=&quot;facts:Event&quot; id=&quot;xo4f5u2p99&quot;&gt;
+    &lt;validTime start=&quot;2014&quot; precision=&quot;year&quot;/&gt;
+    &lt;type href=&quot;../gemeinsam/codelisten.xmi#evt.birth&quot;/&gt;
+    &lt;participants actor=&quot;x5nyhzgquv&quot;&gt;
+      &lt;role href=&quot;../gemeinsam/codelisten.xmi#part.principal&quot;/&gt;
+    &lt;/participants&gt;
+  &lt;/statements&gt;
+  &lt;sources id=&quot;x8v7sw0vb5&quot; kind=&quot;selfReport&quot; title=&quot;Erfassung „Vorbereitung HPG 7“&quot; date=&quot;2026-12-17&quot; respondent=&quot;x5nyhzgquv&quot;/&gt;
+  &lt;goals id=&quot;x7hg3847sl&quot; title=&quot;Noah hat wieder Kontakt zu seiner Oma&quot;&gt;
+    &lt;validTime start=&quot;2025-05-21&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;due start=&quot;2025-11-30&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2025-10-19&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.achieved&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;goals id=&quot;xupx8o6wlx&quot; title=&quot;Noah besucht Papa monatlich und lernt seine Halbschwester kennen&quot; subject=&quot;xbvymetsmn&quot;&gt;
+    &lt;validTime start=&quot;2024-06-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2025-05-21&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.partly&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;goals id=&quot;xcky4yg74r&quot; title=&quot;Noah stoppt seine Wut, bevor etwas kaputtgeht (Pause-Karte)&quot; subject=&quot;x5nyhzgquv&quot;&gt;
+    &lt;validTime start=&quot;2025-11-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;due start=&quot;2026-05-05&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2026-05-05&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.achieved&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;goals id=&quot;xntc1qru0w&quot; title=&quot;Noah hat mindestens einen festen Freund in der Klasse&quot; subject=&quot;x5nyhzgquv&quot;&gt;
+    &lt;validTime start=&quot;2025-11-12&quot; endState=&quot;ongoing&quot;/&gt;
+    &lt;level href=&quot;../gemeinsam/codelisten.xmi#goalLevel.handlung&quot;/&gt;
+    &lt;due start=&quot;2026-07-15&quot;/&gt;
+    &lt;statusHistory&gt;
+      &lt;validTime start=&quot;2026-06-15&quot; endState=&quot;ongoing&quot;/&gt;
+      &lt;status href=&quot;../gemeinsam/codelisten.xmi#goal.achieved&quot;/&gt;
+    &lt;/statusHistory&gt;
+  &lt;/goals&gt;
+  &lt;captureOrders id=&quot;xott6ghuca&quot; title=&quot;Vorbereitung HPG 7&quot; purpose=&quot;meetingPrep&quot; asOf=&quot;2026-12-17&quot; subject=&quot;x5nyhzgquv&quot; respondent=&quot;x5nyhzgquv&quot; source=&quot;x8v7sw0vb5&quot; variant=&quot;caregiver&quot; audience=&quot;family&quot; status=&quot;open&quot;&gt;
+    &lt;guide href=&quot;../gemeinsam/leitfaeden.xmi#lf.hpg.v1&quot;/&gt;
+    &lt;steps id=&quot;xf64xy9xrn&quot; kind=&quot;goals&quot; title=&quot;Ziele für Noah – Sicht von Claudia&quot; respondent=&quot;xt862u80hq&quot; forSubjects=&quot;x5nyhzgquv&quot; status=&quot;open&quot;&gt;
+      &lt;topic href=&quot;../gemeinsam/leitfaeden.xmi#th.sechsMonate&quot;/&gt;
+    &lt;/steps&gt;
+    &lt;steps id=&quot;xbddu1aare&quot; kind=&quot;instrument&quot; title=&quot;Lebensbereiche – Fremdeinschätzung durch Claudia&quot; respondent=&quot;xt862u80hq&quot; status=&quot;open&quot;&gt;
+      &lt;instrument href=&quot;../gemeinsam/instrumente.xmi#inst.lebensbereiche.v2&quot;/&gt;
+    &lt;/steps&gt;
+    &lt;packages id=&quot;x39aphez72&quot; role=&quot;manifest&quot; audience=&quot;family&quot; recipientLabel=&quot;Herrn Albers&quot; channel=&quot;file&quot; issuedAt=&quot;2026-12-17T10:30&quot; expiresAt=&quot;2026-12-31&quot; steps=&quot;xf64xy9xrn xbddu1aare&quot; scope=&quot;&quot; sourceHash=&quot;bdd6275fa378caf4f908eb31b6bc37606cca2f23cc8c2d2fd0de205512018563&quot; hashAlgorithm=&quot;SHA-256&quot; appVersion=&quot;diagram.social 2026-12&quot; formatVersion=&quot;1&quot; allowedOps=&quot;aussage notiz erhebung ziel zielStatus auftragStatus&quot;/&gt;
+  &lt;/captureOrders&gt;
+&lt;/casefile:Case&gt;
+">
+      <scope>Schritte: Ziele für Noah – Sicht von Claudia, Lebensbereiche – Fremdeinschätzung durch Claudia</scope>
+      <scope>Personen: Noah, Claudia, Tobias</scope>
+      <scope>Beziehungen: 1</scope>
+      <scope>Einordnungen (Vorlage): 0</scope>
+      <scope>Ziele: 4</scope>
+      <scope>gekappte Verweise: Goal.subject, Goal.parent</scope>
+      <exportMap element="fall05" exportId="xcyzf8fyqn"/>
+      <exportMap element="p.noah" exportId="x5nyhzgquv"/>
+      <exportMap element="p.claudia" exportId="xt862u80hq"/>
+      <exportMap element="p.tobias" exportId="x90ljyh8lg"/>
+      <exportMap element="r.tobias.noah" exportId="xbvymetsmn"/>
+      <exportMap element="ep.tobias.noah" exportId="x0g4fhomju"/>
+      <exportMap element="src.f5.hpg7" exportId="x8v7sw0vb5"/>
+      <exportMap element="a.noah.vn" exportId="xa606c95o7"/>
+      <exportMap element="a.noah.gi" exportId="xg51c47ckz"/>
+      <exportMap element="a.claudia.vn" exportId="xffg4zpcl3"/>
+      <exportMap element="a.claudia.gi" exportId="xb53x61jfk"/>
+      <exportMap element="a.tobias.vn" exportId="x50sl0dyoj"/>
+      <exportMap element="a.tobias.gi" exportId="xx4rbo0bg6"/>
+      <exportMap element="goal.f5.oma" exportId="x7hg3847sl"/>
+      <exportMap element="goal.f5.papa" exportId="xupx8o6wlx"/>
+      <exportMap element="goal.f5.wut" exportId="xcky4yg74r"/>
+      <exportMap element="goal.f5.freunde" exportId="xntc1qru0w"/>
+      <exportMap element="auftrag.f5.hpg7" exportId="xott6ghuca"/>
+      <exportMap element="auftrag.f5.hpg7.sechsmonate-2" exportId="xf64xy9xrn"/>
+      <exportMap element="auftrag.f5.hpg7.instrument" exportId="xbddu1aare"/>
+      <exportMap element="e.geb.noah" exportId="xo4f5u2p99"/>
+    </packages>
+  </captureOrders>
+  <!-- END gen-beispiele.mjs -->
 </casefile:Case>

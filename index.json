@@ -28,6 +28,10 @@
       "titel": "Vorgaben (Qualitätshandbuch, versioniert)"
     },
     {
+      "datei": "daten/gemeinsam/leitfaeden.xmi",
+      "titel": "Leitfäden für die geführte Erfassung (Themen, Texte, Vorlagen; Fassungen „Das bin ich“, „So sehe ich …“, „Fachliche Sicht“)"
+    },
+    {
       "datei": "symbole/katalog.xmi",
       "titel": "Symbolkatalog (Glyphen, Slots, Aspekte, Profile)"
     }

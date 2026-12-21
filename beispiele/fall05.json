@@ -1,0 +1,29 @@
+{
+  "titel": "Fall 05: Vorbereitung HPG 7 (erfundene Daten)",
+  "pakete": [
+    {
+      "titel": "Paket an Noah (Netzwerkkarte, Meine Ziele)",
+      "datei": "beispiele/fall05-paket-noah.xmi.enc",
+      "link": "beispiele/fall05-paket-noah.link.txt",
+      "passwort": "beispiel-noah-hpg7",
+      "ablauf": "2026-12-31",
+      "paketId": "pa.f5.hpg7.noah"
+    },
+    {
+      "titel": "Paket an die Pflegefamilie (Ziele aus Sicht Claudia, Lebensbereiche)",
+      "datei": "beispiele/fall05-paket-pflegefamilie.xmi.enc",
+      "passwort": "beispiel-roth-hpg7",
+      "ablauf": "2026-12-31",
+      "paketId": "pa.f5.hpg7.roth"
+    }
+  ],
+  "antwort": {
+    "titel": "Antwort von Noah (mit Konflikt: Frau Petersen)",
+    "datei": "beispiele/fall05-antwort-noah.xmi.enc",
+    "unverschluesselt": "beispiele/fall05-antwort-noah.xmi",
+    "passwort": "beispiel-noah-hpg7",
+    "auftrag": "auftrag.f5.hpg7",
+    "paket": "pa.f5.hpg7.noah"
+  },
+  "hinweis": "Öffentliche Beispiele: Passwörter stehen absichtlich dabei."
+}

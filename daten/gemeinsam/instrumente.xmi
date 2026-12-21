@@ -27,6 +27,7 @@
       kind="ratingScale" license="Beispielinstrument des Projekts" derivedFrom="inst.lebensbereiche.v1"
       scheduleProfile="Aufnahme, alle 6 Monate (Hilfeplanfortschreibung), Abschluss">
     <validTime start="2025-01-01" endState="ongoing"/>
+    <comparableWith>inst.lebensbereiche.jugend</comparableWith>
     <dimensions id="lb2.wohnen" code="wohnen" label="Wohnen und Alltag" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
     <dimensions id="lb2.familie" code="familie" label="Familie und Beziehungen" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
     <dimensions id="lb2.schule" code="schule" label="Schule/Ausbildung" scaleMin="1" scaleMax="10" polarity="higherIsBetter"/>
@@ -113,4 +114,384 @@
       <scaleLabels>wird abgelehnt, keine Wahl</scaleLabels><scaleLabels>eine einseitige Wahl</scaleLabels><scaleLabels>ein gegenseitiger Freund</scaleLabels><scaleLabels>zwei gegenseitige Freunde</scaleLabels><scaleLabels>fest in einer Gruppe</scaleLabels>
     </dimensions>
   </instruments>
+  <!-- BEGIN gen_leitfaeden.py: Leitfragen und Jugendskala (nicht von Hand ändern) -->
+
+  <!-- Jugendfassung der Lebensbereiche-Skala: 5 Stufen, gleiche Dimensions-Codes wie die 10er-Skala (Entscheidung 16.1 Nr. 12).
+       Verglichen wird über den code als Anteil der Spanne – gekennzeichnet, nie stillschweigend umgerechnet. -->
+  <instruments id="inst.lebensbereiche.jugend.v1" title="Lebensbereiche – Jugendfassung (5 Stufen)" canonicalId="inst.lebensbereiche.jugend" version="1"
+      kind="ratingScale" license="Beispielinstrument des Projekts" scheduleProfile="mit dem Leitfaden „Das bin ich“ vor dem Hilfeplangespräch">
+    <validTime start="2026-01-01" endState="ongoing"/>
+    <comparableWith>inst.lebensbereiche</comparableWith>
+    <dimensions id="lbj.wohnen" code="wohnen" label="Wohnen und Alltag" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.familie" code="familie" label="Familie und Beziehungen" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.schule" code="schule" label="Schule/Ausbildung" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.gesundheit" code="gesundheit" label="Gesundheit" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.gefuehle" code="gefuehle" label="Gefühle und Wohlbefinden" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.freunde" code="freunde" label="Freundschaften und Freizeit" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.sicherheit" code="sicherheit" label="Sicherheit" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.selbst" code="selbst" label="Selbstständigkeit" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+    <dimensions id="lbj.digital" code="digital" label="Digitales Leben und Medien" scaleMin="1" scaleMax="5" polarity="higherIsBetter">
+      <scaleLabels>Sehr schwierig</scaleLabels><scaleLabels>Eher schwierig</scaleLabels><scaleLabels>Okay</scaleLabels><scaleLabels>Eher gut</scaleLabels><scaleLabels>Sehr gut</scaleLabels>
+    </dimensions>
+  </instruments>
+
+  <instruments id="inst.hpg.dasbinich.v1" title="Mein Hilfeplangespräch – Das bin ich (Leitfragen)" canonicalId="inst.hpg.leitfragen" version="1" variant="self"
+      kind="questionnaire" license="Beispielinstrument des Projekts; Leitfragen nach dem Vorbild „Mein Hilfeplangespräch – Das bin ich“"
+      scheduleProfile="vor dem Hilfeplangespräch (Leitfaden „Das bin ich“)">
+    <validTime start="2026-01-01" endState="ongoing"/>
+    <dimensions id="hpg.s.familie" code="familie" label="Meine Familie">
+      <items id="hpg.s.familie.1" code="familie.1" text="Wer gehört zu meiner Familie?" answerKind="text"/>
+      <items id="hpg.s.familie.2" code="familie.2" text="Mit wem lebe ich zusammen?" answerKind="text"/>
+      <items id="hpg.s.familie.3" code="familie.3" text="Wer fehlt mir?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.erleben" code="erleben" label="So erlebe ich meine Familie">
+      <items id="hpg.s.erleben.1" code="erleben.1" text="Wer steht wem nahe?" answerKind="text"/>
+      <items id="hpg.s.erleben.2" code="erleben.2" text="Wo gibt es Streit oder Abstand?" answerKind="text"/>
+      <items id="hpg.s.erleben.3" code="erleben.3" text="Was soll anders werden?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.weg" code="weg" label="Mein Weg bisher">
+      <items id="hpg.s.weg.1" code="weg.1" text="Was war wichtig in meinem Leben?" answerKind="text"/>
+      <items id="hpg.s.weg.2" code="weg.2" text="Was war schön, was war schwer?" answerKind="text"/>
+      <items id="hpg.s.weg.3" code="weg.3" text="Was hat sich seit dem letzten Gespräch verändert?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.wohnen" code="wohnen" label="Wohnen und Alltag">
+      <items id="hpg.s.wohnen.1" code="wohnen.1" text="Wie geht es mir da, wo ich wohne?" answerKind="text"/>
+      <items id="hpg.s.wohnen.2" code="wohnen.2" text="Wo bin ich gerne, wo nicht?" answerKind="text"/>
+      <items id="hpg.s.wohnen.3" code="wohnen.3" text="Was würde ich gerne verändern?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.freizeit" code="freizeit" label="Freizeit">
+      <items id="hpg.s.freizeit.1" code="freizeit.1" text="Was mache ich gerne?" answerKind="text"/>
+      <items id="hpg.s.freizeit.2" code="freizeit.2" text="Was möchte ich ausprobieren?" answerKind="text"/>
+      <items id="hpg.s.freizeit.3" code="freizeit.3" text="Was würde ich gerne verändern?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.gesundheit" code="gesundheit" label="Gesundheit">
+      <items id="hpg.s.gesundheit.1" code="gesundheit.1" text="Wie geht es mir körperlich und seelisch?" answerKind="text"/>
+      <items id="hpg.s.gesundheit.2" code="gesundheit.2" text="Was tut mir gut?" answerKind="text"/>
+      <items id="hpg.s.gesundheit.3" code="gesundheit.3" text="Wobei brauche ich Unterstützung?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.schule" code="schule" label="Schule / Arbeit">
+      <items id="hpg.s.schule.1" code="schule.1" text="Was läuft gut?" answerKind="text"/>
+      <items id="hpg.s.schule.2" code="schule.2" text="Was fällt mir schwer?" answerKind="text"/>
+      <items id="hpg.s.schule.3" code="schule.3" text="Was möchte ich erreichen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.belastungen" code="belastungen" label="Belastungen">
+      <items id="hpg.s.belastungen.1" code="belastungen.1" text="Was beschäftigt mich gerade?" answerKind="text"/>
+      <items id="hpg.s.belastungen.2" code="belastungen.2" text="Was ist schwierig für mich?" answerKind="text"/>
+      <items id="hpg.s.belastungen.3" code="belastungen.3" text="Was würde mir helfen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.freude" code="freude" label="Das macht mir Freude">
+      <items id="hpg.s.freude.1" code="freude.1" text="Was macht mich glücklich?" answerKind="text"/>
+      <items id="hpg.s.freude.2" code="freude.2" text="Was gibt mir Kraft?" answerKind="text"/>
+      <items id="hpg.s.freude.3" code="freude.3" text="Worauf bin ich stolz?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.kontakte" code="kontakte" label="Soziale Kontakte">
+      <items id="hpg.s.kontakte.1" code="kontakte.1" text="Welche Menschen sind mir wichtig?" answerKind="text"/>
+      <items id="hpg.s.kontakte.2" code="kontakte.2" text="Mit wem kann ich reden?" answerKind="text"/>
+      <items id="hpg.s.kontakte.3" code="kontakte.3" text="Wer unterstützt mich?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.aufgaben" code="aufgaben" label="Behörden &amp; offene Aufgaben">
+      <items id="hpg.s.aufgaben.1" code="aufgaben.1" text="Welche Briefe, Anträge oder Termine sind offen?" answerKind="text"/>
+      <items id="hpg.s.aufgaben.2" code="aufgaben.2" text="Auf welche Antworten warte ich?" answerKind="text"/>
+      <items id="hpg.s.aufgaben.3" code="aufgaben.3" text="Was muss noch geklärt werden?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.staerken" code="staerken" label="Meine Stärken">
+      <items id="hpg.s.staerken.1" code="staerken.1" text="Was kann ich gut?" answerKind="text"/>
+      <items id="hpg.s.staerken.2" code="staerken.2" text="Was hilft mir, wenn es schwierig wird?" answerKind="text"/>
+      <items id="hpg.s.staerken.3" code="staerken.3" text="Worauf bin ich stolz?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.selbst" code="selbst" label="Das schaffe ich selbst">
+      <items id="hpg.s.selbst.1" code="selbst.1" text="Was kann ich selbst tun oder erledigen?" answerKind="text"/>
+      <items id="hpg.s.selbst.2" code="selbst.2" text="Was gelingt mir schon gut?" answerKind="text"/>
+      <items id="hpg.s.selbst.3" code="selbst.3" text="Was ist mein nächster Schritt?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.hilfe" code="hilfe" label="Dabei wünsche ich mir Hilfe">
+      <items id="hpg.s.hilfe.1" code="hilfe.1" text="Wobei brauche ich Unterstützung?" answerKind="text"/>
+      <items id="hpg.s.hilfe.2" code="hilfe.2" text="Welche Hilfe würde mir guttun?" answerKind="text"/>
+      <items id="hpg.s.hilfe.3" code="hilfe.3" text="Wer kann mich unterstützen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.bisherigeZiele" code="bisherigeZiele" label="Meine bisherigen Ziele">
+      <items id="hpg.s.bisherigeZiele.1" code="bisherigeZiele.1" text="Was habe ich geschafft?" answerKind="text"/>
+      <items id="hpg.s.bisherigeZiele.2" code="bisherigeZiele.2" text="Was war schwer?" answerKind="text"/>
+      <items id="hpg.s.bisherigeZiele.3" code="bisherigeZiele.3" text="Soll das Ziel bleiben?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.sechsMonate" code="sechsMonate" label="In 6 Monaten">
+      <items id="hpg.s.sechsMonate.1" code="sechsMonate.1" text="Was möchte ich erreicht haben?" answerKind="text"/>
+      <items id="hpg.s.sechsMonate.2" code="sechsMonate.2" text="Was möchte ich verändern?" answerKind="text"/>
+      <items id="hpg.s.sechsMonate.3" code="sechsMonate.3" text="Was ist mein erster Schritt?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.einJahr" code="einJahr" label="In 1 Jahr">
+      <items id="hpg.s.einJahr.1" code="einJahr.1" text="Wie möchte ich leben?" answerKind="text"/>
+      <items id="hpg.s.einJahr.2" code="einJahr.2" text="Was möchte ich gelernt oder geschafft haben?" answerKind="text"/>
+      <items id="hpg.s.einJahr.3" code="einJahr.3" text="Wer oder was kann mich unterstützen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.fuenfJahre" code="fuenfJahre" label="In 5 Jahren">
+      <items id="hpg.s.fuenfJahre.1" code="fuenfJahre.1" text="Wie stelle ich mir mein Leben vor?" answerKind="text"/>
+      <items id="hpg.s.fuenfJahre.2" code="fuenfJahre.2" text="Wo möchte ich stehen?" answerKind="text"/>
+      <items id="hpg.s.fuenfJahre.3" code="fuenfJahre.3" text="Was wünsche ich mir für meine Zukunft?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.hpg" code="hpg" label="Das möchte ich im Hilfeplangespräch besprechen">
+      <items id="hpg.s.hpg.1" code="hpg.1" text="Das läuft in meinem Leben gut:" answerKind="text"/>
+      <items id="hpg.s.hpg.2" code="hpg.2" text="Dabei brauche ich Unterstützung:" answerKind="text"/>
+      <items id="hpg.s.hpg.3" code="hpg.3" text="Das möchte ich verändern:" answerKind="text"/>
+      <items id="hpg.s.hpg.4" code="hpg.4" text="Das wünsche ich mir von meinen Betreuerinnen und Betreuern:" answerKind="text"/>
+      <items id="hpg.s.hpg.5" code="hpg.5" text="Das ist mir besonders wichtig:" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.s.wunsch" code="wunsch" label="Mein wichtigster Wunsch für die nächste Zeit">
+      <items id="hpg.s.wunsch.1" code="wunsch.1" text="Mein wichtigster Wunsch:" answerKind="text"/>
+      <items id="hpg.s.wunsch.2" code="wunsch.2" text="Daran möchte ich als Nächstes arbeiten:" answerKind="text"/>
+    </dimensions>
+  </instruments>
+
+  <instruments id="inst.hpg.soseheich.v1" title="Mein Hilfeplangespräch – So sehe ich … (Leitfragen für Bezugspersonen)" canonicalId="inst.hpg.leitfragen" version="1" variant="caregiver"
+      kind="questionnaire" license="Beispielinstrument des Projekts; Leitfragen nach dem Vorbild „Mein Hilfeplangespräch – Das bin ich“"
+      scheduleProfile="vor dem Hilfeplangespräch (Leitfaden „Das bin ich“)">
+    <validTime start="2026-01-01" endState="ongoing"/>
+    <dimensions id="hpg.c.familie" code="familie" label="Die Familie von {name}">
+      <items id="hpg.c.familie.1" code="familie.1" text="Wer gehört aus Ihrer Sicht zur Familie von {name}?" answerKind="text"/>
+      <items id="hpg.c.familie.2" code="familie.2" text="Mit wem lebt {name} zusammen?" answerKind="text"/>
+      <items id="hpg.c.familie.3" code="familie.3" text="Wen vermisst {name}?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.erleben" code="erleben" label="So erlebt {name} die Familie – aus Ihrer Sicht">
+      <items id="hpg.c.erleben.1" code="erleben.1" text="Wer steht in der Familie wem nahe?" answerKind="text"/>
+      <items id="hpg.c.erleben.2" code="erleben.2" text="Wo gibt es Streit oder Abstand?" answerKind="text"/>
+      <items id="hpg.c.erleben.3" code="erleben.3" text="Was sollte sich aus Ihrer Sicht ändern?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.weg" code="weg" label="Der bisherige Weg von {name}">
+      <items id="hpg.c.weg.1" code="weg.1" text="Was war im Leben von {name} bisher wichtig?" answerKind="text"/>
+      <items id="hpg.c.weg.2" code="weg.2" text="Was war schön, was war schwer?" answerKind="text"/>
+      <items id="hpg.c.weg.3" code="weg.3" text="Was hat sich seit dem letzten Gespräch verändert?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.wohnen" code="wohnen" label="Wohnen und Alltag">
+      <items id="hpg.c.wohnen.1" code="wohnen.1" text="Wie geht es {name} dort, wo {name} wohnt?" answerKind="text"/>
+      <items id="hpg.c.wohnen.2" code="wohnen.2" text="Wo ist {name} gerne, wo nicht?" answerKind="text"/>
+      <items id="hpg.c.wohnen.3" code="wohnen.3" text="Was würden Sie gerne verändern?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.freizeit" code="freizeit" label="Freizeit">
+      <items id="hpg.c.freizeit.1" code="freizeit.1" text="Was macht {name} gerne?" answerKind="text"/>
+      <items id="hpg.c.freizeit.2" code="freizeit.2" text="Was möchte {name} ausprobieren?" answerKind="text"/>
+      <items id="hpg.c.freizeit.3" code="freizeit.3" text="Was würden Sie gerne verändern?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.gesundheit" code="gesundheit" label="Gesundheit">
+      <items id="hpg.c.gesundheit.1" code="gesundheit.1" text="Wie geht es {name} körperlich und seelisch?" answerKind="text"/>
+      <items id="hpg.c.gesundheit.2" code="gesundheit.2" text="Was tut {name} gut?" answerKind="text"/>
+      <items id="hpg.c.gesundheit.3" code="gesundheit.3" text="Wobei braucht {name} Unterstützung?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.schule" code="schule" label="Schule / Arbeit">
+      <items id="hpg.c.schule.1" code="schule.1" text="Was läuft in Schule oder Arbeit gut?" answerKind="text"/>
+      <items id="hpg.c.schule.2" code="schule.2" text="Was fällt {name} schwer?" answerKind="text"/>
+      <items id="hpg.c.schule.3" code="schule.3" text="Was möchte {name} erreichen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.belastungen" code="belastungen" label="Belastungen">
+      <items id="hpg.c.belastungen.1" code="belastungen.1" text="Was beschäftigt {name} gerade?" answerKind="text"/>
+      <items id="hpg.c.belastungen.2" code="belastungen.2" text="Was ist für {name} schwierig?" answerKind="text"/>
+      <items id="hpg.c.belastungen.3" code="belastungen.3" text="Was würde {name} helfen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.freude" code="freude" label="Das macht {name} Freude">
+      <items id="hpg.c.freude.1" code="freude.1" text="Was macht {name} glücklich?" answerKind="text"/>
+      <items id="hpg.c.freude.2" code="freude.2" text="Was gibt {name} Kraft?" answerKind="text"/>
+      <items id="hpg.c.freude.3" code="freude.3" text="Worauf ist {name} stolz?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.kontakte" code="kontakte" label="Soziale Kontakte">
+      <items id="hpg.c.kontakte.1" code="kontakte.1" text="Welche Menschen sind {name} wichtig?" answerKind="text"/>
+      <items id="hpg.c.kontakte.2" code="kontakte.2" text="Mit wem kann {name} reden?" answerKind="text"/>
+      <items id="hpg.c.kontakte.3" code="kontakte.3" text="Wer unterstützt {name}?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.aufgaben" code="aufgaben" label="Behörden &amp; offene Aufgaben">
+      <items id="hpg.c.aufgaben.1" code="aufgaben.1" text="Welche Briefe, Anträge oder Termine sind für {name} offen?" answerKind="text"/>
+      <items id="hpg.c.aufgaben.2" code="aufgaben.2" text="Auf welche Antworten warten Sie?" answerKind="text"/>
+      <items id="hpg.c.aufgaben.3" code="aufgaben.3" text="Was muss noch geklärt werden?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.staerken" code="staerken" label="Die Stärken von {name}">
+      <items id="hpg.c.staerken.1" code="staerken.1" text="Was kann {name} gut?" answerKind="text"/>
+      <items id="hpg.c.staerken.2" code="staerken.2" text="Was hilft {name}, wenn es schwierig wird?" answerKind="text"/>
+      <items id="hpg.c.staerken.3" code="staerken.3" text="Worauf ist {name} stolz?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.selbst" code="selbst" label="Das schafft {name} selbst">
+      <items id="hpg.c.selbst.1" code="selbst.1" text="Was kann {name} selbst tun oder erledigen?" answerKind="text"/>
+      <items id="hpg.c.selbst.2" code="selbst.2" text="Was gelingt {name} schon gut?" answerKind="text"/>
+      <items id="hpg.c.selbst.3" code="selbst.3" text="Was ist der nächste Schritt?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.hilfe" code="hilfe" label="Dabei braucht {name} Hilfe">
+      <items id="hpg.c.hilfe.1" code="hilfe.1" text="Wobei braucht {name} Unterstützung?" answerKind="text"/>
+      <items id="hpg.c.hilfe.2" code="hilfe.2" text="Welche Hilfe würde {name} guttun?" answerKind="text"/>
+      <items id="hpg.c.hilfe.3" code="hilfe.3" text="Wer kann {name} unterstützen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.bisherigeZiele" code="bisherigeZiele" label="Die bisherigen Ziele von {name}">
+      <items id="hpg.c.bisherigeZiele.1" code="bisherigeZiele.1" text="Was hat {name} geschafft?" answerKind="text"/>
+      <items id="hpg.c.bisherigeZiele.2" code="bisherigeZiele.2" text="Was war schwer?" answerKind="text"/>
+      <items id="hpg.c.bisherigeZiele.3" code="bisherigeZiele.3" text="Soll das Ziel bleiben?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.sechsMonate" code="sechsMonate" label="In 6 Monaten">
+      <items id="hpg.c.sechsMonate.1" code="sechsMonate.1" text="Was soll {name} in 6 Monaten erreicht haben?" answerKind="text"/>
+      <items id="hpg.c.sechsMonate.2" code="sechsMonate.2" text="Was soll sich verändern?" answerKind="text"/>
+      <items id="hpg.c.sechsMonate.3" code="sechsMonate.3" text="Was ist der erste Schritt?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.einJahr" code="einJahr" label="In 1 Jahr">
+      <items id="hpg.c.einJahr.1" code="einJahr.1" text="Wie soll {name} in einem Jahr leben?" answerKind="text"/>
+      <items id="hpg.c.einJahr.2" code="einJahr.2" text="Was soll {name} gelernt oder geschafft haben?" answerKind="text"/>
+      <items id="hpg.c.einJahr.3" code="einJahr.3" text="Wer oder was kann {name} unterstützen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.fuenfJahre" code="fuenfJahre" label="In 5 Jahren">
+      <items id="hpg.c.fuenfJahre.1" code="fuenfJahre.1" text="Wie stellen Sie sich das Leben von {name} in fünf Jahren vor?" answerKind="text"/>
+      <items id="hpg.c.fuenfJahre.2" code="fuenfJahre.2" text="Wo soll {name} stehen?" answerKind="text"/>
+      <items id="hpg.c.fuenfJahre.3" code="fuenfJahre.3" text="Was wünschen Sie {name} für die Zukunft?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.hpg" code="hpg" label="Das möchte ich im Hilfeplangespräch besprechen">
+      <items id="hpg.c.hpg.1" code="hpg.1" text="Das läuft im Leben von {name} gut:" answerKind="text"/>
+      <items id="hpg.c.hpg.2" code="hpg.2" text="Dabei braucht {name} Unterstützung:" answerKind="text"/>
+      <items id="hpg.c.hpg.3" code="hpg.3" text="Das sollte sich verändern:" answerKind="text"/>
+      <items id="hpg.c.hpg.4" code="hpg.4" text="Das wünsche ich mir von den Fachkräften:" answerKind="text"/>
+      <items id="hpg.c.hpg.5" code="hpg.5" text="Das ist mir besonders wichtig:" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.c.wunsch" code="wunsch" label="Der wichtigste Wunsch für die nächste Zeit">
+      <items id="hpg.c.wunsch.1" code="wunsch.1" text="Mein wichtigster Wunsch für {name}:" answerKind="text"/>
+      <items id="hpg.c.wunsch.2" code="wunsch.2" text="Daran sollte als Nächstes gearbeitet werden:" answerKind="text"/>
+    </dimensions>
+  </instruments>
+
+  <instruments id="inst.hpg.fachlich.v1" title="Hilfeplangespräch – Fachliche Sicht (Leitfragen)" canonicalId="inst.hpg.leitfragen" version="1" variant="professional"
+      kind="questionnaire" license="Beispielinstrument des Projekts; Leitfragen nach dem Vorbild „Mein Hilfeplangespräch – Das bin ich“"
+      scheduleProfile="vor dem Hilfeplangespräch (Leitfaden „Das bin ich“)">
+    <validTime start="2026-01-01" endState="ongoing"/>
+    <dimensions id="hpg.p.familie" code="familie" label="Familie und Haushalt">
+      <items id="hpg.p.familie.1" code="familie.1" text="Wer gehört zum Familiensystem (Herkunfts-, Pflege-, Stieffamilie)?" answerKind="text"/>
+      <items id="hpg.p.familie.2" code="familie.2" text="Wer lebt im Haushalt, seit wann?" answerKind="text"/>
+      <items id="hpg.p.familie.3" code="familie.3" text="Welche Bezugspersonen fehlen, welche Kontakte sind abgebrochen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.erleben" code="erleben" label="Familienstruktur: Nähe, Grenzen, Bündnisse">
+      <items id="hpg.p.erleben.1" code="erleben.1" text="Welche Subsysteme, Koalitionen und Bündnisse zeigen sich?" answerKind="text"/>
+      <items id="hpg.p.erleben.2" code="erleben.2" text="Wo bestehen Konflikte, starre oder diffuse Grenzen, Distanz?" answerKind="text"/>
+      <items id="hpg.p.erleben.3" code="erleben.3" text="Welche Veränderung im Familiensystem ist fachlich anzustreben?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.weg" code="weg" label="Biografie und Lebensereignisse">
+      <items id="hpg.p.weg.1" code="weg.1" text="Welche biografischen Ereignisse sind bedeutsam?" answerKind="text"/>
+      <items id="hpg.p.weg.2" code="weg.2" text="Welche Belastungen und Ressourcen zeigen sich im Verlauf?" answerKind="text"/>
+      <items id="hpg.p.weg.3" code="weg.3" text="Welche Veränderungen gab es seit der letzten Fortschreibung?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.wohnen" code="wohnen" label="Wohnen und Alltag: Versorgung, Wohnsituation, Sozialraum">
+      <items id="hpg.p.wohnen.1" code="wohnen.1" text="Wie ist die Wohn- und Versorgungssituation?" answerKind="text"/>
+      <items id="hpg.p.wohnen.2" code="wohnen.2" text="Welche Orte im Sozialraum sind bedeutsam (gern aufgesucht, gemieden)?" answerKind="text"/>
+      <items id="hpg.p.wohnen.3" code="wohnen.3" text="Welcher Veränderungsbedarf besteht?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.freizeit" code="freizeit" label="Freizeit: Interessen, Aktivitäten, Veränderungswünsche">
+      <items id="hpg.p.freizeit.1" code="freizeit.1" text="Welche Interessen und Aktivitäten hat {name}?" answerKind="text"/>
+      <items id="hpg.p.freizeit.2" code="freizeit.2" text="Welche neuen Angebote kommen in Betracht?" answerKind="text"/>
+      <items id="hpg.p.freizeit.3" code="freizeit.3" text="Welcher Veränderungsbedarf besteht?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.gesundheit" code="gesundheit" label="Gesundheit und Wohlbefinden">
+      <items id="hpg.p.gesundheit.1" code="gesundheit.1" text="Wie ist die körperliche und seelische Verfassung?" answerKind="text"/>
+      <items id="hpg.p.gesundheit.2" code="gesundheit.2" text="Welche Faktoren wirken stabilisierend?" answerKind="text"/>
+      <items id="hpg.p.gesundheit.3" code="gesundheit.3" text="Welcher Unterstützungsbedarf besteht (Behandlung, Therapie, Alltag)?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.schule" code="schule" label="Schule, Ausbildung, Arbeit">
+      <items id="hpg.p.schule.1" code="schule.1" text="Wie verläuft der Schul- oder Ausbildungsbesuch?" answerKind="text"/>
+      <items id="hpg.p.schule.2" code="schule.2" text="Wo zeigen sich Schwierigkeiten (Leistung, Verhalten, Anwesenheit)?" answerKind="text"/>
+      <items id="hpg.p.schule.3" code="schule.3" text="Welche Bildungsziele sind realistisch?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.belastungen" code="belastungen" label="Belastungen und Bewältigung">
+      <items id="hpg.p.belastungen.1" code="belastungen.1" text="Welche aktuellen Belastungen bestehen?" answerKind="text"/>
+      <items id="hpg.p.belastungen.2" code="belastungen.2" text="Welche Stressoren und Auslöser sind bekannt?" answerKind="text"/>
+      <items id="hpg.p.belastungen.3" code="belastungen.3" text="Welche Bewältigungsformen und Hilfen wirken?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.freude" code="freude" label="Ressourcen: Kraftquellen">
+      <items id="hpg.p.freude.1" code="freude.1" text="Welche Kraftquellen und positiven Erfahrungen sind erkennbar?" answerKind="text"/>
+      <items id="hpg.p.freude.2" code="freude.2" text="Was stärkt {name}?" answerKind="text"/>
+      <items id="hpg.p.freude.3" code="freude.3" text="Welche Erfolge sind zu würdigen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.kontakte" code="kontakte" label="Soziales Netzwerk">
+      <items id="hpg.p.kontakte.1" code="kontakte.1" text="Welche Personen sind im Netzwerk bedeutsam (Familie, Freundschaften, Schule, Hilfesystem)?" answerKind="text"/>
+      <items id="hpg.p.kontakte.2" code="kontakte.2" text="Wer ist vertraute Ansprechperson?" answerKind="text"/>
+      <items id="hpg.p.kontakte.3" code="kontakte.3" text="Welche Unterstützung besteht, wo fehlt sie?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.aufgaben" code="aufgaben" label="Offene Aufgaben, Anträge und Fristen">
+      <items id="hpg.p.aufgaben.1" code="aufgaben.1" text="Welche Anträge, Bescheide und Fristen sind offen?" answerKind="text"/>
+      <items id="hpg.p.aufgaben.2" code="aufgaben.2" text="Welche Rückmeldungen stehen aus?" answerKind="text"/>
+      <items id="hpg.p.aufgaben.3" code="aufgaben.3" text="Welche Klärungen sind erforderlich?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.staerken" code="staerken" label="Ressourcen: Stärken">
+      <items id="hpg.p.staerken.1" code="staerken.1" text="Welche Fähigkeiten und Stärken zeigen sich?" answerKind="text"/>
+      <items id="hpg.p.staerken.2" code="staerken.2" text="Welche Bewältigungsstrategien nutzt {name}?" answerKind="text"/>
+      <items id="hpg.p.staerken.3" code="staerken.3" text="Welche Erfolge sind zu würdigen?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.selbst" code="selbst" label="Selbstständigkeit">
+      <items id="hpg.p.selbst.1" code="selbst.1" text="Welche Aufgaben bewältigt {name} selbstständig?" answerKind="text"/>
+      <items id="hpg.p.selbst.2" code="selbst.2" text="Wo zeigen sich Fortschritte?" answerKind="text"/>
+      <items id="hpg.p.selbst.3" code="selbst.3" text="Welcher nächste Entwicklungsschritt ist realistisch?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.hilfe" code="hilfe" label="Unterstützungsbedarf und Helfersystem">
+      <items id="hpg.p.hilfe.1" code="hilfe.1" text="In welchen Bereichen besteht Unterstützungsbedarf?" answerKind="text"/>
+      <items id="hpg.p.hilfe.2" code="hilfe.2" text="Welche Hilfen sind geeignet?" answerKind="text"/>
+      <items id="hpg.p.hilfe.3" code="hilfe.3" text="Welche Personen und Dienste tragen die Unterstützung (Stärke, Belastung)?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.bisherigeZiele" code="bisherigeZiele" label="Zielerreichung">
+      <items id="hpg.p.bisherigeZiele.1" code="bisherigeZiele.1" text="Welche Ziele wurden erreicht, teilweise erreicht oder nicht erreicht?" answerKind="text"/>
+      <items id="hpg.p.bisherigeZiele.2" code="bisherigeZiele.2" text="Was hat die Zielerreichung erschwert?" answerKind="text"/>
+      <items id="hpg.p.bisherigeZiele.3" code="bisherigeZiele.3" text="Welche Ziele werden fortgeschrieben, angepasst oder beendet?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.sechsMonate" code="sechsMonate" label="Handlungsziele (6 Monate)">
+      <items id="hpg.p.sechsMonate.1" code="sechsMonate.1" text="Welche Handlungsziele gelten bis zur nächsten Fortschreibung?" answerKind="text"/>
+      <items id="hpg.p.sechsMonate.2" code="sechsMonate.2" text="Woran wird die Veränderung erkennbar?" answerKind="text"/>
+      <items id="hpg.p.sechsMonate.3" code="sechsMonate.3" text="Welcher erste Schritt wird vereinbart, von wem?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.einJahr" code="einJahr" label="Rahmenziele (1 Jahr)">
+      <items id="hpg.p.einJahr.1" code="einJahr.1" text="Welche Lebenssituation wird in einem Jahr angestrebt?" answerKind="text"/>
+      <items id="hpg.p.einJahr.2" code="einJahr.2" text="Welche Entwicklungsziele sind realistisch?" answerKind="text"/>
+      <items id="hpg.p.einJahr.3" code="einJahr.3" text="Welche Unterstützung ist dafür nötig?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.fuenfJahre" code="fuenfJahre" label="Leitziel und Perspektive (5 Jahre)">
+      <items id="hpg.p.fuenfJahre.1" code="fuenfJahre.1" text="Welche Lebensperspektive wird angestrebt (Verbleib, Rückkehr, Verselbstständigung)?" answerKind="text"/>
+      <items id="hpg.p.fuenfJahre.2" code="fuenfJahre.2" text="Welche Übergänge stehen an?" answerKind="text"/>
+      <items id="hpg.p.fuenfJahre.3" code="fuenfJahre.3" text="Welche Wünsche von {name} sind leitend?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.hpg" code="hpg" label="Themen für das Hilfeplangespräch">
+      <items id="hpg.p.hpg.1" code="hpg.1" text="Positive Entwicklungen:" answerKind="text"/>
+      <items id="hpg.p.hpg.2" code="hpg.2" text="Unterstützungsbedarf:" answerKind="text"/>
+      <items id="hpg.p.hpg.3" code="hpg.3" text="Veränderungsbedarf:" answerKind="text"/>
+      <items id="hpg.p.hpg.4" code="hpg.4" text="Erwartungen an die Beteiligten:" answerKind="text"/>
+      <items id="hpg.p.hpg.5" code="hpg.5" text="Schwerpunkte für das Gespräch:" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.wunsch" code="wunsch" label="Priorität für die nächste Zeit">
+      <items id="hpg.p.wunsch.1" code="wunsch.1" text="Vorrangiges Anliegen:" answerKind="text"/>
+      <items id="hpg.p.wunsch.2" code="wunsch.2" text="Nächster Arbeitsschwerpunkt:" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.chronik" code="chronik" label="Was seit dem letzten Stand passiert ist">
+      <items id="hpg.p.chronik.1" code="chronik.1" text="Welche Ereignisse und Kontakte gab es?" answerKind="text"/>
+      <items id="hpg.p.chronik.2" code="chronik.2" text="Was hat sich an Zuständigkeiten geändert?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.verhalten" code="verhalten" label="Verhalten verstehen">
+      <items id="hpg.p.verhalten.1" code="verhalten.1" text="In welcher Situation tritt es auf?" answerKind="text"/>
+      <items id="hpg.p.verhalten.2" code="verhalten.2" text="Was geschieht davor und danach?" answerKind="text"/>
+      <items id="hpg.p.verhalten.3" code="verhalten.3" text="Was hält es aufrecht?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.gruppe" code="gruppe" label="Gruppe und Klasse">
+      <items id="hpg.p.gruppe.1" code="gruppe.1" text="Wer wählt wen?" answerKind="text"/>
+      <items id="hpg.p.gruppe.2" code="gruppe.2" text="Wer steht am Rand?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.schutz" code="schutz" label="Einschätzung zum Schutz">
+      <items id="hpg.p.schutz.1" code="schutz.1" text="Was macht uns Sorgen?" answerKind="text"/>
+      <items id="hpg.p.schutz.2" code="schutz.2" text="Was läuft gut?" answerKind="text"/>
+      <items id="hpg.p.schutz.3" code="schutz.3" text="Was muss passieren?" answerKind="text"/>
+    </dimensions>
+    <dimensions id="hpg.p.vorbereitung" code="vorbereitung" label="Vorbereitung prüfen">
+      <items id="hpg.p.vorbereitung.1" code="vorbereitung.1" text="Welche Punkte der Checkliste sind noch offen?" answerKind="text"/>
+    </dimensions>
+  </instruments>
+
+  <!-- END gen_leitfaeden.py -->
 </instrument:InstrumentCatalog>

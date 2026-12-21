@@ -309,6 +309,11 @@
         <details key="documentation" value="Bezugszeitraum einer Einschätzung (z. B. letzte 12 Monate), getrennt von validTime."/>
       </eAnnotations>
     </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="captureStep" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Kennung des Erfassungsschritts (casefile.CaptureStep), in dem die Angabe entstand – Herkunft aus dem Assistenten (Plan Erfassung 4.2)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Assertion" eSuperTypes="#//Statement">
     <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">

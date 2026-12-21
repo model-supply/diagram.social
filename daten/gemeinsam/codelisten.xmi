@@ -193,6 +193,7 @@
     <concepts id="case.kind.integration" notation="kind.integration" prefLabel="Eingliederungshilfe (§ 35a)" prefLabelEn="Integration assistance (§ 35a)"/>
     <concepts id="case.kind.protection" notation="kind.protection" prefLabel="Schutzauftrag (§ 8a)" prefLabelEn="Child protection (§ 8a)"/>
     <concepts id="case.kind.careleaver" notation="kind.careleaver" prefLabel="Hilfe für junge Volljährige (§ 41)" prefLabelEn="Young adults / care leavers (§ 41)"/>
+    <concepts id="case.kind.package" notation="kind.package" prefLabel="Erfassungspaket (Auszug zum Ausfüllen)" prefLabelEn="Capture package (extract)" definition="Kein Fall: minimaler Auszug einer Akte für ein externes Ausfüllpaket oder dessen Antwort. Nennt bewusst keine Hilfeart."/>
   </codeSystems>
   <codeSystems id="cs.caseRole" title="Fallrollen" version="0.1" uri="http://diagram.social/codes/cs.caseRole" jurisdiction="DE">
     <concepts id="role.main" notation="main" prefLabel="Hauptperson" prefLabelEn="Main person" definition="Genau eine je Fallakte (Case.mainPerson)."/>
@@ -353,6 +354,8 @@
     <concepts id="note.hypothesis" notation="hypothesis" prefLabel="Arbeitshypothese" prefLabelEn="working hypothesis"/>
     <concepts id="note.assessment" notation="assessment" prefLabel="fachliche Einschätzung" prefLabelEn="professional assessment"/>
     <concepts id="note.other" notation="other" prefLabel="sonstige Notiz" prefLabelEn="other"/>
+    <concepts id="note.topic" notation="topic" prefLabel="Gesprächsthema (für das Hilfeplangespräch)" prefLabelEn="topic for the care-plan meeting"/>
+    <concepts id="note.narrative" notation="narrative" prefLabel="Erzählt (Freitext statt Diagramm)" prefLabelEn="narrative instead of diagram" definition="Antwort im Assistenten, die nur erzählt wurde; die Fachkraft kann sie später in ein Diagramm übertragen (der Text bleibt Quelle)."/>
   </codeSystems>
   <codeSystems id="cs.val.sociometric" title="Soziometrische Wahl (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.sociometric">
     <concepts id="socio.choice" notation="choice" prefLabel="Wahl" prefLabelEn="choice"/>

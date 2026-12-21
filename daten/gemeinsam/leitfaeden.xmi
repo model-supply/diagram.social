@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Leitfaden-Katalog. Erzeugt von werkzeuge/gen_leitfaeden.py – Änderungen bitte dort.
+  Vorbild für Ablauf, Gliederung und Texte: „Mein Hilfeplangespräch – Das bin ich“ (Prototyp Jugendhilfe). Kein Code übernommen.
+  Die Leitfragen stehen als Fragen der Fragebögen je Fassung in instrumente.xmi (gleiche Kennungen über Dimension.code/Item.code).
+  Platzhalter in Texten: {name} (Rufname der Hauptperson zum Stichtag), {empfaenger}, {ablauf}, {n}, {gesamt}, {gruppe}, {liste}, {datum}.
+-->
+<casefile:GuideCatalog xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:casefile="http://diagram.social/model/casefile/0.1"
+    id="leitfaeden" title="Leitfäden für die geführte Erfassung">
+  <guides id="lf.hpg.v1" title="Mein Hilfeplangespräch – Das bin ich" canonicalId="lf.hpg" version="1" license="Beispiel des Projekts"
+      origin="Vorbild: „Mein Hilfeplangespräch – Das bin ich“ (Prototyp Jugendhilfe): Ablauf, Gliederung und Texte; um alle Diagramme ergänzt">
+    <validTime start="2026-01-01" endState="ongoing"/>
+    <variants id="lf.hpg.v1.self" variant="self" title="Das bin ich" onlySharedTopics="true">
+      <audiences>family</audiences><audiences>internal</audiences>
+      <ratingSymbols>😟</ratingSymbols><ratingSymbols>🙁</ratingSymbols><ratingSymbols>😐</ratingSymbols><ratingSymbols>🙂</ratingSymbols><ratingSymbols>😄</ratingSymbols>
+      <questionInstrument href="instrumente.xmi#inst.hpg.dasbinich.v1"/>
+      <ratingInstrument href="instrumente.xmi#inst.lebensbereiche.jugend.v1"/>
+    </variants>
+    <variants id="lf.hpg.v1.caregiver" variant="caregiver" title="So sehe ich {name}" onlySharedTopics="true">
+      <audiences>family</audiences><audiences>internal</audiences>
+      <ratingSymbols>😟</ratingSymbols><ratingSymbols>🙁</ratingSymbols><ratingSymbols>😐</ratingSymbols><ratingSymbols>🙂</ratingSymbols><ratingSymbols>😄</ratingSymbols>
+      <questionInstrument href="instrumente.xmi#inst.hpg.soseheich.v1"/>
+      <ratingInstrument href="instrumente.xmi#inst.lebensbereiche.jugend.v1"/>
+    </variants>
+    <variants id="lf.hpg.v1.professional" variant="professional" title="Fachliche Sicht" onlySharedTopics="false">
+      <audiences>internal</audiences><audiences>provider</audiences>
+      <questionInstrument href="instrumente.xmi#inst.hpg.fachlich.v1"/>
+      <ratingInstrument href="instrumente.xmi#inst.lebensbereiche.v2"/>
+    </variants>
+    <texts key="welcome.eyebrow" variant="self" text="DEIN HILFEPLANGESPRÄCH"/>
+    <texts key="welcome.eyebrow" variant="caregiver" text="IHRE SICHT"/>
+    <texts key="welcome.eyebrow" variant="professional" text="FACHLICHE SICHT"/>
+    <texts key="welcome.title" variant="self" text="Das bin ich."/>
+    <texts key="welcome.title" variant="caregiver" text="So sehe ich {name}."/>
+    <texts key="welcome.title" variant="professional" text="Fachliche Sicht auf {name}."/>
+    <texts key="welcome.lead" variant="self" text="Was ist dir wichtig? Was läuft gut? Was soll sich verändern?"/>
+    <texts key="welcome.lead" variant="caregiver" text="Was ist {name} wichtig? Was läuft gut? Was soll sich verändern?"/>
+    <texts key="welcome.lead" variant="professional" text="Lebenslage, Ressourcen, Unterstützungsbedarf und Ziele – zum Stichtag des Auftrags."/>
+    <texts key="welcome.heading" variant="self" text="Hier geht es um dich."/>
+    <texts key="welcome.heading" variant="caregiver" text="Hier geht es um {name} – aus Ihrer Sicht."/>
+    <texts key="welcome.heading" variant="professional" text="Hier geht es um die fachliche Einschätzung."/>
+    <texts key="welcome.body" variant="self" text="Du kannst deine Gedanken in Stichworten oder ganzen Sätzen festhalten. Es gibt keine falschen Antworten. Du musst nicht jede Frage beantworten und entscheidest selbst, was du in dein Gespräch mitnehmen möchtest."/>
+    <texts key="welcome.body" variant="caregiver" text="Sie können Ihre Gedanken in Stichworten oder ganzen Sätzen festhalten. Es gibt keine falschen Antworten. Sie müssen nicht jede Frage beantworten und entscheiden selbst, was Sie in das Gespräch mitnehmen möchten."/>
+    <texts key="welcome.body" variant="professional" text="Beobachtungen und Einschätzungen lassen sich in Stichworten oder ganzen Sätzen festhalten. Nicht jede Frage muss beantwortet werden. In dieser Fassung werden alle Angaben Teil der Akte."/>
+    <texts key="welcome.start" variant="self" text="Los geht’s →"/>
+    <texts key="welcome.start" variant="caregiver" text="Beginnen →"/>
+    <texts key="welcome.start" variant="professional" text="Beginnen →"/>
+    <texts key="welcome.note" variant="self" text="Keine Anmeldung. Keine Installation. Du brauchst nur das Passwort. Du kannst jederzeit Themen überspringen."/>
+    <texts key="welcome.note" variant="caregiver" text="Keine Anmeldung. Keine Installation. Sie brauchen nur das Passwort. Sie können jederzeit Themen überspringen."/>
+    <texts key="welcome.note" variant="professional" text="Themen lassen sich jederzeit überspringen und später fortsetzen."/>
+    <texts key="welcome.recipient" variant="self" text="Deine Antworten bekommt {empfaenger}. Du kannst bis {ablauf} ausfüllen."/>
+    <texts key="welcome.recipient" variant="caregiver" text="Ihre Antworten bekommt {empfaenger}. Sie können bis {ablauf} ausfüllen."/>
+    <texts key="welcome.recipient" variant="professional" text="Die Antworten gehen an {empfaenger}. Ausfüllbar bis {ablauf}."/>
+    <texts key="welcome.who" variant="self" text="Wer füllt aus?"/>
+    <texts key="welcome.who" variant="caregiver" text="Wer füllt aus?"/>
+    <texts key="welcome.who" variant="professional" text="Wer füllt aus?"/>
+    <texts key="overview.eyebrow" variant="self" text="DEINE THEMEN"/>
+    <texts key="overview.eyebrow" variant="caregiver" text="IHRE THEMEN"/>
+    <texts key="overview.eyebrow" variant="professional" text="THEMEN"/>
+    <texts key="overview.title" variant="self" text="Was möchtest du erzählen?"/>
+    <texts key="overview.title" variant="caregiver" text="Was möchten Sie erzählen?"/>
+    <texts key="overview.title" variant="professional" text="Welche Themen sollen bearbeitet werden?"/>
+    <texts key="overview.lead" variant="self" text="Wähle ein Thema oder gehe Schritt für Schritt durch alle Bereiche. Du kannst jederzeit zurückkommen."/>
+    <texts key="overview.lead" variant="caregiver" text="Wählen Sie ein Thema oder gehen Sie Schritt für Schritt durch alle Bereiche. Sie können jederzeit zurückkommen."/>
+    <texts key="overview.lead" variant="professional" text="Ein Thema wählen oder der Reihe nach bearbeiten. Eine Rückkehr ist jederzeit möglich."/>
+    <texts key="overview.startFirst" text="Beim ersten Thema starten →"/>
+    <texts key="overview.toSummary" text="Zur Zusammenfassung"/>
+    <texts key="overview.back" text="Zurück"/>
+    <texts key="topic.progress" text="{gruppe} · {n} VON {gesamt}"/>
+    <texts key="topic.ratingQuestion" variant="self" text="Wie läuft es in diesem Bereich gerade für dich? (freiwillig)"/>
+    <texts key="topic.ratingQuestion" variant="caregiver" text="Wie läuft es in diesem Bereich gerade für {name}? (freiwillig)"/>
+    <texts key="topic.ratingQuestion" variant="professional" text="Einschätzung des Bereichs (freiwillig)"/>
+    <texts key="topic.ratingRange" variant="self" text="Sehr schwierig — sehr gut"/>
+    <texts key="topic.ratingRange" variant="caregiver" text="Sehr schwierig — sehr gut"/>
+    <texts key="topic.ratingRange" variant="professional" text="1 = sehr schwierig — 10 = sehr gut"/>
+    <texts key="topic.placeholder" variant="self" text="Deine Gedanken …"/>
+    <texts key="topic.placeholder" variant="caregiver" text="Ihre Gedanken …"/>
+    <texts key="topic.placeholder" variant="professional" text="Beobachtungen, Einschätzung …"/>
+    <texts key="topic.share" variant="self" text="Das möchte ich in meine Zusammenfassung aufnehmen."/>
+    <texts key="topic.share" variant="caregiver" text="Das möchte ich in meine Zusammenfassung aufnehmen."/>
+    <texts key="topic.share" variant="professional" text="In die Gesprächsvorlage aufnehmen."/>
+    <texts key="topic.narrateOnly" variant="self" text="Ich möchte das lieber nur erzählen."/>
+    <texts key="topic.narrateOnly" variant="caregiver" text="Ich möchte das lieber nur beschreiben."/>
+    <texts key="topic.narrateOnly" variant="professional" text="Nur als Text festhalten"/>
+    <texts key="topic.lastTime" variant="self" text="Am {datum} hast du geschrieben:"/>
+    <texts key="topic.lastTime" variant="caregiver" text="Am {datum} haben Sie geschrieben:"/>
+    <texts key="topic.lastTime" variant="professional" text="Eintrag vom {datum}:"/>
+    <texts key="nav.back" text="← Zurück"/>
+    <texts key="nav.overview" text="Übersicht"/>
+    <texts key="nav.skip" text="Überspringen"/>
+    <texts key="nav.next" text="Weiter →"/>
+    <texts key="nav.pause" text="Pause"/>
+    <texts key="summary.eyebrow" variant="self" text="DEIN ERGEBNIS"/>
+    <texts key="summary.eyebrow" variant="caregiver" text="IHR ERGEBNIS"/>
+    <texts key="summary.eyebrow" variant="professional" text="ERGEBNIS"/>
+    <texts key="summary.title" variant="self" text="Das ist mir wichtig."/>
+    <texts key="summary.title" variant="caregiver" text="Das ist mir wichtig."/>
+    <texts key="summary.title" variant="professional" text="Zusammenfassung"/>
+    <texts key="summary.lead" variant="self" text="Überprüfe, welche Themen du mitnehmen möchtest. Nur ausgewählte Inhalte gehen an {empfaenger}."/>
+    <texts key="summary.lead" variant="caregiver" text="Überprüfen Sie, welche Themen Sie mitgeben möchten. Nur ausgewählte Inhalte gehen an {empfaenger}."/>
+    <texts key="summary.lead" variant="professional" text="Alle Angaben werden Teil der Akte. Ausgewählte Themen erscheinen in der Gesprächsvorlage."/>
+    <texts key="summary.leadInternal" variant="self" text="Überprüfe, welche Themen du mitnehmen möchtest. Nur ausgewählte Inhalte kommen in die Akte."/>
+    <texts key="summary.leadInternal" variant="caregiver" text="Überprüfen Sie, welche Themen Sie mitgeben möchten. Nur ausgewählte Inhalte kommen in die Akte."/>
+    <texts key="summary.leadInternal" variant="professional" text="Alle Angaben werden Teil der Akte. Ausgewählte Themen erscheinen in der Gesprächsvorlage."/>
+    <texts key="summary.selectTopics" variant="self" text="Meine Themen auswählen"/>
+    <texts key="summary.selectTopics" variant="caregiver" text="Themen auswählen"/>
+    <texts key="summary.selectTopics" variant="professional" text="Themen für die Gesprächsvorlage"/>
+    <texts key="summary.hasAnswers" text="· Antworten vorhanden"/>
+    <texts key="summary.myRating" variant="self" text="Meine Einschätzung:"/>
+    <texts key="summary.myRating" variant="caregiver" text="Meine Einschätzung:"/>
+    <texts key="summary.myRating" variant="professional" text="Einschätzung:"/>
+    <texts key="summary.noText" variant="self" text="Darüber möchte ich sprechen."/>
+    <texts key="summary.noText" variant="caregiver" text="Darüber möchte ich sprechen."/>
+    <texts key="summary.noText" variant="professional" text="Im Gespräch zu besprechen."/>
+    <texts key="summary.none" variant="self" text="Du hast noch keine Themen ausgewählt."/>
+    <texts key="summary.none" variant="caregiver" text="Sie haben noch keine Themen ausgewählt."/>
+    <texts key="summary.none" variant="professional" text="Noch keine Themen ausgewählt."/>
+    <texts key="summary.resultTitle" variant="self" text="Mein Hilfeplangespräch – Das bin ich"/>
+    <texts key="summary.resultTitle" variant="caregiver" text="Hilfeplangespräch – So sehe ich {name}"/>
+    <texts key="summary.resultTitle" variant="professional" text="Hilfeplangespräch – Fachliche Sicht"/>
+    <texts key="summary.edit" text="Themen bearbeiten"/>
+    <texts key="summary.print" text="PDF speichern / drucken"/>
+    <texts key="summary.deleteAll" text="Alles löschen"/>
+    <texts key="summary.deleteConfirm" text="Alle Eingaben wirklich löschen?"/>
+    <texts key="summary.printHint" variant="self" text="Im Druckdialog kannst du, je nach Gerät, „Als PDF speichern“ wählen. Gib das Dokument nur an Personen weiter, denen du es zeigen möchtest."/>
+    <texts key="summary.printHint" variant="caregiver" text="Im Druckdialog können Sie, je nach Gerät, „Als PDF speichern“ wählen. Geben Sie das Dokument nur an Personen weiter, denen Sie es zeigen möchten."/>
+    <texts key="summary.printHint" variant="professional" text="Im Druckdialog lässt sich, je nach Gerät, „Als PDF speichern“ wählen. Das Dokument nur an Berechtigte weitergeben."/>
+    <texts key="summary.dependency" variant="self" text="Aus nicht ausgewählten Themen geht nur das Nötigste mit: {liste}."/>
+    <texts key="summary.dependency" variant="caregiver" text="Aus nicht ausgewählten Themen geht nur das Nötigste mit: {liste}."/>
+    <texts key="summary.dependency" variant="professional" text="Aus nicht ausgewählten Themen geht nur das Nötigste mit: {liste}."/>
+    <texts key="summary.profile" variant="self" text="Mein Profil"/>
+    <texts key="summary.profile" variant="caregiver" text="Profil"/>
+    <texts key="summary.profile" variant="professional" text="Profil &amp; Skalen"/>
+    <texts key="summary.answer" text="Antwort erzeugen"/>
+    <texts key="summary.finish" text="Erfassung abschließen"/>
+    <texts key="summary.download" text="Ausgefüllte Datei herunterladen"/>
+    <texts key="summary.deleteDevice" text="Daten auf diesem Gerät löschen"/>
+    <texts key="footer" variant="self" text="Deine Eingaben bleiben auf diesem Gerät. Sie werden nicht an einen Server gesendet. Erst wenn du die Antwort erzeugst und weitergibst, sieht sie jemand anderes."/>
+    <texts key="footer" variant="caregiver" text="Ihre Eingaben bleiben auf diesem Gerät. Sie werden nicht an einen Server gesendet. Erst wenn Sie die Antwort erzeugen und weitergeben, sieht sie jemand anderes."/>
+    <texts key="footer" variant="professional" text="Die Eingaben bleiben bis zum Abschluss ein Entwurf auf diesem Gerät und werden nicht an einen Server gesendet."/>
+    <texts key="footer.trial" variant="self" text="Verwende für die Erprobung bitte nur erfundene Angaben."/>
+    <texts key="footer.trial" variant="caregiver" text="Verwenden Sie für die Erprobung bitte nur erfundene Angaben."/>
+    <texts key="footer.trial" variant="professional" text="Für die Erprobung bitte nur erfundene Angaben verwenden."/>
+    <texts key="hilfe.not" variant="self" text="Diese Antworten liest niemand sofort. Wenn du jetzt Hilfe brauchst: Kinder- und Jugendtelefon 116 111, im Notfall 110." reviewNote="fachlich zu prüfen (Wortlaut und Nummern)"/>
+    <texts key="hilfe.not" variant="caregiver" text="Diese Antworten liest niemand sofort. Wenn jetzt Hilfe nötig ist: Kinder- und Jugendtelefon 116 111, Elterntelefon 0800 111 0 550, im Notfall 110." reviewNote="fachlich zu prüfen (Wortlaut und Nummern)"/>
+    <texts key="hilfe.not" variant="professional" text="Bei akuter Gefährdung gilt das Verfahren nach § 8a SGB VIII; im Notfall 110." reviewNote="fachlich zu prüfen (Wortlaut und Nummern)"/>
+    <groups id="gr.menschen" number="1">
+      <titles key="title" variant="self" text="Meine Menschen und mein Weg"/>
+      <titles key="title" variant="caregiver" text="Menschen und Weg von {name}"/>
+      <titles key="title" variant="professional" text="Familie, Netzwerk und Biografie"/>
+      <topics id="th.familie" number="1" code="familie" title="Meine Familie" symbol="👪" blockNote="Personen anlegen, Verwandtschaft und Haushalt mit Zeitraum">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>genogram</blocks><deepening>pedigree</deepening><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh2.genogramm"/>
+        <fulfils href="vorgaben.xmi#qh3.genogramm"/>
+        <fulfils href="vorgaben.xmi#k3.genogramm"/>
+      </topics>
+      <topics id="th.erleben" number="2" code="erleben" title="So erlebe ich meine Familie" symbol="♟️" blockNote="Nähe, Grenzen und Bündnisse aus Sicht der ausfüllenden Person">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>familyBoard</blocks><blocks>structuralMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh3.familienbrett"/>
+      </topics>
+      <topics id="th.weg" number="3" code="weg" title="Mein Weg bisher" symbol="🛤️" blockNote="Ereignisse mit eigenem Datum und Bewertung; der Stichtag ist nur der Tag, an dem sie erzählt wurden">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>lifeLine</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+      </topics>
+    </groups>
+    <groups id="gr.leben" number="2">
+      <titles key="title" variant="self" text="Mein Leben"/>
+      <titles key="title" variant="caregiver" text="Das Leben von {name}"/>
+      <titles key="title" variant="professional" text="Lebensbereiche"/>
+      <topics id="th.wohnen" number="4" code="wohnen" title="Wohnen und Alltag" symbol="🏠" blockNote="Orte mit Bedeutung (gern, ungern)">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>wohnen</dimensionCodes><dimensionCodes>sicherheit</dimensionCodes><blocks>placeMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
+        <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
+      </topics>
+      <topics id="th.freizeit" number="5" code="freizeit" title="Freizeit" symbol="⚽" blockNote="„Meine Woche“: Aktivitäten mit Wochentag und Zeit">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>freunde</dimensionCodes><dimensionCodes>digital</dimensionCodes><blocks>weekPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
+        <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
+      </topics>
+      <topics id="th.gesundheit" number="6" code="gesundheit" title="Gesundheit" symbol="♡">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>gesundheit</dimensionCodes><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
+        <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
+      </topics>
+      <topics id="th.schule" number="7" code="schule" title="Schule / Arbeit" symbol="🎓">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>schule</dimensionCodes><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
+        <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
+      </topics>
+      <topics id="th.belastungen" number="8" code="belastungen" title="Belastungen" symbol="☁️" blockNote="Kawa: Felsen = was schwer ist, Treibholz = was hilft">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>gefuehle</dimensionCodes><blocks>metaphor</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences><notices>hilfe.not</notices>
+        <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
+        <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
+      </topics>
+      <topics id="th.freude" number="9" code="freude" title="Das macht mir Freude" symbol="☀️" blockNote="Ressourcenkarte, Bereich Kraftquellen">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>resourceMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+      </topics>
+      <topics id="th.kontakte" number="10" code="kontakte" title="Soziale Kontakte" symbol="🤝" blockNote="Netzwerkkarte mit Ablage (Vorlage oder leer)">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>familie</dimensionCodes><blocks>networkMap</blocks><deepening>socialAtom</deepening><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh3.netzwerkkarte"/>
+        <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
+        <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
+      </topics>
+      <topics id="th.aufgaben" number="11" code="aufgaben" title="Behörden &amp; offene Aufgaben" symbol="📋" blockNote="Aufgaben mit Frist, Wichtigkeit und Dringlichkeit">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>priorityMatrix</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+      </topics>
+      <topics id="th.staerken" number="12" code="staerken" title="Meine Stärken" symbol="✦" blockNote="Ressourcenkarte, Bereich Stärken">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>resourceMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+      </topics>
+    </groups>
+    <groups id="gr.unterstuetzung" number="3">
+      <titles key="title" variant="self" text="Meine Unterstützung und Eigenständigkeit"/>
+      <titles key="title" variant="caregiver" text="Unterstützung und Eigenständigkeit"/>
+      <titles key="title" variant="professional" text="Hilfebedarf und Selbstständigkeit"/>
+      <topics id="th.selbst" number="13" code="selbst" title="Das schaffe ich selbst" symbol="✓" blockNote="Ressourcenkarte, Bereich Fähigkeiten; nächster Schritt als Maßnahme">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>selbst</dimensionCodes><blocks>resourceMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh3.uebergang"/>
+        <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
+        <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
+      </topics>
+      <topics id="th.hilfe" number="14" code="hilfe" title="Dabei wünsche ich mir Hilfe" symbol="🫶" blockNote="Wer hilft, wie stark, wie anstrengend">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>ecomap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh2.oekogramm"/>
+        <fulfils href="vorgaben.xmi#qh3.oekogramm"/>
+      </topics>
+    </groups>
+    <groups id="gr.ziele" number="4">
+      <titles key="title" variant="self" text="Meine Ziele für die Zukunft"/>
+      <titles key="title" variant="caregiver" text="Ziele für die Zukunft"/>
+      <titles key="title" variant="professional" text="Ziele"/>
+      <topics id="th.bisherigeZiele" number="15" code="bisherigeZiele" title="Meine bisherigen Ziele" symbol="🎯" blockNote="Ziele mit Status und Zielerreichungsskala">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+      </topics>
+      <topics id="th.sechsMonate" number="16" code="sechsMonate" title="In 6 Monaten" symbol="📅" blockNote="Handlungsziel; erster Schritt als Maßnahme" goalDue="P6M">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <goalLevel href="codelisten.xmi#goalLevel.handlung"/>
+      </topics>
+      <topics id="th.einJahr" number="17" code="einJahr" title="In 1 Jahr" symbol="📅" blockNote="Rahmenziel" goalDue="P1Y">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <goalLevel href="codelisten.xmi#goalLevel.rahmen"/>
+      </topics>
+      <topics id="th.fuenfJahre" number="18" code="fuenfJahre" title="In 5 Jahren" symbol="🏔️" blockNote="Leitziel" goalDue="P5Y">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <goalLevel href="codelisten.xmi#goalLevel.leit"/>
+        <fulfils href="vorgaben.xmi#qh3.uebergang"/>
+      </topics>
+    </groups>
+    <groups id="gr.hpg" number="5">
+      <titles key="title" variant="self" text="Mein Hilfeplangespräch"/>
+      <titles key="title" variant="caregiver" text="Das Hilfeplangespräch"/>
+      <titles key="title" variant="professional" text="Hilfeplangespräch"/>
+      <topics id="th.hpg" number="19" code="hpg" title="Das möchte ich im Hilfeplangespräch besprechen" symbol="💬" blockNote="Antworten als Fragebogen; Gesprächsthemen als Notiz">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>assessmentForm</blocks><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <fulfils href="vorgaben.xmi#qh3.fragebogen"/>
+      </topics>
+      <topics id="th.wunsch" number="20" code="wunsch" title="Mein wichtigster Wunsch für die nächste Zeit" symbol="★" blockNote="Ziel mit höchster Wichtigkeit („wichtigster Wunsch“)" goalImportance="5">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>priorityMatrix</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+        <goalLevel href="codelisten.xmi#goalLevel.handlung"/>
+      </topics>
+    </groups>
+    <groups id="gr.fachlich" number="6">
+      <titles key="title" variant="professional" text="Fachliche Sicht"/>
+      <topics id="th.chronik" number="21" code="chronik" title="Was seit dem letzten Stand passiert ist" symbol="🗂️">
+        <variants>professional</variants><blocks>caseTimeline</blocks><audiences>internal</audiences><audiences>provider</audiences>
+        <fulfils href="vorgaben.xmi#k3.chronologie"/>
+      </topics>
+      <topics id="th.verhalten" number="22" code="verhalten" title="Verhalten verstehen" symbol="🔁" blockNote="Bedingungsmodell (SORKC)">
+        <variants>professional</variants><blocks>conditionModel</blocks><audiences>internal</audiences><audiences>provider</audiences>
+      </topics>
+      <topics id="th.gruppe" number="23" code="gruppe" title="Gruppe und Klasse" symbol="👥">
+        <variants>professional</variants><blocks>sociogram</blocks><audiences>internal</audiences><audiences>provider</audiences>
+      </topics>
+      <topics id="th.schutz" number="24" code="schutz" title="Einschätzung zum Schutz" symbol="🛡️" blockNote="Ampel-Einschätzung, Sicherheitsskala, Signs-of-Safety-Mapping – nur intern, nie in einem Paket" internalOnly="true">
+        <variants>professional</variants><blocks>riskAssessment</blocks><blocks>signsOfSafety</blocks><audiences>internal</audiences>
+        <fulfils href="vorgaben.xmi#k3.gefaehrdung"/>
+        <fulfils href="vorgaben.xmi#k3.sicherheitsskala"/>
+        <fulfils href="vorgaben.xmi#k3.mapping"/>
+        <instrument href="instrumente.xmi#inst.sicherheitsskala"/>
+      </topics>
+      <topics id="th.vorbereitung" number="25" code="vorbereitung" title="Vorbereitung prüfen" symbol="☑️" blockNote="Checkliste Vorbereitung Hilfeplangespräch">
+        <variants>professional</variants><blocks>assessmentForm</blocks><audiences>internal</audiences><audiences>provider</audiences>
+        <fulfils href="vorgaben.xmi#qh3.hpg.checkliste"/>
+        <instrument href="instrumente.xmi#inst.hpg.checkliste"/>
+      </topics>
+    </groups>
+    <templates id="vorlage.kurz" title="„Das bin ich“ – kurz" description="Die 15 Themen des Vorbilds." variant="self" purpose="meetingPrep" topics="th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
+    <templates id="vorlage.voll" title="„Das bin ich“ – vollständig" description="Alle Themen für Kinder und Jugendliche." variant="self" purpose="meetingPrep" topics="th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
+    <templates id="vorlage.soseheich" title="„So sehe ich …“" description="Alle Themen in der Fassung für Sorgeberechtigte und Pflegeeltern." variant="caregiver" purpose="meetingPrep" topics="th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
+    <templates id="vorlage.fachlich" title="Fachliche Sicht" description="Alle 25 Themen in sachlicher Sprache." variant="professional" purpose="meetingPrep" topics="th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch th.chronik th.verhalten th.gruppe th.schutz th.vorbereitung"/>
+    <templates id="vorlage.initial" title="Initialbefüllung" description="Familie, Lebensweg, Netzwerk, Helfersystem und erste Ziele." variant="professional" purpose="initial" topics="th.familie th.erleben th.weg th.kontakte th.hilfe th.sechsMonate th.einJahr th.fuenfJahre"/>
+    <templates id="vorlage.vorgabe" title="Vorgabe" description="Die Themen, die offene Fälligkeiten des Qualitätshandbuchs erfüllen." variant="professional" purpose="protocol" fromProtocol="true"/>
+  </guides>
+</casefile:GuideCatalog>
