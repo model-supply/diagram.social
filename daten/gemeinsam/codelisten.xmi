@@ -54,6 +54,7 @@
     <concepts id="prop.mood" notation="mood" prefLabel="Stimmung (0 sehr schlecht – 10 sehr gut)" prefLabelEn="Mood rating" valueKind="number" definition="Wiederholte Einschätzung, z. B. Stimmungstagebuch. Selbst- oder Fremdeinschätzung über statedBy/perspective."/>
     <concepts id="prop.participation" notation="participation" prefLabel="Teilhabe/Funktionsfähigkeit (ICF)" prefLabelEn="Participation (ICF)" valueKind="concept" valueSystem="cs.val.icf" definition="ICF-Domäne als valueConcept, Beurteilungsmerkmal 0 (kein Problem) – 4 (voll ausgeprägtes Problem) als valueNumber."/>
     <concepts id="prop.activity" notation="activity" prefLabel="Aktivität im Alltag (Termin)" prefLabelEn="Daily activity" definition="Wiederkehrende Aktivität; Rhythmus in validTime.recurrence."/>
+    <concepts id="prop.valence" notation="valence" prefLabel="Erleben eines Ereignisses (−2 sehr schwer … +2 sehr schön)" prefLabelEn="Event valence" valueKind="number" definition="Lebenslinie/Lebenskurve: Aussage über ein Ereignis (subject = Event), aus Sicht der erzählenden Person (perspective); wann so erlebt über statedAt. Optional value als Wort (schön, gemischt, schwer)."/>
     <concepts id="prop.situation" notation="situation" prefLabel="Auslösende Situation (SORKC: S)" prefLabelEn="Triggering situation"/>
     <concepts id="prop.thought" notation="thought" prefLabel="Gedanke/Bewertung (SORKC: R kognitiv)" prefLabelEn="Thought/appraisal"/>
     <concepts id="prop.bodily" notation="bodily" prefLabel="Körperreaktion (SORKC: R physiologisch)" prefLabelEn="Bodily reaction"/>

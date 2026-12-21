@@ -155,6 +155,11 @@
       kind="questionnaire" license="Beispielinstrument des Projekts; Leitfragen nach dem Vorbild „Mein Hilfeplangespräch – Das bin ich“"
       scheduleProfile="vor dem Hilfeplangespräch (Leitfaden „Das bin ich“)">
     <validTime start="2026-01-01" endState="ongoing"/>
+    <dimensions id="hpg.s.personen" code="personen" label="Meine Menschen">
+      <items id="hpg.s.personen.1" code="personen.1" text="Welche Menschen gehören zu meinem Leben?" answerKind="text"/>
+      <items id="hpg.s.personen.2" code="personen.2" text="Wer ist das für mich?" answerKind="text"/>
+      <items id="hpg.s.personen.3" code="personen.3" text="Seit wann gibt es diese Person in meinem Leben?" answerKind="text"/>
+    </dimensions>
     <dimensions id="hpg.s.familie" code="familie" label="Meine Familie">
       <items id="hpg.s.familie.1" code="familie.1" text="Wer gehört zu meiner Familie?" answerKind="text"/>
       <items id="hpg.s.familie.2" code="familie.2" text="Mit wem lebe ich zusammen?" answerKind="text"/>
@@ -262,6 +267,11 @@
       kind="questionnaire" license="Beispielinstrument des Projekts; Leitfragen nach dem Vorbild „Mein Hilfeplangespräch – Das bin ich“"
       scheduleProfile="vor dem Hilfeplangespräch (Leitfaden „Das bin ich“)">
     <validTime start="2026-01-01" endState="ongoing"/>
+    <dimensions id="hpg.c.personen" code="personen" label="Die Menschen von {name}">
+      <items id="hpg.c.personen.1" code="personen.1" text="Welche Menschen gehören zum Leben von {name}?" answerKind="text"/>
+      <items id="hpg.c.personen.2" code="personen.2" text="Wer ist das für {name}?" answerKind="text"/>
+      <items id="hpg.c.personen.3" code="personen.3" text="Seit wann gibt es diese Person im Leben von {name}?" answerKind="text"/>
+    </dimensions>
     <dimensions id="hpg.c.familie" code="familie" label="Die Familie von {name}">
       <items id="hpg.c.familie.1" code="familie.1" text="Wer gehört aus Ihrer Sicht zur Familie von {name}?" answerKind="text"/>
       <items id="hpg.c.familie.2" code="familie.2" text="Mit wem lebt {name} zusammen?" answerKind="text"/>
@@ -369,6 +379,11 @@
       kind="questionnaire" license="Beispielinstrument des Projekts; Leitfragen nach dem Vorbild „Mein Hilfeplangespräch – Das bin ich“"
       scheduleProfile="vor dem Hilfeplangespräch (Leitfaden „Das bin ich“)">
     <validTime start="2026-01-01" endState="ongoing"/>
+    <dimensions id="hpg.p.personen" code="personen" label="Personen">
+      <items id="hpg.p.personen.1" code="personen.1" text="Welche Personen und Stellen gehören zum Umfeld von {name} (Familie, Freundschaften, Fachkräfte, Organisationen)?" answerKind="text"/>
+      <items id="hpg.p.personen.2" code="personen.2" text="In welcher Beziehung stehen sie zu {name}?" answerKind="text"/>
+      <items id="hpg.p.personen.3" code="personen.3" text="Seit wann besteht die Beziehung, ist sie beendet?" answerKind="text"/>
+    </dimensions>
     <dimensions id="hpg.p.familie" code="familie" label="Familie und Haushalt">
       <items id="hpg.p.familie.1" code="familie.1" text="Wer gehört zum Familiensystem (Herkunfts-, Pflege-, Stieffamilie)?" answerKind="text"/>
       <items id="hpg.p.familie.2" code="familie.2" text="Wer lebt im Haushalt, seit wann?" answerKind="text"/>

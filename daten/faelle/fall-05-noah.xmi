@@ -1619,6 +1619,7 @@
 
   <!-- ================================================================ Erfassung: Initialbefüllung bei Aufnahme (2023, erledigt; vor dem Leitfaden – Schritte ohne Thema) -->
   <captureOrders id="auftrag.f5.initial" title="Initialbefüllung" purpose="initial" asOf="2023-05-02" statedAt="2023-06-14" subject="p.noah" recordedBy="p.lorenz" respondent="p.lorenz" source="src.f5.initial" variant="professional" audience="internal" status="done" createdAt="2023-05-02" createdBy="p.lorenz" fulfils="sa.f5.geno sa.f5.oeko1 sa.f5.lb1 sa.f5.hp1">
+    <steps id="auftrag.f5.initial.personen" kind="persons" title="Personen (alle Menschen und Stellen)" status="done" doneAt="2023-06-05"><statusHistory status="done" at="2023-06-05" by="p.lorenz"/></steps>
     <steps id="auftrag.f5.initial.familie" kind="genogram" title="Familie (Genogramm)" status="done" doneAt="2023-06-07"><statusHistory status="done" at="2023-06-07" by="p.lorenz"/></steps>
     <steps id="auftrag.f5.initial.helfer" kind="ecomap" title="Helfersystem (Ökogramm)" status="done" doneAt="2023-06-09"><statusHistory status="done" at="2023-06-09" by="p.lorenz"/></steps>
     <steps id="auftrag.f5.initial.netzwerk" kind="networkMap" title="Netzwerkkarte mit Noah" status="done" doneAt="2023-06-07" respondent="p.noah" source="src.f5.nwk1" option="empty"><statusHistory status="done" at="2023-06-07" by="p.lorenz"/></steps>
@@ -1861,7 +1862,7 @@
   </statements>
   <sources id="src.f5.hpg7" kind="selfReport" title="Erfassung „Vorbereitung HPG 7“" date="2026-12-17" author="p.albers" respondent="p.noah"/>
   <sources id="src.f5.nwk4" kind="instrument" title="Netzwerkkarte mit Noah (Vorbereitung HPG 7)" date="2026-12-17" author="p.albers" respondent="p.noah" method="networkMap"/>
-  <captureOrders id="auftrag.f5.hpg7" title="Vorbereitung HPG 7" purpose="meetingPrep" asOf="2026-12-17" statedAt="2026-12-17" subject="p.noah" recordedBy="p.albers" respondent="p.noah" source="src.f5.hpg7" variant="self" audience="family" status="open" createdAt="2026-12-17" createdBy="p.albers" fulfils="sa.f5.nwk4" exportedAt="2026-12-17T10:30" exportHash="3c30fa9d802673e12f24d2a7cf827040160aff74dec855f88f29bdcdc168f0eb">
+  <captureOrders id="auftrag.f5.hpg7" title="Vorbereitung HPG 7" purpose="meetingPrep" asOf="2026-12-17" statedAt="2026-12-17" subject="p.noah" recordedBy="p.albers" respondent="p.noah" source="src.f5.hpg7" variant="self" audience="family" status="open" createdAt="2026-12-17" createdBy="p.albers" fulfils="sa.f5.nwk4" exportedAt="2026-12-17T10:30" exportHash="7bbf3fecd4596cd462c0a884c626c61304ab18a6e1cd874cc2cfd76875785c20">
     <guide href="../gemeinsam/leitfaeden.xmi#lf.hpg.v1"/>
     <steps id="auftrag.f5.hpg7.kontakte" kind="networkMap" title="Soziale Kontakte" option="template" source="src.f5.nwk4" status="open">
       <topic href="../gemeinsam/leitfaeden.xmi#th.kontakte"/>
@@ -1882,7 +1883,7 @@
     <statusHistory status="open" at="2026-12-17" by="p.albers" reason="angelegt"/>
     <statusHistory status="open" at="2026-12-17T10:00" by="p.albers" reason="Paket herausgegeben (Noah (Link), link)"/>
     <statusHistory status="open" at="2026-12-17T10:30" by="p.albers" reason="Paket herausgegeben (Pflegefamilie Roth (Datei), datei)"/>
-    <packages id="pa.f5.hpg7.noah" role="issued" audience="family" recipient="p.noah" recipientLabel="Noah (Link)" channel="link" legalGround="consent" legalBasisText="Einwilligung von Noah; Zustimmung der Ergänzungspflegerin vom 10.12.2026 (Beispiel)" issuedAt="2026-12-17T10:00" issuedBy="p.albers" expiresAt="2026-12-31" steps="auftrag.f5.hpg7.kontakte auftrag.f5.hpg7.sechsmonate" exportHash="995cc817af2d34731244280da568108acd52c92c001f0851279fb183ed1888dd" sourceHash="98a19ba3a4b797fc7b16ba4db46edf72cd43997b246f364c0e98844703892628" hashAlgorithm="SHA-256" appVersion="diagram.social 2026-12" formatVersion="1" allowedOps="akteur aussage quelle notiz erhebung beziehung ziel zielStatus auftragStatus" content="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+    <packages id="pa.f5.hpg7.noah" role="issued" audience="family" recipient="p.noah" recipientLabel="Noah (Link)" channel="link" legalGround="consent" legalBasisText="Einwilligung von Noah; Zustimmung der Ergänzungspflegerin vom 10.12.2026 (Beispiel)" issuedAt="2026-12-17T10:00" issuedBy="p.albers" expiresAt="2026-12-31" steps="auftrag.f5.hpg7.kontakte auftrag.f5.hpg7.sechsmonate" exportHash="70637741a720f507d3d29013d4f6dc3e696cd78beddff8a4dd421a15e4e87249" sourceHash="fc194b65f5fa00989e9d935f7ae9dd018ca8ca4e7d82c3186ccaf4ff3e1f2210" hashAlgorithm="SHA-256" appVersion="diagram.social 2026-12" formatVersion="1" allowedOps="akteur aussage quelle notiz erhebung beziehung ziel zielStatus massnahme plan ruecknahme auftragStatus" content="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!--
   Erfassungspaket (Auszug zum Ausfüllen) – erzeugt mit diagram.social 2026-12 am 2026-12-17T10:00.
   Enthält nur, was die Schritte brauchen; IDs sind undurchsichtig. Ausfüllbar bis 2026-12-31.
@@ -2453,7 +2454,7 @@
     &lt;steps id=&quot;xpcas8f8dy&quot; kind=&quot;goals&quot; title=&quot;Meine Ziele&quot; forSubjects=&quot;xaoz6vbwr9&quot; status=&quot;open&quot;&gt;
       &lt;topic href=&quot;../gemeinsam/leitfaeden.xmi#th.sechsMonate&quot;/&gt;
     &lt;/steps&gt;
-    &lt;packages id=&quot;xhvx1usd4d&quot; role=&quot;manifest&quot; audience=&quot;family&quot; recipientLabel=&quot;Herrn Albers&quot; channel=&quot;link&quot; issuedAt=&quot;2026-12-17T10:00&quot; expiresAt=&quot;2026-12-31&quot; steps=&quot;xcq8agkxh5 xpcas8f8dy&quot; scope=&quot;&quot; sourceHash=&quot;98a19ba3a4b797fc7b16ba4db46edf72cd43997b246f364c0e98844703892628&quot; hashAlgorithm=&quot;SHA-256&quot; appVersion=&quot;diagram.social 2026-12&quot; formatVersion=&quot;1&quot; allowedOps=&quot;akteur aussage quelle notiz erhebung beziehung ziel zielStatus auftragStatus&quot;/&gt;
+    &lt;packages id=&quot;xhvx1usd4d&quot; role=&quot;manifest&quot; audience=&quot;family&quot; recipientLabel=&quot;Herrn Albers&quot; channel=&quot;link&quot; issuedAt=&quot;2026-12-17T10:00&quot; expiresAt=&quot;2026-12-31&quot; steps=&quot;xcq8agkxh5 xpcas8f8dy&quot; scope=&quot;&quot; sourceHash=&quot;fc194b65f5fa00989e9d935f7ae9dd018ca8ca4e7d82c3186ccaf4ff3e1f2210&quot; hashAlgorithm=&quot;SHA-256&quot; appVersion=&quot;diagram.social 2026-12&quot; formatVersion=&quot;1&quot; allowedOps=&quot;akteur aussage quelle notiz erhebung beziehung ziel zielStatus massnahme plan ruecknahme auftragStatus&quot;/&gt;
   &lt;/captureOrders&gt;
 &lt;/casefile:Case&gt;
 ">
@@ -2637,7 +2638,7 @@
       <exportMap element="auftrag.f5.hpg7.sechsmonate" exportId="xpcas8f8dy"/>
       <exportMap element="e.geb.noah" exportId="x8veqbqs0w"/>
     </packages>
-    <packages id="pa.f5.hpg7.roth" role="issued" audience="family" recipient="p.claudia" recipientLabel="Pflegefamilie Roth (Datei)" channel="file" legalGround="transferAuthority" legalBasisText="§ 64 Abs. 1 SGB VIII – Hilfeplanung (§ 36), Beteiligung der Pflegeperson (Beispiel)" issuedAt="2026-12-17T10:30" issuedBy="p.albers" expiresAt="2026-12-31" steps="auftrag.f5.hpg7.sechsmonate-2 auftrag.f5.hpg7.instrument" exportHash="3c30fa9d802673e12f24d2a7cf827040160aff74dec855f88f29bdcdc168f0eb" sourceHash="bdd6275fa378caf4f908eb31b6bc37606cca2f23cc8c2d2fd0de205512018563" hashAlgorithm="SHA-256" appVersion="diagram.social 2026-12" formatVersion="1" allowedOps="aussage notiz erhebung ziel zielStatus auftragStatus" content="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+    <packages id="pa.f5.hpg7.roth" role="issued" audience="family" recipient="p.claudia" recipientLabel="Pflegefamilie Roth (Datei)" channel="file" legalGround="transferAuthority" legalBasisText="§ 64 Abs. 1 SGB VIII – Hilfeplanung (§ 36), Beteiligung der Pflegeperson (Beispiel)" issuedAt="2026-12-17T10:30" issuedBy="p.albers" expiresAt="2026-12-31" steps="auftrag.f5.hpg7.sechsmonate-2 auftrag.f5.hpg7.instrument" exportHash="7bbf3fecd4596cd462c0a884c626c61304ab18a6e1cd874cc2cfd76875785c20" sourceHash="218a95535396d9b6731166939a06ff17e6136c57d807ee6a63f25ad6c9d42722" hashAlgorithm="SHA-256" appVersion="diagram.social 2026-12" formatVersion="1" allowedOps="akteur aussage notiz erhebung ziel zielStatus massnahme plan ruecknahme auftragStatus" content="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!--
   Erfassungspaket (Auszug zum Ausfüllen) – erzeugt mit diagram.social 2026-12 am 2026-12-17T10:30.
   Enthält nur, was die Schritte brauchen; IDs sind undurchsichtig. Ausfüllbar bis 2026-12-31.
@@ -2732,7 +2733,7 @@
     &lt;steps id=&quot;xbddu1aare&quot; kind=&quot;instrument&quot; title=&quot;Lebensbereiche – Fremdeinschätzung durch Claudia&quot; respondent=&quot;xt862u80hq&quot; status=&quot;open&quot;&gt;
       &lt;instrument href=&quot;../gemeinsam/instrumente.xmi#inst.lebensbereiche.v2&quot;/&gt;
     &lt;/steps&gt;
-    &lt;packages id=&quot;x39aphez72&quot; role=&quot;manifest&quot; audience=&quot;family&quot; recipientLabel=&quot;Herrn Albers&quot; channel=&quot;file&quot; issuedAt=&quot;2026-12-17T10:30&quot; expiresAt=&quot;2026-12-31&quot; steps=&quot;xf64xy9xrn xbddu1aare&quot; scope=&quot;&quot; sourceHash=&quot;bdd6275fa378caf4f908eb31b6bc37606cca2f23cc8c2d2fd0de205512018563&quot; hashAlgorithm=&quot;SHA-256&quot; appVersion=&quot;diagram.social 2026-12&quot; formatVersion=&quot;1&quot; allowedOps=&quot;aussage notiz erhebung ziel zielStatus auftragStatus&quot;/&gt;
+    &lt;packages id=&quot;x39aphez72&quot; role=&quot;manifest&quot; audience=&quot;family&quot; recipientLabel=&quot;Herrn Albers&quot; channel=&quot;file&quot; issuedAt=&quot;2026-12-17T10:30&quot; expiresAt=&quot;2026-12-31&quot; steps=&quot;xf64xy9xrn xbddu1aare&quot; scope=&quot;&quot; sourceHash=&quot;218a95535396d9b6731166939a06ff17e6136c57d807ee6a63f25ad6c9d42722&quot; hashAlgorithm=&quot;SHA-256&quot; appVersion=&quot;diagram.social 2026-12&quot; formatVersion=&quot;1&quot; allowedOps=&quot;akteur aussage notiz erhebung ziel zielStatus massnahme plan ruecknahme auftragStatus&quot;/&gt;
   &lt;/captureOrders&gt;
 &lt;/casefile:Case&gt;
 ">

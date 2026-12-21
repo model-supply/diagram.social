@@ -148,17 +148,20 @@
       <titles key="title" variant="self" text="Meine Menschen und mein Weg"/>
       <titles key="title" variant="caregiver" text="Menschen und Weg von {name}"/>
       <titles key="title" variant="professional" text="Familie, Netzwerk und Biografie"/>
-      <topics id="th.familie" number="1" code="familie" title="Meine Familie" symbol="👪" blockNote="Personen anlegen, Verwandtschaft und Haushalt mit Zeitraum">
+      <topics id="th.personen" number="1" code="personen" title="Meine Menschen" symbol="🫂" blockNote="Personenliste, kein Diagramm: alle Menschen und Stellen mit Beziehungsart zur Hauptperson und seit wann">
+        <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>persons</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
+      </topics>
+      <topics id="th.familie" number="2" code="familie" title="Meine Familie" symbol="👪" blockNote="Genogramm aus den Personen von Thema 1: Verwandtschaft prüfen und ergänzen (Eltern, Geschwister, Partnerschaften, Haushalt mit Zeitraum)">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>genogram</blocks><deepening>pedigree</deepening><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh2.genogramm"/>
         <fulfils href="vorgaben.xmi#qh3.genogramm"/>
         <fulfils href="vorgaben.xmi#k3.genogramm"/>
       </topics>
-      <topics id="th.erleben" number="2" code="erleben" title="So erlebe ich meine Familie" symbol="♟️" blockNote="Nähe, Grenzen und Bündnisse aus Sicht der ausfüllenden Person">
+      <topics id="th.erleben" number="3" code="erleben" title="So erlebe ich meine Familie" symbol="♟️" blockNote="Nähe, Grenzen und Bündnisse aus Sicht der ausfüllenden Person">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>familyBoard</blocks><blocks>structuralMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh3.familienbrett"/>
       </topics>
-      <topics id="th.weg" number="3" code="weg" title="Mein Weg bisher" symbol="🛤️" blockNote="Ereignisse mit eigenem Datum und Bewertung; der Stichtag ist nur der Tag, an dem sie erzählt wurden">
+      <topics id="th.weg" number="4" code="weg" title="Mein Weg bisher" symbol="🛤️" blockNote="Ereignisse mit eigenem Datum und Bewertung; der Stichtag ist nur der Tag, an dem sie erzählt wurden">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>lifeLine</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
       </topics>
     </groups>
@@ -166,44 +169,44 @@
       <titles key="title" variant="self" text="Mein Leben"/>
       <titles key="title" variant="caregiver" text="Das Leben von {name}"/>
       <titles key="title" variant="professional" text="Lebensbereiche"/>
-      <topics id="th.wohnen" number="4" code="wohnen" title="Wohnen und Alltag" symbol="🏠" blockNote="Orte mit Bedeutung (gern, ungern)">
+      <topics id="th.wohnen" number="5" code="wohnen" title="Wohnen und Alltag" symbol="🏠" blockNote="Orte mit Bedeutung (gern, ungern)">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>wohnen</dimensionCodes><dimensionCodes>sicherheit</dimensionCodes><blocks>placeMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
         <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
       </topics>
-      <topics id="th.freizeit" number="5" code="freizeit" title="Freizeit" symbol="⚽" blockNote="„Meine Woche“: Aktivitäten mit Wochentag und Zeit">
+      <topics id="th.freizeit" number="6" code="freizeit" title="Freizeit" symbol="⚽" blockNote="„Meine Woche“: Aktivitäten mit Wochentag und Zeit">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>freunde</dimensionCodes><dimensionCodes>digital</dimensionCodes><blocks>weekPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
         <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
       </topics>
-      <topics id="th.gesundheit" number="6" code="gesundheit" title="Gesundheit" symbol="♡">
+      <topics id="th.gesundheit" number="7" code="gesundheit" title="Gesundheit" symbol="♡">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>gesundheit</dimensionCodes><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
         <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
       </topics>
-      <topics id="th.schule" number="7" code="schule" title="Schule / Arbeit" symbol="🎓">
+      <topics id="th.schule" number="8" code="schule" title="Schule / Arbeit" symbol="🎓">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>schule</dimensionCodes><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
         <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
       </topics>
-      <topics id="th.belastungen" number="8" code="belastungen" title="Belastungen" symbol="☁️" blockNote="Kawa: Felsen = was schwer ist, Treibholz = was hilft">
+      <topics id="th.belastungen" number="9" code="belastungen" title="Belastungen" symbol="☁️" blockNote="Kawa: Felsen = was schwer ist, Treibholz = was hilft">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>gefuehle</dimensionCodes><blocks>metaphor</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences><notices>hilfe.not</notices>
         <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
         <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
       </topics>
-      <topics id="th.freude" number="9" code="freude" title="Das macht mir Freude" symbol="☀️" blockNote="Ressourcenkarte, Bereich Kraftquellen">
+      <topics id="th.freude" number="10" code="freude" title="Das macht mir Freude" symbol="☀️" blockNote="Ressourcenkarte, Bereich Kraftquellen">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>resourceMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
       </topics>
-      <topics id="th.kontakte" number="10" code="kontakte" title="Soziale Kontakte" symbol="🤝" blockNote="Netzwerkkarte mit Ablage (Vorlage oder leer)">
+      <topics id="th.kontakte" number="11" code="kontakte" title="Soziale Kontakte" symbol="🤝" blockNote="Netzwerkkarte mit Ablage (Vorlage oder leer)">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>familie</dimensionCodes><blocks>networkMap</blocks><deepening>socialAtom</deepening><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh3.netzwerkkarte"/>
         <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
         <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
       </topics>
-      <topics id="th.aufgaben" number="11" code="aufgaben" title="Behörden &amp; offene Aufgaben" symbol="📋" blockNote="Aufgaben mit Frist, Wichtigkeit und Dringlichkeit">
+      <topics id="th.aufgaben" number="12" code="aufgaben" title="Behörden &amp; offene Aufgaben" symbol="📋" blockNote="Aufgaben mit Frist, Wichtigkeit und Dringlichkeit">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>priorityMatrix</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
       </topics>
-      <topics id="th.staerken" number="12" code="staerken" title="Meine Stärken" symbol="✦" blockNote="Ressourcenkarte, Bereich Stärken">
+      <topics id="th.staerken" number="13" code="staerken" title="Meine Stärken" symbol="✦" blockNote="Ressourcenkarte, Bereich Stärken">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>resourceMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
       </topics>
     </groups>
@@ -211,13 +214,13 @@
       <titles key="title" variant="self" text="Meine Unterstützung und Eigenständigkeit"/>
       <titles key="title" variant="caregiver" text="Unterstützung und Eigenständigkeit"/>
       <titles key="title" variant="professional" text="Hilfebedarf und Selbstständigkeit"/>
-      <topics id="th.selbst" number="13" code="selbst" title="Das schaffe ich selbst" symbol="✓" blockNote="Ressourcenkarte, Bereich Fähigkeiten; nächster Schritt als Maßnahme">
+      <topics id="th.selbst" number="14" code="selbst" title="Das schaffe ich selbst" symbol="✓" blockNote="Ressourcenkarte, Bereich Fähigkeiten; nächster Schritt als Maßnahme">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><dimensionCodes>selbst</dimensionCodes><blocks>resourceMap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh3.uebergang"/>
         <fulfils href="vorgaben.xmi#qh2.lebensbereiche"/>
         <fulfils href="vorgaben.xmi#qh3.lebensbereiche"/>
       </topics>
-      <topics id="th.hilfe" number="14" code="hilfe" title="Dabei wünsche ich mir Hilfe" symbol="🫶" blockNote="Wer hilft, wie stark, wie anstrengend">
+      <topics id="th.hilfe" number="15" code="hilfe" title="Dabei wünsche ich mir Hilfe" symbol="🫶" blockNote="Wer hilft, wie stark, wie anstrengend">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>ecomap</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh2.oekogramm"/>
         <fulfils href="vorgaben.xmi#qh3.oekogramm"/>
@@ -227,18 +230,18 @@
       <titles key="title" variant="self" text="Meine Ziele für die Zukunft"/>
       <titles key="title" variant="caregiver" text="Ziele für die Zukunft"/>
       <titles key="title" variant="professional" text="Ziele"/>
-      <topics id="th.bisherigeZiele" number="15" code="bisherigeZiele" title="Meine bisherigen Ziele" symbol="🎯" blockNote="Ziele mit Status und Zielerreichungsskala">
+      <topics id="th.bisherigeZiele" number="16" code="bisherigeZiele" title="Meine bisherigen Ziele" symbol="🎯" blockNote="Ziele mit Status und Zielerreichungsskala">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
       </topics>
-      <topics id="th.sechsMonate" number="16" code="sechsMonate" title="In 6 Monaten" symbol="📅" blockNote="Handlungsziel; erster Schritt als Maßnahme" goalDue="P6M">
+      <topics id="th.sechsMonate" number="17" code="sechsMonate" title="In 6 Monaten" symbol="📅" blockNote="Handlungsziel; erster Schritt als Maßnahme" goalDue="P6M">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <goalLevel href="codelisten.xmi#goalLevel.handlung"/>
       </topics>
-      <topics id="th.einJahr" number="17" code="einJahr" title="In 1 Jahr" symbol="📅" blockNote="Rahmenziel" goalDue="P1Y">
+      <topics id="th.einJahr" number="18" code="einJahr" title="In 1 Jahr" symbol="📅" blockNote="Rahmenziel" goalDue="P1Y">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <goalLevel href="codelisten.xmi#goalLevel.rahmen"/>
       </topics>
-      <topics id="th.fuenfJahre" number="18" code="fuenfJahre" title="In 5 Jahren" symbol="🏔️" blockNote="Leitziel" goalDue="P5Y">
+      <topics id="th.fuenfJahre" number="19" code="fuenfJahre" title="In 5 Jahren" symbol="🏔️" blockNote="Leitziel" goalDue="P5Y">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <goalLevel href="codelisten.xmi#goalLevel.leit"/>
         <fulfils href="vorgaben.xmi#qh3.uebergang"/>
@@ -248,45 +251,45 @@
       <titles key="title" variant="self" text="Mein Hilfeplangespräch"/>
       <titles key="title" variant="caregiver" text="Das Hilfeplangespräch"/>
       <titles key="title" variant="professional" text="Hilfeplangespräch"/>
-      <topics id="th.hpg" number="19" code="hpg" title="Das möchte ich im Hilfeplangespräch besprechen" symbol="💬" blockNote="Antworten als Fragebogen; Gesprächsthemen als Notiz">
+      <topics id="th.hpg" number="20" code="hpg" title="Das möchte ich im Hilfeplangespräch besprechen" symbol="💬" blockNote="Antworten als Fragebogen; Gesprächsthemen als Notiz">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>assessmentForm</blocks><blocks>helpPlan</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <fulfils href="vorgaben.xmi#qh3.fragebogen"/>
       </topics>
-      <topics id="th.wunsch" number="20" code="wunsch" title="Mein wichtigster Wunsch für die nächste Zeit" symbol="★" blockNote="Ziel mit höchster Wichtigkeit („wichtigster Wunsch“)" goalImportance="5">
+      <topics id="th.wunsch" number="21" code="wunsch" title="Mein wichtigster Wunsch für die nächste Zeit" symbol="★" blockNote="Ziel mit höchster Wichtigkeit („wichtigster Wunsch“)" goalImportance="5">
         <variants>self</variants><variants>caregiver</variants><variants>professional</variants><blocks>priorityMatrix</blocks><audiences>internal</audiences><audiences>provider</audiences><audiences>family</audiences>
         <goalLevel href="codelisten.xmi#goalLevel.handlung"/>
       </topics>
     </groups>
     <groups id="gr.fachlich" number="6">
       <titles key="title" variant="professional" text="Fachliche Sicht"/>
-      <topics id="th.chronik" number="21" code="chronik" title="Was seit dem letzten Stand passiert ist" symbol="🗂️">
+      <topics id="th.chronik" number="22" code="chronik" title="Was seit dem letzten Stand passiert ist" symbol="🗂️">
         <variants>professional</variants><blocks>caseTimeline</blocks><audiences>internal</audiences><audiences>provider</audiences>
         <fulfils href="vorgaben.xmi#k3.chronologie"/>
       </topics>
-      <topics id="th.verhalten" number="22" code="verhalten" title="Verhalten verstehen" symbol="🔁" blockNote="Bedingungsmodell (SORKC)">
+      <topics id="th.verhalten" number="23" code="verhalten" title="Verhalten verstehen" symbol="🔁" blockNote="Bedingungsmodell (SORKC)">
         <variants>professional</variants><blocks>conditionModel</blocks><audiences>internal</audiences><audiences>provider</audiences>
       </topics>
-      <topics id="th.gruppe" number="23" code="gruppe" title="Gruppe und Klasse" symbol="👥">
+      <topics id="th.gruppe" number="24" code="gruppe" title="Gruppe und Klasse" symbol="👥">
         <variants>professional</variants><blocks>sociogram</blocks><audiences>internal</audiences><audiences>provider</audiences>
       </topics>
-      <topics id="th.schutz" number="24" code="schutz" title="Einschätzung zum Schutz" symbol="🛡️" blockNote="Ampel-Einschätzung, Sicherheitsskala, Signs-of-Safety-Mapping – nur intern, nie in einem Paket" internalOnly="true">
+      <topics id="th.schutz" number="25" code="schutz" title="Einschätzung zum Schutz" symbol="🛡️" blockNote="Ampel-Einschätzung, Sicherheitsskala, Signs-of-Safety-Mapping – nur intern, nie in einem Paket" internalOnly="true">
         <variants>professional</variants><blocks>riskAssessment</blocks><blocks>signsOfSafety</blocks><audiences>internal</audiences>
         <fulfils href="vorgaben.xmi#k3.gefaehrdung"/>
         <fulfils href="vorgaben.xmi#k3.sicherheitsskala"/>
         <fulfils href="vorgaben.xmi#k3.mapping"/>
         <instrument href="instrumente.xmi#inst.sicherheitsskala"/>
       </topics>
-      <topics id="th.vorbereitung" number="25" code="vorbereitung" title="Vorbereitung prüfen" symbol="☑️" blockNote="Checkliste Vorbereitung Hilfeplangespräch">
+      <topics id="th.vorbereitung" number="26" code="vorbereitung" title="Vorbereitung prüfen" symbol="☑️" blockNote="Checkliste Vorbereitung Hilfeplangespräch">
         <variants>professional</variants><blocks>assessmentForm</blocks><audiences>internal</audiences><audiences>provider</audiences>
         <fulfils href="vorgaben.xmi#qh3.hpg.checkliste"/>
         <instrument href="instrumente.xmi#inst.hpg.checkliste"/>
       </topics>
     </groups>
     <templates id="vorlage.kurz" title="„Das bin ich“ – kurz" description="Die 15 Themen des Vorbilds." variant="self" purpose="meetingPrep" topics="th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
-    <templates id="vorlage.voll" title="„Das bin ich“ – vollständig" description="Alle Themen für Kinder und Jugendliche." variant="self" purpose="meetingPrep" topics="th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
-    <templates id="vorlage.soseheich" title="„So sehe ich …“" description="Alle Themen in der Fassung für Sorgeberechtigte und Pflegeeltern." variant="caregiver" purpose="meetingPrep" topics="th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
-    <templates id="vorlage.fachlich" title="Fachliche Sicht" description="Alle 25 Themen in sachlicher Sprache." variant="professional" purpose="meetingPrep" topics="th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch th.chronik th.verhalten th.gruppe th.schutz th.vorbereitung"/>
-    <templates id="vorlage.initial" title="Initialbefüllung" description="Familie, Lebensweg, Netzwerk, Helfersystem und erste Ziele." variant="professional" purpose="initial" topics="th.familie th.erleben th.weg th.kontakte th.hilfe th.sechsMonate th.einJahr th.fuenfJahre"/>
+    <templates id="vorlage.voll" title="„Das bin ich“ – vollständig" description="Alle Themen für Kinder und Jugendliche." variant="self" purpose="meetingPrep" topics="th.personen th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
+    <templates id="vorlage.soseheich" title="„So sehe ich …“" description="Alle Themen in der Fassung für Sorgeberechtigte und Pflegeeltern." variant="caregiver" purpose="meetingPrep" topics="th.personen th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch"/>
+    <templates id="vorlage.fachlich" title="Fachliche Sicht" description="Alle 26 Themen in sachlicher Sprache." variant="professional" purpose="meetingPrep" topics="th.personen th.familie th.erleben th.weg th.wohnen th.freizeit th.gesundheit th.schule th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.hpg th.wunsch th.chronik th.verhalten th.gruppe th.schutz th.vorbereitung"/>
+    <templates id="vorlage.initial" title="Initialbefüllung" description="Zuerst alle Personen, dann jedes Diagramm von leer: Familie, Erleben, Lebensweg, Orte, Woche, Belastungen, Kraftquellen, Netzwerk, Aufgaben, Helfersystem, Ziele, Chronik, Verhalten und Gruppe." variant="professional" purpose="initial" topics="th.personen th.familie th.erleben th.weg th.wohnen th.freizeit th.belastungen th.freude th.kontakte th.aufgaben th.staerken th.selbst th.hilfe th.bisherigeZiele th.sechsMonate th.einJahr th.fuenfJahre th.wunsch th.chronik th.verhalten th.gruppe"/>
     <templates id="vorlage.vorgabe" title="Vorgabe" description="Die Themen, die offene Fälligkeiten des Qualitätshandbuchs erfüllen." variant="professional" purpose="protocol" fromProtocol="true"/>
   </guides>
 </casefile:GuideCatalog>
