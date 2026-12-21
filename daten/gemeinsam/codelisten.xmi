@@ -357,6 +357,7 @@
     <concepts id="note.assessment" notation="assessment" prefLabel="fachliche Einschätzung" prefLabelEn="professional assessment"/>
     <concepts id="note.other" notation="other" prefLabel="sonstige Notiz" prefLabelEn="other"/>
     <concepts id="note.topic" notation="topic" prefLabel="Gesprächsthema (für das Hilfeplangespräch)" prefLabelEn="topic for the care-plan meeting"/>
+    <concepts id="note.description" notation="description" prefLabel="Beschreibung zum Thema (Erfassung)" prefLabelEn="topic description (capture)" definition="EIN freier Text je Thema eines Erfassungsauftrags (captureStep = Schritt); die Leitfragen sind nur Anregung. Neue Fassung ersetzt die alte (supersedes); Leeren = Rücknahme."/>
     <concepts id="note.narrative" notation="narrative" prefLabel="Erzählt (Freitext statt Diagramm)" prefLabelEn="narrative instead of diagram" definition="Antwort im Assistenten, die nur erzählt wurde; die Fachkraft kann sie später in ein Diagramm übertragen (der Text bleibt Quelle)."/>
   </codeSystems>
   <codeSystems id="cs.val.sociometric" title="Soziometrische Wahl (Werte)" version="0.1" uri="http://diagram.social/codes/cs.val.sociometric">

@@ -152,6 +152,26 @@
     <eLiterals name="skipped" value="3"/>
     <eLiterals name="cancelled" value="4"/>
   </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="CaptureDetail">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Angabe eines Erfassungsauftrags, die erst im Assistenten festgelegt wird."/>
+    </eAnnotations>
+    <eLiterals name="subject" value="0">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="für wen (Hauptperson)"/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="recordedBy" value="1">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="wer einträgt (erfassende Person)"/>
+      </eAnnotations>
+    </eLiterals>
+    <eLiterals name="respondent" value="2">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="wer Auskunft gibt"/>
+      </eAnnotations>
+    </eLiterals>
+  </eClassifiers>
   <eClassifiers xsi:type="ecore:EEnum" name="GuideVariant">
     <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
       <details key="documentation" value="Sprachliche Fassung eines Leitfadens (gleiche Themen- und Fragen-Kennungen)."/>
@@ -264,9 +284,9 @@
         <details key="documentation" value="Fallart (case.kind.*)."/>
       </eAnnotations>
     </eStructuralFeatures>
-    <eStructuralFeatures xsi:type="ecore:EReference" name="mainPerson" lowerBound="1" eType="ecore:EClass facts.ecore#//Person">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mainPerson" eType="ecore:EClass facts.ecore#//Person">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
-        <details key="documentation" value="Hauptperson der Fallakte (genau eine)."/>
+        <details key="documentation" value="Hauptperson der Fallakte (genau eine). Fehlt nur in einer leeren Akte (auch einem Paket ohne Vorbelegung), bis die erste Erfassung sie festlegt (Op auftragAngaben); danach unveränderlich."/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EReference" name="addressedGroup" eType="ecore:EClass facts.ecore#//Group">
@@ -673,19 +693,29 @@
         <details key="documentation" value="Wissensstand: auf welchem Stand die Angaben beruhen (statedAt)."/>
       </eAnnotations>
     </eStructuralFeatures>
-    <eStructuralFeatures xsi:type="ecore:EReference" name="subject" lowerBound="1" eType="ecore:EClass facts.ecore#//Subject">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subject" eType="ecore:EClass facts.ecore#//Subject">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
-        <details key="documentation" value="Für wen – immer die Hauptperson."/>
+        <details key="documentation" value="Für wen – immer die Hauptperson. Leer, solange sie nicht festgelegt ist (leere Akte, Paket ohne Vorbelegung)."/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EReference" name="recordedBy" eType="ecore:EClass facts.ecore#//Actor">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
-        <details key="documentation" value="Wer einträgt."/>
+        <details key="documentation" value="Wer einträgt (erfassende Person). Leer = noch festzulegen."/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EReference" name="respondent" eType="ecore:EClass facts.ecore#//Actor">
       <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
-        <details key="documentation" value="Wer Auskunft gibt (Standard aller Schritte)."/>
+        <details key="documentation" value="Wer Auskunft gibt (Standard aller Schritte). Leer = die Hauptperson, außer openDetails enthält respondent."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="openDetails" upperBound="-1" eType="#//CaptureDetail">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Angaben, die im Assistenten zuerst festgelegt werden (anlegen oder auswählen); eine festgelegte Angabe fällt heraus (Op auftragAngaben)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="detailsLocked" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Angaben (für wen, wer trägt ein, wer gibt Auskunft) sind fest und im Assistenten nicht änderbar."/>
       </eAnnotations>
     </eStructuralFeatures>
     <eStructuralFeatures xsi:type="ecore:EReference" name="source" eType="ecore:EClass facts.ecore#//Source">
